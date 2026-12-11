@@ -1,0 +1,36 @@
+# ==============================================================================
+# AdaCUSUM: Reproducibility Dependencies (requirements.txt)
+# Repository: https://github.com/Aliyar4061/AdaCUSUM
+# Tested on:  Python 3.10 - 3.13 | PyTorch 2.x | NVIDIA T4 (2x T4) / Colab GPU
+# Usage:      pip install -r requirements.txt
+# ==============================================================================
+
+# --- Core Deep Learning & Vision / NLP / Causal LM Backbones ---
+torch>=2.1.0
+torchvision>=0.16.0
+transformers>=4.36.0
+timm>=0.9.12
+safetensors>=0.4.0
+tokenizers>=0.15.0
+
+# --- Object Detection Evaluation (Exp 4: Faster R-CNN / Pascal VOC 2007) ---
+torchmetrics>=1.2.0
+pycocotools>=2.0.7
+
+# --- Scientific Computing, Data Processing & Statistical Analysis ---
+# (Covers BH-FDR correction, Pitman-Morgan variance tests, bootstrap CIs & metrics)
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+statsmodels>=0.14.0
+Pillow>=10.0.0
+
+# --- Publication-Grade 300-DPI Visualization ---
+matplotlib>=3.7.0
+
+# --- Optional: Parquet / Arrow Dataset Loaders & Interactive Notebooks ---
+pyarrow>=14.0.0
+datasets>=2.16.0
+# jupyter>=1.0.0
+# ipykernel>=6.25.0

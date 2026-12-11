@@ -1,15 +1,21 @@
-# AdaCUSUM: Adaptive Cumulative Sum Optimization for Drift-Aware and Spike-Resilient Deep Learning
+<div align="center">
+
+# AdaCUSUM
+
+**Adaptive Cumulative Sum Optimization for Drift-Aware and Spike-Resilient Deep Learning**
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
 [![Auxiliary Memory](https://img.shields.io/badge/Auxiliary_Memory-O(1)_5_Scalars-blueviolet)](#mathematical-formulation)
-[![Non-Stationary Sweeps](https://img.shields.io/badge/Non--Stationary_Wins-16%2F16_BH--FDR_%7C_80%2F80_Seeds-brightgreen)](#key-empirical-highlights)
+[![Non-Stationary Wins](https://img.shields.io/badge/Non--Stationary_Wins-16%2F16_BH--FDR_%7C_80%2F80_Seeds-brightgreen)](#key-empirical-highlights)
 [![Variance Reduction](https://img.shields.io/badge/Variance_Reduction-%3E100x_vs_AdamW-orange)](#non-stationary-corrupted-shard-stress-benchmarks-5-seeds)
 
 *A single-pass, $\mathcal{O}(1)$ auxiliary-memory adaptive optimizer uniting Statistical Process Control (CUSUM) with decoupled adaptive moment estimation.*
 
-[Abstract](#abstract) • [Key Highlights](#key-empirical-highlights) • [Algorithm & Math](#mathematical-formulation) • [PyTorch Code](#pytorch-implementation) • [Quick Start](#quick-start) • [Benchmarks](#benchmark-results-5-paired-seeds) • [Repository Map](#repository-structure) • [Citation](#citation)
+[Abstract](#abstract) • [Notebooks](#reproducible-notebooks--raw-5-seed-results) • [Algorithm & Math](#mathematical-formulation) • [PyTorch Code](#pytorch-implementation) • [Benchmarks](#benchmark-results-5-paired-seeds) • [Repository Map](#repository-structure) • [Citation](#citation)
+
+</div>
 
 ---
 
@@ -25,17 +31,39 @@ Theoretically, we prove deterministic detector envelopes, minimum run-length sep
 
 ## Key Empirical Highlights
 
-Evaluated across **9 experimental studies (440 independent five-seed training runs)** spanning **6 multi-modal benchmarks** (`AG News`, `ImageNet-100`, `CIFAR-100`, `Pascal VOC 2007`, non-stationary `IMDB 50K`, and non-stationary `WikiText-2`), **9 optimizers**, and **static/adaptive gradient clippers**:
+Evaluated across **9 experimental studies ($440$ independent five-seed training runs)** spanning **6 multi-modal benchmarks** (`AG News`, `ImageNet-100`, `CIFAR-100`, `Pascal VOC 2007`, non-stationary `IMDB 50K`, and non-stationary `WikiText-2`), **9 optimizers**, and **static/adaptive gradient clippers**:
 
-- **Unanimous Non-Stationary Dominance (16/16 BH-FDR, 80/80 Seeds):** Using an identical scale-invariant Transformer calibration without per-task retuning, AdaCUSUM sweeps all 8 baselines on both **DistilBERT / IMDB 50K** ($87.23 \pm 0.34\%$ clean accuracy; $+5.01\%$ over AdamW, $p_{\text{FDR}} = 0.0306$; $+12.06\%$ over SAM, $p_{\text{FDR}} = 0.0144$) and **GPT-2 Small / WikiText-2** ($18.12 \pm 0.08$ validation PPL; $+1.24$ PPL over AdamW, $p_{\text{FDR}} = 0.0260$; $+4.42$ PPL over SAM, $p_{\text{FDR}} = 0.0047$).
+- **Unanimous Non-Stationary Dominance ($16/16$ BH-FDR, $80/80$ Seeds):** Using an identical scale-invariant Transformer calibration without per-task retuning, AdaCUSUM sweeps all 8 baselines on both **DistilBERT / IMDB 50K** ($87.23 \pm 0.34\%$ clean accuracy; $+5.01\%$ over AdamW, $p_{\text{FDR}} = 0.0306$; $+12.06\%$ over SAM, $p_{\text{FDR}} = 0.0144$) and **GPT-2 Small / WikiText-2** ($18.12 \pm 0.08$ validation PPL; $+1.24$ PPL over AdamW, $p_{\text{FDR}} = 0.0260$; $+4.42$ PPL over SAM, $p_{\text{FDR}} = 0.0047$).
 
-- **Over $100\times$ Cross-Seed Variance Reduction (16/16 Pitman–Morgan FDR):** Cuts cross-seed variance by **$101.7\times$** vs. AdamW on IMDB 50K ($p_{\text{PM,FDR}} = 0.0033$) and **$106.8\times$** vs. AdamW on GPT-2 Small ($p_{\text{PM,FDR}} = 0.0013$), with outlier-free worst-seed bounds ($86.88\%$ floor on IMDB; $18.22$ ceiling on WikiText-2).
+- **Over $100\times$ Cross-Seed Variance Reduction ($16/16$ Pitman–Morgan FDR):** Cuts cross-seed variance by **$101.7\times$** vs. AdamW on IMDB 50K ($p_{\text{PM,FDR}} = 0.0033$) and **$106.8\times$** vs. AdamW on GPT-2 Small ($p_{\text{PM,FDR}} = 0.0013$), with outlier-free worst-seed bounds ($86.88\%$ floor on IMDB; $18.22$ ceiling on WikiText-2).
 
 - **Direction-Aware Complementarity with Gradient Clipping:** In a controlled 5-seed GPT-2 Small study against `Clip(1.0)`, `AutoClip(p=10)`, and `ZClip(z=2.5)`, pairing **`AdaCUSUM + Clip(1.0)`** continues detecting post-clip reversed-token shards (`Shard Gate = 0.481` vs. `Clean = 0.979`) and ranks **#1 overall** ($17.42 \pm 0.02$ PPL, $\text{CV} = 0.09\%$, sweeping $5/5$ paired seeds over `AdamW + Clip(1.0)` with $3.3\times$ lower variance).
 
 - **Zero-Harm Clean Scaling & Single-Pass Efficiency:** Maintains statistical parity with AdamW across all 6 stationary settings ($p_{\text{FDR}} \ge 0.05$) at **AdamW-equivalent peak VRAM** (within $0.1\%$ in homogeneous suites; exact $0.0\text{ MB}$ overhead on $124.4\text{M}$-param GPT-2 Small), adds only $+0.7\%$ to $+4.8\%$ same-session pure SPC latency over `AdaCUSUM-R0`, and runs **$38.9\%$–$49.0\%$ faster than dual-pass SAM** (saving up to $474.7\text{ MB}$ VRAM).
 
 - **Best Minimax Reliability (Zero Domain Collapses):** Achieves **#2 equal-weight rank** ($3.17$ vs. $3.50$ AdaCUSUM-R0, $3.67$ AdamW, $5.33$ SAM), **#1 minimax worst-case rank ($5$)**, and **35 total BH-FDR wins** ($16$ non-stationary across all baselines $+$ $19$ stationary against slower-converging or magnitude-blind baselines).
+
+---
+
+## Reproducible Notebooks & Raw 5-Seed Results
+
+All 8 Jupyter notebooks reproducing every table, statistical test, and figure across the 9 studies ($440$ runs)—together with their verified raw 5-seed JSON result logs—can be launched directly in Google Colab or Kaggle with one click:
+
+| Paper Section | Experiment & Backbone / Dataset | Runs | Launch Notebook | Raw 5-Seed JSON Results |
+| :--- | :--- | :---: | :---: | :---: |
+| Sec. 5.1 & 5.7.2 | **Exp 1:** BERT-base on AG News ($10\%/30\%$ asymmetric noise + calibration verification) | 100 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp1_AGNews_BERT_Noise_and_Calib.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp1_AGNews_BERT_Noise_and_Calib.ipynb) | [9-Opt Metrics JSON](Exp1.%20agnews_metrics_5seeds_causal_v9.json) · [Calibration JSON](Exp1.%20agnews_calibration_5seeds_causal_v9.json) |
+| Sec. 5.2 | **Exp 2:** ConvNeXt-Tiny on Clean ImageNet-100 ($224\times 224$ scalability) | 45 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp2_ImageNet100_ConvNeXt_Clean.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp2_ImageNet100_ConvNeXt_Clean.ipynb) | [ImageNet-100 JSON](Exp2.%20imagenet100_metrics_causal_5seeds_v4.json) |
+| Sec. 5.3 | **Exp 3:** DeiT-Small (ViT) on CIFAR-100 ($20\%/40\%$ superclass noise, homogeneous `math_sdp`) | 90 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp3_CIFAR100_DeiT_VisionNoise.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp3_CIFAR100_DeiT_VisionNoise.ipynb) | [CIFAR-100 JSON](Exp3.%20cifar100_deit_noise_5seeds_causal_v4_homog.json) |
+| Sec. 5.4 | **Exp 4:** Faster R-CNN (ResNet-50-FPN) on Pascal VOC 2007 (object detection) | 45 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp4_PascalVOC_FasterRCNN_Detection.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp4_PascalVOC_FasterRCNN_Detection.ipynb) | [Pascal VOC JSON](Exp4.%20detection_metrics_causal_5seeds_v5.json) |
+| Sec. 5.5 | **Exp 5:** DistilBERT on Non-Stationary IMDB 50K ($5\%$ $8\times$ corrupted shards) | 45 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp5_IMDB50K_DistilBERT_NonStatStress.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp5_IMDB50K_DistilBERT_NonStatStress.ipynb) | [IMDB Stress JSON](Exp5.%20imdb_nonstationary_9opts_5seeds_causal_v3.json) |
+| Sec. 5.6.1–5.6.3 | **Exp 6:** GPT-2 Small ($124.4\text{M}$) on Non-Stationary WikiText-2 (causal LM stress) | 45 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp6_GPT2_WikiText2_NonStatStress.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp6_GPT2_WikiText2_NonStatStress.ipynb) | [GPT-2 9-Opt JSON](Exp6.%20gpt2_wikitext2_9opts_5seeds_causal_v3.json) |
+| Sec. 5.6.4 | **Exp 7:** GPT-2 Small vs. `Clip(1.0)`, `AutoClip(p=10)` & `ZClip(z=2.5)` complementarity | 30 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp7_GPT2_WikiText2_Clipping_Study.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp7_GPT2_WikiText2_Clipping_Study.ipynb) | [GPT-2 Clipping JSON](Exp7.%20gpt2_clipping_comparison_5seeds_v1.json) |
+| Sec. 5.7.1 | **Exp 8:** DistilBERT on IMDB 50K Mechanistic Ablation & Sensitivity ($8$ configs) | 40 | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aliyar4061/AdaCUSUM/blob/main/Exp8_IMDB50K_DistilBERT_Ablation.ipynb) [![Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://kaggle.com/kernels/welcome?src=https://github.com/Aliyar4061/AdaCUSUM/blob/main/Exp8_IMDB50K_DistilBERT_Ablation.ipynb) | [IMDB Ablation JSON](Exp8.%20imdb_ablation_sensitivity_5seeds_causal_v4.json) |
+
+### Running on Kaggle vs. Google Colab
+
+- **Kaggle (Recommended for exact reproduction):** Click **Open in Kaggle**, select **GPU T4 x2** (or **T4 x1** for Exp 4), attach the offline Kaggle datasets listed in each notebook header, and run. Every notebook features atomic JSON auto-resume and automatic LaTeX/figure export.
+- **Google Colab:** Click **Open in Colab**, select a GPU runtime (*Runtime → Change runtime type → T4 / L4 / A100*), and point the dataset/model paths at the top of the notebook to your local `/content` or HuggingFace cache directory (setting `HF_DATASETS_OFFLINE=0` and `TRANSFORMERS_OFFLINE=0` if downloading online).
 
 ---
 
@@ -329,7 +357,7 @@ class AdaCUSUM(Optimizer):
                         )
 
                         if det["obs"] >= self._WARMUP_OBSERVATIONS:
-                            # 1) Clone confirmed pre-shock drift d_{t-1} (F_{t-1}-measurable)
+                            # 1) Clone confirmed pre-shock drift d_{t-1}
                             drift_ctrl = det["prev_drift"].clone()
                             spike = torch.sigmoid(
                                 (z - group["spike_threshold"]) / group["spike_temp"]
@@ -475,8 +503,8 @@ All evaluations use five paired random seeds ($\{42, 123, 777, 2024, 2025\}$) un
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **AdaCUSUM + Clip(1.0)** | **17.42 ± 0.02** | **17.44** | **0.0003 (0.09%)** | 100.0% | 0.979 | **0.481** | **0.002** |
 | AdamW + Clip(1.0) | 17.45 ± 0.03 | 17.48 | 0.0010 (0.18%) | 100.0% | 1.000 | 1.000 | 0.009 |
-| AdamW + AutoClip(p=10) | 17.64 ± 0.03 | 17.67 | 0.0011 (0.19%) | 57.8% | 1.000 | 1.000 | 0.021 |
-| AdamW + ZClip(z=2.5) | 17.65 ± 0.03 | 17.68 | 0.0012 (0.20%) | 1.5% | 1.000 | 1.000 | 0.025 |
+| AdamW + AutoClip($p=10$) | 17.64 ± 0.03 | 17.67 | 0.0011 (0.19%) | 57.8% | 1.000 | 1.000 | 0.021 |
+| AdamW + ZClip($z=2.5$) | 17.65 ± 0.03 | 17.68 | 0.0012 (0.20%) | 1.5% | 1.000 | 1.000 | 0.025 |
 | **AdaCUSUM (clip=20.0)** | 17.71 ± 0.07 | 17.79 | 0.0049 (0.40%) | 0.0% | 0.990 | **0.359** | 0.029 |
 | AdamW (clip=20.0) | 18.94 ± 0.81 | 20.31 | 0.6558 (4.27%) | 0.0% | 1.000 | 1.000 | 0.253 |
 
@@ -490,7 +518,7 @@ All evaluations use five paired random seeds ($\{42, 123, 777, 2024, 2025\}$) un
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **AG News 10%** (BERT-base) | Clean Acc (%) ↑ | 93.30 ± 0.04 | 93.32 ± 0.11 | **93.37** | 93.19 | 93.29 | Lowest top-tier single-pass noisy mem ($5.11\%$); $3\times$ tighter CV than AdamW |
 | **AG News 30%** (BERT-base) | Clean Acc (%) ↑ | 92.39 ± 0.05 | 92.44 ± 0.11 | **92.48** | 92.36 | 92.38 | Lowest overall CV ($0.05\%$); lowest single-pass noisy mem ($5.22\%$) |
-| **ImageNet-100** (ConvNeXt-Tiny) | Top-1 Acc (%) ↑ | 88.08 ± 0.37 | 88.05 ± 0.34 | **88.45** | 88.28 | 86.59 | Zero-harm parity + flatter basin (`461.9` vs. `472.1` AdamW, `477.5` AdaBelief); $49\%$ faster than SAM |
+| **ImageNet-100** (ConvNeXt-Tiny) | Top-1 Acc (%) ↑ | 88.08 ± 0.37 | 88.05 ± 0.34 | **88.45** | 88.28 | 86.59 | Zero-harm parity $+$ flatter basin (`461.9` vs. `472.1` AdamW, `477.5` AdaBelief); $49\%$ faster than SAM |
 | **CIFAR-100 20%** (DeiT-Small) | Clean Acc (%) ↑ | 82.21 ± 0.41 | 82.34 ± 0.52 | **83.21** | 82.82 | 80.50 | Flattest top-tier basin (`354.7` vs. `377.0` AdaBelief); parity with AdamW; $42.8\%$ faster than SAM |
 | **CIFAR-100 40%** (DeiT-Small) | Clean Acc (%) ↑ | 72.67 ± 0.50 | 72.87 ± 0.52 | **73.84** | 73.24 | 69.45 | Flattest top-tier basin (`320.3` vs. `343.5` AdaBelief); $35.9\%$ lower variance than AdaBelief |
 | **Pascal VOC 2007** (Faster R-CNN) | mAP@50 (%) ↑ | **80.28 ± 0.66** | 80.15 ± 0.61 | 79.17 | 78.99 | 55.79 | **#1 among modern adaptive methods** ($4/5$ vs. AdamW/AdaBelief, $5/5$ vs. SAM/Lion); Lion collapses |
@@ -529,30 +557,38 @@ Place the finalized 300-DPI paper figures in `figures/` to render the live telem
 
 ## Repository Structure
 
-All **9 experimental studies (440 runs)** reported in the manuscript are reproduced by the following 8 self-contained PyTorch scripts (designed for offline multi-GPU Kaggle / Linux reproducibility with atomic auto-resume) plus the figure polishing utility:
+This repository hosts all **8 self-contained experimental notebooks** and **9 verified 5-seed JSON result logs** covering all **$440$ runs** reported in the manuscript:
 
 ```text
 AdaCUSUM/
+├── Exp1_AGNews_BERT_Noise_and_Calib.ipynb                   # Sec. 5.1 & 5.7.2: BERT-base / AG News (10%/30% noise + calib.)
+├── Exp1. agnews_metrics_5seeds_causal_v9.json               # Raw 5-seed metrics (90 runs, 9 optimizers x 2 noise levels)
+├── Exp1. agnews_calibration_5seeds_causal_v9.json           # Raw 5-seed calibration verification (10 runs)
+├── Exp2_ImageNet100_ConvNeXt_Clean.ipynb                    # Sec. 5.2: ConvNeXt-Tiny / ImageNet-100 clean scalability
+├── Exp2. imagenet100_metrics_causal_5seeds_v4.json          # Raw 5-seed metrics (45 runs)
+├── Exp3_CIFAR100_DeiT_VisionNoise.ipynb                     # Sec. 5.3: DeiT-Small / CIFAR-100 (20%/40%, homogeneous math_sdp)
+├── Exp3. cifar100_deit_noise_5seeds_causal_v4_homog.json    # Raw 5-seed metrics (90 runs)
+├── Exp4_PascalVOC_FasterRCNN_Detection.ipynb                # Sec. 5.4: Faster R-CNN / Pascal VOC 2007 object detection
+├── Exp4. detection_metrics_causal_5seeds_v5.json            # Raw 5-seed metrics (45 runs)
+├── Exp5_IMDB50K_DistilBERT_NonStatStress.ipynb              # Sec. 5.5: DistilBERT / IMDB 50K non-stationary stress
+├── Exp5. imdb_nonstationary_9opts_5seeds_causal_v3.json     # Raw 5-seed metrics (45 runs)
+├── Exp6_GPT2_WikiText2_NonStatStress.ipynb                  # Sec. 5.6.1–5.6.3: GPT-2 Small / WikiText-2 non-stationary LM
+├── Exp6. gpt2_wikitext2_9opts_5seeds_causal_v3.json         # Raw 5-seed metrics (45 runs)
+├── Exp7_GPT2_WikiText2_Clipping_Study.ipynb                 # Sec. 5.6.4: GPT-2 Small vs. Clip(1.0), AutoClip & ZClip
+├── Exp7. gpt2_clipping_comparison_5seeds_v1.json            # Raw 5-seed metrics & clean/shard diagnostics (30 runs)
+├── Exp8_IMDB50K_DistilBERT_Ablation.ipynb                   # Sec. 5.7.1: DistilBERT / IMDB 50K ablation & sensitivity
+├── Exp8. imdb_ablation_sensitivity_5seeds_causal_v4.json    # Raw 5-seed metrics (40 runs, 8 configurations)
 ├── adacusum/
 │   ├── __init__.py
-│   └── adacusum.py                                    # Standalone causal AdaCUSUM optimizer (Algorithm 1)
-├── experiments/
-│   ├── 01_sec5_1_and_5_7_2_agnews_bert.py             # BERT-base / AG News (10%/30% noise) + Calibration Verification (100 runs)
-│   ├── 02_sec5_2_imagenet100_convnext.py              # ConvNeXt-Tiny / ImageNet-100 clean scalability (45 runs)
-│   ├── 03_sec5_3_cifar100_deit_homogeneous.py         # DeiT-Small / CIFAR-100 (20%/40% noise, math_sdp homogeneous, 90 runs)
-│   ├── 04_sec5_4_pascalvoc_fasterrcnn.py              # Faster R-CNN / Pascal VOC 2007 object detection (45 runs)
-│   ├── 05_sec5_5_imdb50k_distilbert_nonstat.py        # DistilBERT / IMDB 50K non-stationary corrupted-shard stress (45 runs)
-│   ├── 06_sec5_6_gpt2_wikitext2_nonstat.py            # GPT-2 Small / WikiText-2 non-stationary causal LM stress (45 runs)
-│   ├── 07_sec5_6_4_gpt2_clipping_complementarity.py   # GPT-2 Small vs. Clip(1.0), AutoClip & ZClip complementarity (30 runs)
-│   └── 08_sec5_7_1_imdb50k_ablation_sensitivity.py    # DistilBERT / IMDB 50K component isolation & sensitivity (40 runs)
-├── plotting/
-│   └── fix_all_3_figures_q1.py                        # Zero-overlap 300-DPI figure regenerator (Figs. 2b, 5a, 5b)
-├── figures/                                           # Publication-ready 300-DPI PNG figures from the manuscript
+│   └── adacusum.py                                          # Standalone causal AdaCUSUM optimizer (Algorithm 1)
+├── figures/                                                 # Publication-ready 300-DPI PNG figures
 ├── assets/
-│   └── adacusum_flowchart.png                         # Algorithm flowchart
+│   └── adacusum_flowchart.png                               # Algorithm flowchart
 ├── LICENSE
 └── README.md
 ```
+
+> **Note on file names:** The raw JSON logs currently contain a space after the experiment prefix (e.g., `Exp1. agnews_...`). To avoid broken links on GitHub, either rename them to remove the space (e.g., `Exp1.agnews_...`) or URL-encode the space as `%20` in the links above. The links in the "Reproducible Notebooks" table already use `%20`.
 
 ---
 
@@ -571,6 +607,9 @@ If you find **AdaCUSUM** or this multi-modal non-stationary benchmark suite usef
 ```
 
 ---
+
+
+
 
 ## License
 

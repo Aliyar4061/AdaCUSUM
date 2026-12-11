@@ -1,0 +1,2178 @@
+{
+    "adacusum_r0": [
+        {
+            "test_acc": 0.87664,
+            "last_epoch_acc": 0.87664,
+            "test_precision": 0.8664383561643836,
+            "test_recall": 0.89056,
+            "test_f1": 0.8766160923443956,
+            "test_specificity": 0.86272,
+            "test_auc": 0.9358080416000001,
+            "test_mcc": 0.753572090510535,
+            "best_epoch": 3,
+            "clean_train_acc": 0.933,
+            "noisy_memorization": 0.2208,
+            "last_noisy_memorization": 0.2208,
+            "sharpness": 36.37720540046692,
+            "peak_vram_mb": 4171.09375,
+            "avg_epoch_time": 111.35529732704163,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    1.0289690729522705,
+                    0.6252443914794922,
+                    0.6013709204101563
+                ],
+                "val_acc": [
+                    0.83348,
+                    0.87184,
+                    0.87664
+                ],
+                "clean_train_acc": [
+                    0.8578,
+                    0.9212,
+                    0.933
+                ],
+                "noisy_train_acc": [
+                    0.2094,
+                    0.2118,
+                    0.2208
+                ],
+                "epoch_time": [
+                    110.4981095790863,
+                    110.9274640083313,
+                    112.64031839370728
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "config_key": "adacusum_r0"
+        },
+        {
+            "test_acc": 0.87908,
+            "last_epoch_acc": 0.87908,
+            "test_precision": 0.8875439600883291,
+            "test_recall": 0.86816,
+            "test_f1": 0.8790655790056603,
+            "test_specificity": 0.89,
+            "test_auc": 0.9374687392000001,
+            "test_mcc": 0.7583408804118345,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9304,
+            "noisy_memorization": 0.2184,
+            "last_noisy_memorization": 0.2184,
+            "sharpness": 29.841553483009335,
+            "peak_vram_mb": 4170.5849609375,
+            "avg_epoch_time": 113.94681072235107,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.9778786680221557,
+                    0.6627372540473938,
+                    0.5787595635986328
+                ],
+                "val_acc": [
+                    0.83688,
+                    0.87872,
+                    0.87908
+                ],
+                "clean_train_acc": [
+                    0.868,
+                    0.9238,
+                    0.9304
+                ],
+                "noisy_train_acc": [
+                    0.2136,
+                    0.2046,
+                    0.2184
+                ],
+                "epoch_time": [
+                    114.0013313293457,
+                    113.85594940185547,
+                    113.98315143585205
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "config_key": "adacusum_r0"
+        },
+        {
+            "test_acc": 0.87416,
+            "last_epoch_acc": 0.87416,
+            "test_precision": 0.8796266233766233,
+            "test_recall": 0.86696,
+            "test_f1": 0.8741534761162019,
+            "test_specificity": 0.88136,
+            "test_auc": 0.9362208256,
+            "test_mcc": 0.7483975978858317,
+            "best_epoch": 3,
+            "clean_train_acc": 0.931,
+            "noisy_memorization": 0.2156,
+            "last_noisy_memorization": 0.2156,
+            "sharpness": 34.62954356193542,
+            "peak_vram_mb": 4170.5849609375,
+            "avg_epoch_time": 114.03007038434346,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.9107777796554566,
+                    0.5930694384384155,
+                    0.5825823803520203
+                ],
+                "val_acc": [
+                    0.80132,
+                    0.86536,
+                    0.87416
+                ],
+                "clean_train_acc": [
+                    0.8366,
+                    0.9138,
+                    0.931
+                ],
+                "noisy_train_acc": [
+                    0.2616,
+                    0.2266,
+                    0.2156
+                ],
+                "epoch_time": [
+                    114.13432049751282,
+                    113.98514890670776,
+                    113.97074174880981
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "config_key": "adacusum_r0"
+        },
+        {
+            "test_acc": 0.87644,
+            "last_epoch_acc": 0.87384,
+            "test_precision": 0.8782860358549722,
+            "test_recall": 0.874,
+            "test_f1": 0.8764392643688044,
+            "test_specificity": 0.87888,
+            "test_auc": 0.9365242784,
+            "test_mcc": 0.7528889648528557,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9238,
+            "noisy_memorization": 0.214,
+            "last_noisy_memorization": 0.233,
+            "sharpness": 50.310743169784544,
+            "peak_vram_mb": 4170.5849609375,
+            "avg_epoch_time": 113.97510274251302,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    1.0215807151412963,
+                    0.6279491549682618,
+                    0.5808424627685547
+                ],
+                "val_acc": [
+                    0.76472,
+                    0.87644,
+                    0.87384
+                ],
+                "clean_train_acc": [
+                    0.7926,
+                    0.9238,
+                    0.9294
+                ],
+                "noisy_train_acc": [
+                    0.2982,
+                    0.214,
+                    0.233
+                ],
+                "epoch_time": [
+                    113.94108772277832,
+                    113.97282767295837,
+                    114.01139283180237
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "config_key": "adacusum_r0"
+        },
+        {
+            "test_acc": 0.87652,
+            "last_epoch_acc": 0.87652,
+            "test_precision": 0.8826733880803317,
+            "test_recall": 0.86848,
+            "test_f1": 0.8765120175392329,
+            "test_specificity": 0.88456,
+            "test_auc": 0.9372122368,
+            "test_mcc": 0.7531373743046275,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9288,
+            "noisy_memorization": 0.209,
+            "last_noisy_memorization": 0.209,
+            "sharpness": 33.01374668598175,
+            "peak_vram_mb": 4170.5849609375,
+            "avg_epoch_time": 113.91735132535298,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.9323641068267823,
+                    0.6063372113418579,
+                    0.6149049560737609
+                ],
+                "val_acc": [
+                    0.75672,
+                    0.87548,
+                    0.87652
+                ],
+                "clean_train_acc": [
+                    0.7834,
+                    0.92,
+                    0.9288
+                ],
+                "noisy_train_acc": [
+                    0.3008,
+                    0.1982,
+                    0.209
+                ],
+                "epoch_time": [
+                    113.94214296340942,
+                    113.85004997253418,
+                    113.95986104011536
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "config_key": "adacusum_r0"
+        }
+    ],
+    "spike_only": [
+        {
+            "test_acc": 0.87168,
+            "last_epoch_acc": 0.87168,
+            "test_precision": 0.8627986881149461,
+            "test_recall": 0.88392,
+            "test_f1": 0.8716607725249539,
+            "test_specificity": 0.85944,
+            "test_auc": 0.9346929216,
+            "test_mcc": 0.7435828369819806,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9272,
+            "noisy_memorization": 0.2292,
+            "last_noisy_memorization": 0.2292,
+            "sharpness": 30.459506645202634,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.60092608133952,
+            "spike_step_mean_gate": 0.8224107287824154,
+            "clean_step_mean_gate": 0.8949378177785037,
+            "history": {
+                "train_loss": [
+                    1.0640309231185914,
+                    0.6391864190673828,
+                    0.6151802472114563
+                ],
+                "val_acc": [
+                    0.80388,
+                    0.85884,
+                    0.87168
+                ],
+                "clean_train_acc": [
+                    0.8282,
+                    0.9024,
+                    0.9272
+                ],
+                "noisy_train_acc": [
+                    0.2544,
+                    0.2188,
+                    0.2292
+                ],
+                "epoch_time": [
+                    117.75718545913696,
+                    117.5280773639679,
+                    117.5175154209137
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.17235494880546076,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.8929575559629108,
+            "min_gate": 0.25321877002716064,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "config_key": "spike_only"
+        },
+        {
+            "test_acc": 0.80132,
+            "last_epoch_acc": 0.80132,
+            "test_precision": 0.8111524163568773,
+            "test_recall": 0.78552,
+            "test_f1": 0.8012703891399449,
+            "test_specificity": 0.81712,
+            "test_auc": 0.8820718975999999,
+            "test_mcc": 0.602941111626494,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8108,
+            "noisy_memorization": 0.2298,
+            "last_noisy_memorization": 0.2298,
+            "sharpness": 43.33370859146118,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.45248055458069,
+            "spike_step_mean_gate": 0.25000984594225883,
+            "clean_step_mean_gate": 0.2633962890103903,
+            "history": {
+                "train_loss": [
+                    1.0334330504226685,
+                    0.7861930713272095,
+                    0.712653007774353
+                ],
+                "val_acc": [
+                    0.64936,
+                    0.78136,
+                    0.80132
+                ],
+                "clean_train_acc": [
+                    0.666,
+                    0.7926,
+                    0.8108
+                ],
+                "noisy_train_acc": [
+                    0.3854,
+                    0.2548,
+                    0.2298
+                ],
+                "epoch_time": [
+                    117.55642557144165,
+                    117.38496899604797,
+                    117.41604709625244
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.9863713798977853,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.2630314115161993,
+            "min_gate": 0.2500046491622925,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "config_key": "spike_only"
+        },
+        {
+            "test_acc": 0.872,
+            "last_epoch_acc": 0.872,
+            "test_precision": 0.8777416734362307,
+            "test_recall": 0.8644,
+            "test_f1": 0.8719926062929395,
+            "test_specificity": 0.8796,
+            "test_auc": 0.9343446272,
+            "test_mcc": 0.7440859617757434,
+            "best_epoch": 3,
+            "clean_train_acc": 0.924,
+            "noisy_memorization": 0.2196,
+            "last_noisy_memorization": 0.2196,
+            "sharpness": 43.79645507812501,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.49006549517314,
+            "spike_step_mean_gate": 0.9614852070808411,
+            "clean_step_mean_gate": 0.8402734301044945,
+            "history": {
+                "train_loss": [
+                    0.9535258409881592,
+                    0.6055386511230468,
+                    0.59451286195755
+                ],
+                "val_acc": [
+                    0.74276,
+                    0.86212,
+                    0.872
+                ],
+                "clean_train_acc": [
+                    0.7836,
+                    0.9034,
+                    0.924
+                ],
+                "noisy_train_acc": [
+                    0.3404,
+                    0.2258,
+                    0.2196
+                ],
+                "epoch_time": [
+                    117.49843287467957,
+                    117.55470657348633,
+                    117.41705703735352
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.2555366269165247,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.8419253793648195,
+            "min_gate": 0.250164270401001,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "config_key": "spike_only"
+        },
+        {
+            "test_acc": 0.81452,
+            "last_epoch_acc": 0.81452,
+            "test_precision": 0.8210173920143709,
+            "test_recall": 0.8044,
+            "test_f1": 0.814501002231443,
+            "test_specificity": 0.82464,
+            "test_auc": 0.8959913696,
+            "test_mcc": 0.6291688851087773,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8284,
+            "noisy_memorization": 0.2108,
+            "last_noisy_memorization": 0.2108,
+            "sharpness": 22.177701854705813,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.5737407207489,
+            "spike_step_mean_gate": 0.25000908741584194,
+            "clean_step_mean_gate": 0.2719021584142981,
+            "history": {
+                "train_loss": [
+                    1.0777185285949706,
+                    0.7275500955200195,
+                    0.7054187890243531
+                ],
+                "val_acc": [
+                    0.69528,
+                    0.80376,
+                    0.81452
+                ],
+                "clean_train_acc": [
+                    0.698,
+                    0.814,
+                    0.8284
+                ],
+                "noisy_train_acc": [
+                    0.3244,
+                    0.224,
+                    0.2108
+                ],
+                "epoch_time": [
+                    117.62441778182983,
+                    117.55138969421387,
+                    117.545414686203
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.9778156996587031,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.271416475951875,
+            "min_gate": 0.2500046491622925,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "config_key": "spike_only"
+        },
+        {
+            "test_acc": 0.8146,
+            "last_epoch_acc": 0.8146,
+            "test_precision": 0.8191187210906435,
+            "test_recall": 0.80752,
+            "test_f1": 0.8145907060995703,
+            "test_specificity": 0.82168,
+            "test_auc": 0.8962841631999999,
+            "test_mcc": 0.629263088549124,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8296,
+            "noisy_memorization": 0.206,
+            "last_noisy_memorization": 0.206,
+            "sharpness": 21.92723398208618,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.48572977383931,
+            "spike_step_mean_gate": 0.2500046491622925,
+            "clean_step_mean_gate": 0.26554472473299895,
+            "history": {
+                "train_loss": [
+                    0.9846248517227173,
+                    0.7108472729873657,
+                    0.7335730688095092
+                ],
+                "val_acc": [
+                    0.66576,
+                    0.79976,
+                    0.8146
+                ],
+                "clean_train_acc": [
+                    0.672,
+                    0.812,
+                    0.8296
+                ],
+                "noisy_train_acc": [
+                    0.3522,
+                    0.2178,
+                    0.206
+                ],
+                "epoch_time": [
+                    117.66441702842712,
+                    117.44900727272034,
+                    117.34376502037048
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.979557069846678,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.2652799875001079,
+            "min_gate": 0.2500046491622925,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "config_key": "spike_only"
+        }
+    ],
+    "drift_only": [
+        {
+            "test_acc": 0.87808,
+            "last_epoch_acc": 0.87808,
+            "test_precision": 0.8661295320731329,
+            "test_recall": 0.8944,
+            "test_f1": 0.8780475188834935,
+            "test_specificity": 0.86176,
+            "test_auc": 0.9367350911999999,
+            "test_mcc": 0.7565631170684822,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9324,
+            "noisy_memorization": 0.2196,
+            "last_noisy_memorization": 0.2196,
+            "sharpness": 33.65254923343659,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.67831826210022,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    1.0265367805480956,
+                    0.6236684069824219,
+                    0.6004537503242493
+                ],
+                "val_acc": [
+                    0.8428,
+                    0.83808,
+                    0.87808
+                ],
+                "clean_train_acc": [
+                    0.873,
+                    0.893,
+                    0.9324
+                ],
+                "noisy_train_acc": [
+                    0.2092,
+                    0.2584,
+                    0.2196
+                ],
+                "epoch_time": [
+                    117.58141374588013,
+                    117.66419124603271,
+                    117.78934979438782
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.13993174061433447,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 5.968294620513916,
+            "seed": 42,
+            "config_key": "drift_only"
+        },
+        {
+            "test_acc": 0.8778,
+            "last_epoch_acc": 0.8778,
+            "test_precision": 0.885101524912338,
+            "test_recall": 0.86832,
+            "test_f1": 0.8777890168500599,
+            "test_specificity": 0.88728,
+            "test_auc": 0.9372150431999999,
+            "test_mcc": 0.7557358487759289,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9302,
+            "noisy_memorization": 0.2148,
+            "last_noisy_memorization": 0.2148,
+            "sharpness": 29.76148128032684,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.51041825612386,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.968148779258728,
+                    0.6645823077583313,
+                    0.5806717254829407
+                ],
+                "val_acc": [
+                    0.83348,
+                    0.87404,
+                    0.8778
+                ],
+                "clean_train_acc": [
+                    0.8578,
+                    0.9194,
+                    0.9302
+                ],
+                "noisy_train_acc": [
+                    0.2168,
+                    0.2046,
+                    0.2148
+                ],
+                "epoch_time": [
+                    117.52900648117065,
+                    117.50783801078796,
+                    117.49441027641296
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.13458262350936967,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 9.732772827148438,
+            "seed": 123,
+            "config_key": "drift_only"
+        },
+        {
+            "test_acc": 0.87548,
+            "last_epoch_acc": 0.87548,
+            "test_precision": 0.8789053039476871,
+            "test_recall": 0.87096,
+            "test_f1": 0.8754774559546161,
+            "test_specificity": 0.88,
+            "test_auc": 0.9363898912000002,
+            "test_mcc": 0.7509906867072059,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9294,
+            "noisy_memorization": 0.222,
+            "last_noisy_memorization": 0.222,
+            "sharpness": 37.76217567920685,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.53017950057983,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.9091552006912231,
+                    0.5909906908988952,
+                    0.5806067035102844
+                ],
+                "val_acc": [
+                    0.81904,
+                    0.8668,
+                    0.87548
+                ],
+                "clean_train_acc": [
+                    0.8566,
+                    0.9156,
+                    0.9294
+                ],
+                "noisy_train_acc": [
+                    0.2432,
+                    0.2284,
+                    0.222
+                ],
+                "epoch_time": [
+                    117.60149025917053,
+                    117.47734689712524,
+                    117.51170134544373
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.12776831345826234,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 7.143455982208252,
+            "seed": 777,
+            "config_key": "drift_only"
+        },
+        {
+            "test_acc": 0.87544,
+            "last_epoch_acc": 0.87416,
+            "test_precision": 0.8854936750451783,
+            "test_recall": 0.8624,
+            "test_f1": 0.8754188160161455,
+            "test_specificity": 0.88848,
+            "test_auc": 0.9362730752,
+            "test_mcc": 0.751135492013418,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9252,
+            "noisy_memorization": 0.2148,
+            "last_noisy_memorization": 0.2318,
+            "sharpness": 50.29698199272157,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.49090600013733,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    1.0174085783767701,
+                    0.6258167501831055,
+                    0.5783560073661804
+                ],
+                "val_acc": [
+                    0.73856,
+                    0.87544,
+                    0.87416
+                ],
+                "clean_train_acc": [
+                    0.7682,
+                    0.9252,
+                    0.9314
+                ],
+                "noisy_train_acc": [
+                    0.325,
+                    0.2148,
+                    0.2318
+                ],
+                "epoch_time": [
+                    117.66185927391052,
+                    117.43160009384155,
+                    117.37925863265991
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.11774744027303755,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 9.222747802734375,
+            "seed": 2024,
+            "config_key": "drift_only"
+        },
+        {
+            "test_acc": 0.87848,
+            "last_epoch_acc": 0.87848,
+            "test_precision": 0.8809792237075214,
+            "test_recall": 0.8752,
+            "test_f1": 0.8784786926251666,
+            "test_specificity": 0.88176,
+            "test_auc": 0.9364114688,
+            "test_mcc": 0.7569762878826245,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9292,
+            "noisy_memorization": 0.214,
+            "last_noisy_memorization": 0.214,
+            "sharpness": 31.970025749206542,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.56889867782593,
+            "spike_step_mean_gate": 1.0,
+            "clean_step_mean_gate": 1.0,
+            "history": {
+                "train_loss": [
+                    0.9205659879684448,
+                    0.6036042883300782,
+                    0.6113133385848999
+                ],
+                "val_acc": [
+                    0.77412,
+                    0.87764,
+                    0.87848
+                ],
+                "clean_train_acc": [
+                    0.802,
+                    0.922,
+                    0.9292
+                ],
+                "noisy_train_acc": [
+                    0.2842,
+                    0.1948,
+                    0.214
+                ],
+                "epoch_time": [
+                    117.44558715820312,
+                    117.68675661087036,
+                    117.5743522644043
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.11243611584327087,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 12.857585906982422,
+            "seed": 2025,
+            "config_key": "drift_only"
+        }
+    ],
+    "full_ref": [
+        {
+            "test_acc": 0.87872,
+            "last_epoch_acc": 0.87872,
+            "test_precision": 0.8661819306930693,
+            "test_recall": 0.89584,
+            "test_f1": 0.8786844430896368,
+            "test_specificity": 0.8616,
+            "test_auc": 0.9369691232,
+            "test_mcc": 0.7578843936307235,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9332,
+            "noisy_memorization": 0.218,
+            "last_noisy_memorization": 0.218,
+            "sharpness": 33.40321603775025,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.43427475293477,
+            "spike_step_mean_gate": 0.9825463630259037,
+            "clean_step_mean_gate": 0.9777038670422739,
+            "history": {
+                "train_loss": [
+                    1.0251093209838866,
+                    0.6235995336914063,
+                    0.6016919122409821
+                ],
+                "val_acc": [
+                    0.84244,
+                    0.83964,
+                    0.87872
+                ],
+                "clean_train_acc": [
+                    0.8688,
+                    0.893,
+                    0.9332
+                ],
+                "noisy_train_acc": [
+                    0.209,
+                    0.2538,
+                    0.218
+                ],
+                "epoch_time": [
+                    117.57856440544128,
+                    117.36833143234253,
+                    117.35592842102051
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.013651877133105802,
+            "drift_trigger_rate": 0.14334470989761092,
+            "mean_gate": 0.977836085362646,
+            "min_gate": 0.3833056688308716,
+            "max_cusum": 6.43651819229126,
+            "seed": 42,
+            "config_key": "full_ref"
+        },
+        {
+            "test_acc": 0.8792,
+            "last_epoch_acc": 0.8792,
+            "test_precision": 0.8817654639175257,
+            "test_recall": 0.87584,
+            "test_f1": 0.8791986362009232,
+            "test_specificity": 0.88256,
+            "test_auc": 0.9369091264,
+            "test_mcc": 0.7584171246452733,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9318,
+            "noisy_memorization": 0.2146,
+            "last_noisy_memorization": 0.2146,
+            "sharpness": 31.048426837921138,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.47294918696086,
+            "spike_step_mean_gate": 0.9737248380978902,
+            "clean_step_mean_gate": 0.974731063362596,
+            "history": {
+                "train_loss": [
+                    0.9779939444351197,
+                    0.6613901434326172,
+                    0.579093682899475
+                ],
+                "val_acc": [
+                    0.8622,
+                    0.87764,
+                    0.8792
+                ],
+                "clean_train_acc": [
+                    0.884,
+                    0.9226,
+                    0.9318
+                ],
+                "noisy_train_acc": [
+                    0.1802,
+                    0.2028,
+                    0.2146
+                ],
+                "epoch_time": [
+                    117.45450735092163,
+                    117.4310233592987,
+                    117.53331685066223
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.013651877133105802,
+            "drift_trigger_rate": 0.15017064846416384,
+            "mean_gate": 0.9747053067431922,
+            "min_gate": 0.3358609676361084,
+            "max_cusum": 10.468568801879883,
+            "seed": 123,
+            "config_key": "full_ref"
+        },
+        {
+            "test_acc": 0.87512,
+            "last_epoch_acc": 0.87512,
+            "test_precision": 0.8756007689843,
+            "test_recall": 0.87448,
+            "test_f1": 0.875119948849131,
+            "test_specificity": 0.87576,
+            "test_auc": 0.9361305344,
+            "test_mcc": 0.7502406145973631,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9284,
+            "noisy_memorization": 0.221,
+            "last_noisy_memorization": 0.221,
+            "sharpness": 38.88056674003601,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.57110635439555,
+            "spike_step_mean_gate": 0.9728284254670143,
+            "clean_step_mean_gate": 0.9761887577737139,
+            "history": {
+                "train_loss": [
+                    0.9092645620727539,
+                    0.5907067242431641,
+                    0.5815434460639953
+                ],
+                "val_acc": [
+                    0.81856,
+                    0.86724,
+                    0.87512
+                ],
+                "clean_train_acc": [
+                    0.8558,
+                    0.9142,
+                    0.9284
+                ],
+                "noisy_train_acc": [
+                    0.2428,
+                    0.2288,
+                    0.221
+                ],
+                "epoch_time": [
+                    117.63568663597107,
+                    117.5457534790039,
+                    117.53187894821167
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.022146507666098807,
+            "drift_trigger_rate": 0.14310051107325383,
+            "mean_gate": 0.9761429610812887,
+            "min_gate": 0.2920185923576355,
+            "max_cusum": 8.144489288330078,
+            "seed": 777,
+            "config_key": "full_ref"
+        },
+        {
+            "test_acc": 0.87628,
+            "last_epoch_acc": 0.87496,
+            "test_precision": 0.8855643905238134,
+            "test_recall": 0.86424,
+            "test_f1": 0.8762620627506357,
+            "test_specificity": 0.88832,
+            "test_auc": 0.9359939488,
+            "test_mcc": 0.752778279534432,
+            "best_epoch": 2,
+            "clean_train_acc": 0.923,
+            "noisy_memorization": 0.215,
+            "last_noisy_memorization": 0.2304,
+            "sharpness": 45.973899068832395,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.47752292950948,
+            "spike_step_mean_gate": 0.9820268841890188,
+            "clean_step_mean_gate": 0.9773608421155919,
+            "history": {
+                "train_loss": [
+                    1.0172985667037964,
+                    0.6260556811523438,
+                    0.57947518491745
+                ],
+                "val_acc": [
+                    0.74272,
+                    0.87628,
+                    0.87496
+                ],
+                "clean_train_acc": [
+                    0.7718,
+                    0.923,
+                    0.9298
+                ],
+                "noisy_train_acc": [
+                    0.323,
+                    0.215,
+                    0.2304
+                ],
+                "epoch_time": [
+                    117.4678966999054,
+                    117.49242782592773,
+                    117.47224426269531
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.017064846416382253,
+            "drift_trigger_rate": 0.1296928327645051,
+            "mean_gate": 0.977464354994354,
+            "min_gate": 0.26146602630615234,
+            "max_cusum": 10.136539459228516,
+            "seed": 2024,
+            "config_key": "full_ref"
+        },
+        {
+            "test_acc": 0.87748,
+            "last_epoch_acc": 0.87736,
+            "test_precision": 0.879942024317578,
+            "test_recall": 0.87424,
+            "test_f1": 0.8774787138205462,
+            "test_specificity": 0.88072,
+            "test_auc": 0.9374968768,
+            "test_mcc": 0.7549758510353872,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9218,
+            "noisy_memorization": 0.1944,
+            "last_noisy_memorization": 0.2106,
+            "sharpness": 28.99015051841736,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.56291580200195,
+            "spike_step_mean_gate": 0.9770653128623963,
+            "clean_step_mean_gate": 0.9771635093350137,
+            "history": {
+                "train_loss": [
+                    0.9220974877929687,
+                    0.6036122173690796,
+                    0.6119797759628296
+                ],
+                "val_acc": [
+                    0.78128,
+                    0.87748,
+                    0.87736
+                ],
+                "clean_train_acc": [
+                    0.8092,
+                    0.9218,
+                    0.9292
+                ],
+                "noisy_train_acc": [
+                    0.277,
+                    0.1944,
+                    0.2106
+                ],
+                "epoch_time": [
+                    117.55406355857849,
+                    117.57294011116028,
+                    117.56174373626709
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.015332197614991482,
+            "drift_trigger_rate": 0.11754684838160136,
+            "mean_gate": 0.977161836481988,
+            "min_gate": 0.2634792923927307,
+            "max_cusum": 13.370298385620117,
+            "seed": 2025,
+            "config_key": "full_ref"
+        }
+    ],
+    "tau_1_5": [
+        {
+            "test_acc": 0.87876,
+            "last_epoch_acc": 0.87876,
+            "test_precision": 0.8656831698462965,
+            "test_recall": 0.89664,
+            "test_f1": 0.8787212278557066,
+            "test_specificity": 0.86088,
+            "test_auc": 0.9368558976000001,
+            "test_mcc": 0.7580048148311176,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9322,
+            "noisy_memorization": 0.2104,
+            "last_noisy_memorization": 0.2104,
+            "sharpness": 35.79323778152466,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.43552406628926,
+            "spike_step_mean_gate": 0.9534296132624149,
+            "clean_step_mean_gate": 0.9481057656438727,
+            "history": {
+                "train_loss": [
+                    1.0286624613189697,
+                    0.6244991955184936,
+                    0.6058883630371094
+                ],
+                "val_acc": [
+                    0.8434,
+                    0.85044,
+                    0.87876
+                ],
+                "clean_train_acc": [
+                    0.8738,
+                    0.904,
+                    0.9322
+                ],
+                "noisy_train_acc": [
+                    0.2044,
+                    0.2382,
+                    0.2104
+                ],
+                "epoch_time": [
+                    117.35123801231384,
+                    117.49308204650879,
+                    117.46225214004517
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.1075085324232082,
+            "drift_trigger_rate": 0.15358361774744028,
+            "mean_gate": 0.9482511266710002,
+            "min_gate": 0.30904221534729004,
+            "max_cusum": 6.4976582527160645,
+            "seed": 42,
+            "config_key": "tau_1_5"
+        },
+        {
+            "test_acc": 0.87812,
+            "last_epoch_acc": 0.87812,
+            "test_precision": 0.8822482814395471,
+            "test_recall": 0.87272,
+            "test_f1": 0.8781164458755617,
+            "test_specificity": 0.88352,
+            "test_auc": 0.9368303840000001,
+            "test_mcc": 0.7562841077753857,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9278,
+            "noisy_memorization": 0.2188,
+            "last_noisy_memorization": 0.2188,
+            "sharpness": 31.266780366897585,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.44250893592834,
+            "spike_step_mean_gate": 0.9443032463391622,
+            "clean_step_mean_gate": 0.9455155231280419,
+            "history": {
+                "train_loss": [
+                    0.9752094989776612,
+                    0.6625696948242188,
+                    0.581216225605011
+                ],
+                "val_acc": [
+                    0.85116,
+                    0.87744,
+                    0.87812
+                ],
+                "clean_train_acc": [
+                    0.8748,
+                    0.9206,
+                    0.9278
+                ],
+                "noisy_train_acc": [
+                    0.201,
+                    0.206,
+                    0.2188
+                ],
+                "epoch_time": [
+                    117.60256457328796,
+                    117.39581298828125,
+                    117.32914924621582
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.11092150170648464,
+            "drift_trigger_rate": 0.1689419795221843,
+            "mean_gate": 0.9454844921522173,
+            "min_gate": 0.2840505838394165,
+            "max_cusum": 10.49297046661377,
+            "seed": 123,
+            "config_key": "tau_1_5"
+        },
+        {
+            "test_acc": 0.87512,
+            "last_epoch_acc": 0.87512,
+            "test_precision": 0.8742816091954023,
+            "test_recall": 0.87624,
+            "test_f1": 0.8751198433503315,
+            "test_specificity": 0.874,
+            "test_auc": 0.9359779488,
+            "test_mcc": 0.7502418822091952,
+            "best_epoch": 3,
+            "clean_train_acc": 0.927,
+            "noisy_memorization": 0.217,
+            "last_noisy_memorization": 0.217,
+            "sharpness": 38.80479667663574,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.52049660682678,
+            "spike_step_mean_gate": 0.9422540366649628,
+            "clean_step_mean_gate": 0.9481465884440922,
+            "history": {
+                "train_loss": [
+                    0.9102529091644287,
+                    0.5916895410346985,
+                    0.5844666888236999
+                ],
+                "val_acc": [
+                    0.81752,
+                    0.86484,
+                    0.87512
+                ],
+                "clean_train_acc": [
+                    0.8538,
+                    0.9104,
+                    0.927
+                ],
+                "noisy_train_acc": [
+                    0.2434,
+                    0.2302,
+                    0.217
+                ],
+                "epoch_time": [
+                    117.58434295654297,
+                    117.42392802238464,
+                    117.55321884155273
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.09369676320272573,
+            "drift_trigger_rate": 0.1567291311754685,
+            "mean_gate": 0.9480662810944618,
+            "min_gate": 0.2729785442352295,
+            "max_cusum": 8.24907112121582,
+            "seed": 777,
+            "config_key": "tau_1_5"
+        },
+        {
+            "test_acc": 0.8764,
+            "last_epoch_acc": 0.87484,
+            "test_precision": 0.8842698464554067,
+            "test_recall": 0.86616,
+            "test_f1": 0.8763870382415011,
+            "test_specificity": 0.88664,
+            "test_auc": 0.9360122464,
+            "test_mcc": 0.7529579232826659,
+            "best_epoch": 2,
+            "clean_train_acc": 0.922,
+            "noisy_memorization": 0.2152,
+            "last_noisy_memorization": 0.2302,
+            "sharpness": 38.49075672626495,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.4756048520406,
+            "spike_step_mean_gate": 0.9613806100992056,
+            "clean_step_mean_gate": 0.9502047541669942,
+            "history": {
+                "train_loss": [
+                    1.0168920628738403,
+                    0.6273416152954101,
+                    0.5824035052871704
+                ],
+                "val_acc": [
+                    0.76512,
+                    0.8764,
+                    0.87484
+                ],
+                "clean_train_acc": [
+                    0.7936,
+                    0.922,
+                    0.9292
+                ],
+                "noisy_train_acc": [
+                    0.3034,
+                    0.2152,
+                    0.2302
+                ],
+                "epoch_time": [
+                    117.45383834838867,
+                    117.55432868003845,
+                    117.4186475276947
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.07679180887372014,
+            "drift_trigger_rate": 0.14675767918088736,
+            "mean_gate": 0.9504526827115655,
+            "min_gate": 0.2614562511444092,
+            "max_cusum": 10.135120391845703,
+            "seed": 2024,
+            "config_key": "tau_1_5"
+        },
+        {
+            "test_acc": 0.87696,
+            "last_epoch_acc": 0.87696,
+            "test_precision": 0.8775036051914757,
+            "test_recall": 0.87624,
+            "test_f1": 0.876959936216031,
+            "test_specificity": 0.87768,
+            "test_auc": 0.9366998592,
+            "test_mcc": 0.7539207816654716,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9282,
+            "noisy_memorization": 0.2116,
+            "last_noisy_memorization": 0.2116,
+            "sharpness": 31.82492134094238,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.48629411061604,
+            "spike_step_mean_gate": 0.9414071142673492,
+            "clean_step_mean_gate": 0.9466580598771676,
+            "history": {
+                "train_loss": [
+                    0.9219258005523682,
+                    0.604789043006897,
+                    0.6156237689018249
+                ],
+                "val_acc": [
+                    0.77408,
+                    0.87648,
+                    0.87696
+                ],
+                "clean_train_acc": [
+                    0.8044,
+                    0.9202,
+                    0.9282
+                ],
+                "noisy_train_acc": [
+                    0.2826,
+                    0.195,
+                    0.2116
+                ],
+                "epoch_time": [
+                    117.52658128738403,
+                    117.45176696777344,
+                    117.48053407669067
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.09710391822827939,
+            "drift_trigger_rate": 0.13798977853492334,
+            "mean_gate": 0.9465686059485505,
+            "min_gate": 0.26218563318252563,
+            "max_cusum": 13.436580657958984,
+            "seed": 2025,
+            "config_key": "tau_1_5"
+        }
+    ],
+    "tau_3_0": [
+        {
+            "test_acc": 0.8782,
+            "last_epoch_acc": 0.8782,
+            "test_precision": 0.8653682664811809,
+            "test_recall": 0.89576,
+            "test_f1": 0.8781624309469672,
+            "test_specificity": 0.86064,
+            "test_auc": 0.9368227520000001,
+            "test_mcc": 0.7568669092899833,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9318,
+            "noisy_memorization": 0.2162,
+            "last_noisy_memorization": 0.2162,
+            "sharpness": 35.12616959095001,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.43649323781331,
+            "spike_step_mean_gate": 0.9974249862134457,
+            "clean_step_mean_gate": 0.9961378313993153,
+            "history": {
+                "train_loss": [
+                    1.028496230659485,
+                    0.6235907793807983,
+                    0.6022762951850891
+                ],
+                "val_acc": [
+                    0.84564,
+                    0.84052,
+                    0.8782
+                ],
+                "clean_train_acc": [
+                    0.8772,
+                    0.8918,
+                    0.9318
+                ],
+                "noisy_train_acc": [
+                    0.2042,
+                    0.2522,
+                    0.2162
+                ],
+                "epoch_time": [
+                    117.52678775787354,
+                    117.42693781852722,
+                    117.35575413703918
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0017064846416382253,
+            "drift_trigger_rate": 0.14334470989761092,
+            "mean_gate": 0.9961729755580628,
+            "min_gate": 0.7076042294502258,
+            "max_cusum": 6.166244029998779,
+            "seed": 42,
+            "config_key": "tau_3_0"
+        },
+        {
+            "test_acc": 0.87896,
+            "last_epoch_acc": 0.87896,
+            "test_precision": 0.8849341784495368,
+            "test_recall": 0.8712,
+            "test_f1": 0.8789527108227593,
+            "test_specificity": 0.88672,
+            "test_auc": 0.9374056159999999,
+            "test_mcc": 0.7580112967401269,
+            "best_epoch": 3,
+            "clean_train_acc": 0.93,
+            "noisy_memorization": 0.215,
+            "last_noisy_memorization": 0.215,
+            "sharpness": 30.062840538024904,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.46273001035054,
+            "spike_step_mean_gate": 0.9946666806936264,
+            "clean_step_mean_gate": 0.9948389875700929,
+            "history": {
+                "train_loss": [
+                    0.9680307983398437,
+                    0.6636819079971313,
+                    0.5802011462211609
+                ],
+                "val_acc": [
+                    0.85096,
+                    0.876,
+                    0.87896
+                ],
+                "clean_train_acc": [
+                    0.8744,
+                    0.9208,
+                    0.93
+                ],
+                "noisy_train_acc": [
+                    0.1916,
+                    0.2048,
+                    0.215
+                ],
+                "epoch_time": [
+                    117.51105666160583,
+                    117.43436074256897,
+                    117.44277262687683
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0034071550255536627,
+            "drift_trigger_rate": 0.12776831345826234,
+            "mean_gate": 0.9948342909601722,
+            "min_gate": 0.616421103477478,
+            "max_cusum": 10.328968048095703,
+            "seed": 123,
+            "config_key": "tau_3_0"
+        },
+        {
+            "test_acc": 0.87528,
+            "last_epoch_acc": 0.87528,
+            "test_precision": 0.8781234886345317,
+            "test_recall": 0.87152,
+            "test_f1": 0.8752782367335996,
+            "test_specificity": 0.87904,
+            "test_auc": 0.9362224608000002,
+            "test_mcc": 0.7505812231342488,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9304,
+            "noisy_memorization": 0.2242,
+            "last_noisy_memorization": 0.2242,
+            "sharpness": 40.21635977745056,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.44862961769104,
+            "spike_step_mean_gate": 0.995952196419239,
+            "clean_step_mean_gate": 0.9954348590501644,
+            "history": {
+                "train_loss": [
+                    0.9088130558013916,
+                    0.5905204906845093,
+                    0.5801397228813171
+                ],
+                "val_acc": [
+                    0.82016,
+                    0.86624,
+                    0.87528
+                ],
+                "clean_train_acc": [
+                    0.8596,
+                    0.914,
+                    0.9304
+                ],
+                "noisy_train_acc": [
+                    0.2428,
+                    0.232,
+                    0.2242
+                ],
+                "epoch_time": [
+                    117.47426986694336,
+                    117.4144229888916,
+                    117.45719599723816
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0017035775127768314,
+            "drift_trigger_rate": 0.1362862010221465,
+            "mean_gate": 0.9954419096446322,
+            "min_gate": 0.43951892852783203,
+            "max_cusum": 7.776183605194092,
+            "seed": 777,
+            "config_key": "tau_3_0"
+        },
+        {
+            "test_acc": 0.87608,
+            "last_epoch_acc": 0.87452,
+            "test_precision": 0.8870410011526428,
+            "test_recall": 0.86192,
+            "test_f1": 0.8760551483631557,
+            "test_specificity": 0.89024,
+            "test_auc": 0.9362396352000001,
+            "test_mcc": 0.7524618061377925,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9258,
+            "noisy_memorization": 0.2156,
+            "last_noisy_memorization": 0.2346,
+            "sharpness": 57.299282436370845,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.47129813830058,
+            "spike_step_mean_gate": 0.9973717148487384,
+            "clean_step_mean_gate": 0.9950953881153886,
+            "history": {
+                "train_loss": [
+                    1.016115050163269,
+                    0.6257220071411133,
+                    0.5778933544540406
+                ],
+                "val_acc": [
+                    0.74184,
+                    0.87608,
+                    0.87452
+                ],
+                "clean_train_acc": [
+                    0.7696,
+                    0.9258,
+                    0.9326
+                ],
+                "noisy_train_acc": [
+                    0.3206,
+                    0.2156,
+                    0.2346
+                ],
+                "epoch_time": [
+                    117.67033910751343,
+                    117.36956024169922,
+                    117.37399506568909
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.0034129692832764505,
+            "drift_trigger_rate": 0.12116040955631399,
+            "mean_gate": 0.9951458868313161,
+            "min_gate": 0.2615662217140198,
+            "max_cusum": 10.074272155761719,
+            "seed": 2024,
+            "config_key": "tau_3_0"
+        },
+        {
+            "test_acc": 0.878,
+            "last_epoch_acc": 0.87756,
+            "test_precision": 0.8799453200385976,
+            "test_recall": 0.87544,
+            "test_f1": 0.8779992004555601,
+            "test_specificity": 0.88056,
+            "test_auc": 0.9373686623999999,
+            "test_mcc": 0.756009909238024,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9218,
+            "noisy_memorization": 0.194,
+            "last_noisy_memorization": 0.2144,
+            "sharpness": 29.114801807403566,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.59996310869853,
+            "spike_step_mean_gate": 0.9968440890312195,
+            "clean_step_mean_gate": 0.9947252984270066,
+            "history": {
+                "train_loss": [
+                    0.9210936801528931,
+                    0.60330760679245,
+                    0.610953198890686
+                ],
+                "val_acc": [
+                    0.77684,
+                    0.878,
+                    0.87756
+                ],
+                "clean_train_acc": [
+                    0.803,
+                    0.9218,
+                    0.929
+                ],
+                "noisy_train_acc": [
+                    0.2824,
+                    0.194,
+                    0.2144
+                ],
+                "epoch_time": [
+                    117.63507866859436,
+                    117.53900504112244,
+                    117.62580561637878
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0034071550255536627,
+            "drift_trigger_rate": 0.11584327086882454,
+            "mean_gate": 0.9947613936672828,
+            "min_gate": 0.27610671520233154,
+            "max_cusum": 13.24009895324707,
+            "seed": 2025,
+            "config_key": "tau_3_0"
+        }
+    ],
+    "decay_0_50": [
+        {
+            "test_acc": 0.8752,
+            "last_epoch_acc": 0.8752,
+            "test_precision": 0.8597729364835839,
+            "test_recall": 0.89664,
+            "test_f1": 0.8751426063523754,
+            "test_specificity": 0.85376,
+            "test_auc": 0.9355704800000001,
+            "test_mcc": 0.7510908309552434,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9278,
+            "noisy_memorization": 0.2216,
+            "last_noisy_memorization": 0.2216,
+            "sharpness": 32.018403544425965,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.37120135625203,
+            "spike_step_mean_gate": 0.9507711417973042,
+            "clean_step_mean_gate": 0.9584213860202254,
+            "history": {
+                "train_loss": [
+                    1.0355697471237182,
+                    0.6274364227294922,
+                    0.6040685260105133
+                ],
+                "val_acc": [
+                    0.83496,
+                    0.87012,
+                    0.8752
+                ],
+                "clean_train_acc": [
+                    0.8574,
+                    0.9208,
+                    0.9278
+                ],
+                "noisy_train_acc": [
+                    0.2104,
+                    0.2186,
+                    0.2216
+                ],
+                "epoch_time": [
+                    117.38809323310852,
+                    117.39141654968262,
+                    117.33409428596497
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.042662116040955635,
+            "drift_trigger_rate": 0.010238907849829351,
+            "mean_gate": 0.9582125056318862,
+            "min_gate": 0.3833056688308716,
+            "max_cusum": 3.300697088241577,
+            "seed": 42,
+            "config_key": "decay_0_50"
+        },
+        {
+            "test_acc": 0.87628,
+            "last_epoch_acc": 0.876,
+            "test_precision": 0.8925143953934741,
+            "test_recall": 0.8556,
+            "test_f1": 0.8762270669704055,
+            "test_specificity": 0.89696,
+            "test_auc": 0.9376880256,
+            "test_mcc": 0.753204510247865,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9242,
+            "noisy_memorization": 0.212,
+            "last_noisy_memorization": 0.2298,
+            "sharpness": 29.33632547855377,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.40525841712952,
+            "spike_step_mean_gate": 0.9568890333175659,
+            "clean_step_mean_gate": 0.9578643814903633,
+            "history": {
+                "train_loss": [
+                    0.97527221118927,
+                    0.6624192504882812,
+                    0.5779281897163391
+                ],
+                "val_acc": [
+                    0.8446,
+                    0.87628,
+                    0.876
+                ],
+                "clean_train_acc": [
+                    0.873,
+                    0.9242,
+                    0.9316
+                ],
+                "noisy_train_acc": [
+                    0.2114,
+                    0.212,
+                    0.2298
+                ],
+                "epoch_time": [
+                    117.41965317726135,
+                    117.34394001960754,
+                    117.45218205451965
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.04436860068259386,
+            "drift_trigger_rate": 0.015358361774744027,
+            "mean_gate": 0.9578394152402064,
+            "min_gate": 0.3358609676361084,
+            "max_cusum": 4.884609699249268,
+            "seed": 123,
+            "config_key": "decay_0_50"
+        },
+        {
+            "test_acc": 0.87504,
+            "last_epoch_acc": 0.87504,
+            "test_precision": 0.8790426908150065,
+            "test_recall": 0.86976,
+            "test_f1": 0.8750365162180137,
+            "test_specificity": 0.88032,
+            "test_auc": 0.9360805343999999,
+            "test_mcc": 0.7501218255586654,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9288,
+            "noisy_memorization": 0.2202,
+            "last_noisy_memorization": 0.2202,
+            "sharpness": 34.03028259277343,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.5620608329773,
+            "spike_step_mean_gate": 0.963062584400177,
+            "clean_step_mean_gate": 0.9619665940602621,
+            "history": {
+                "train_loss": [
+                    0.9113062937927247,
+                    0.5941594463920593,
+                    0.5838632122802735
+                ],
+                "val_acc": [
+                    0.79276,
+                    0.86256,
+                    0.87504
+                ],
+                "clean_train_acc": [
+                    0.827,
+                    0.9108,
+                    0.9288
+                ],
+                "noisy_train_acc": [
+                    0.2762,
+                    0.233,
+                    0.2202
+                ],
+                "epoch_time": [
+                    117.61857223510742,
+                    117.54830884933472,
+                    117.51930141448975
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.039182282793867124,
+            "drift_trigger_rate": 0.022146507666098807,
+            "mean_gate": 0.9619815308962404,
+            "min_gate": 0.2920185923576355,
+            "max_cusum": 4.250787258148193,
+            "seed": 777,
+            "config_key": "decay_0_50"
+        },
+        {
+            "test_acc": 0.87656,
+            "last_epoch_acc": 0.87408,
+            "test_precision": 0.8896523178807947,
+            "test_recall": 0.85976,
+            "test_f1": 0.8765251504584654,
+            "test_specificity": 0.89336,
+            "test_auc": 0.9368035295999999,
+            "test_mcc": 0.7535454814751874,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9248,
+            "noisy_memorization": 0.213,
+            "last_noisy_memorization": 0.2294,
+            "sharpness": 47.48775584220886,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.39393631617229,
+            "spike_step_mean_gate": 0.9606815118056077,
+            "clean_step_mean_gate": 0.9625844889910433,
+            "history": {
+                "train_loss": [
+                    1.0187232580947876,
+                    0.6275855361938476,
+                    0.5808202190780639
+                ],
+                "val_acc": [
+                    0.73684,
+                    0.87656,
+                    0.87408
+                ],
+                "clean_train_acc": [
+                    0.7642,
+                    0.9248,
+                    0.9324
+                ],
+                "noisy_train_acc": [
+                    0.3258,
+                    0.213,
+                    0.2294
+                ],
+                "epoch_time": [
+                    117.40553116798401,
+                    117.34865283966064,
+                    117.42762494087219
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.034129692832764506,
+            "drift_trigger_rate": 0.011945392491467578,
+            "mean_gate": 0.962542272773619,
+            "min_gate": 0.26146602630615234,
+            "max_cusum": 4.676625728607178,
+            "seed": 2024,
+            "config_key": "decay_0_50"
+        },
+        {
+            "test_acc": 0.87716,
+            "last_epoch_acc": 0.87716,
+            "test_precision": 0.878461908966846,
+            "test_recall": 0.87544,
+            "test_f1": 0.8771596365890688,
+            "test_specificity": 0.87888,
+            "test_auc": 0.9366336704,
+            "test_mcc": 0.7543244632001878,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9302,
+            "noisy_memorization": 0.2118,
+            "last_noisy_memorization": 0.2118,
+            "sharpness": 34.485043759346006,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.49005858103435,
+            "spike_step_mean_gate": 0.9472649395465851,
+            "clean_step_mean_gate": 0.9621349780770274,
+            "history": {
+                "train_loss": [
+                    0.9263688618850708,
+                    0.6035000268173217,
+                    0.6125497375679017
+                ],
+                "val_acc": [
+                    0.78796,
+                    0.87704,
+                    0.87716
+                ],
+                "clean_train_acc": [
+                    0.8158,
+                    0.9208,
+                    0.9302
+                ],
+                "noisy_train_acc": [
+                    0.2696,
+                    0.1954,
+                    0.2118
+                ],
+                "epoch_time": [
+                    117.5650999546051,
+                    117.44898748397827,
+                    117.45608830451965
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.02385008517887564,
+            "drift_trigger_rate": 0.020442930153321975,
+            "mean_gate": 0.9618816554444815,
+            "min_gate": 0.2634792923927307,
+            "max_cusum": 5.191565036773682,
+            "seed": 2025,
+            "config_key": "decay_0_50"
+        }
+    ],
+    "decay_0_98": [
+        {
+            "test_acc": 0.8772,
+            "last_epoch_acc": 0.8772,
+            "test_precision": 0.8633071351517954,
+            "test_recall": 0.89632,
+            "test_f1": 0.8771550910461161,
+            "test_specificity": 0.85808,
+            "test_auc": 0.9359921983999999,
+            "test_mcc": 0.754952184321927,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9326,
+            "noisy_memorization": 0.2186,
+            "last_noisy_memorization": 0.2186,
+            "sharpness": 39.27390422821045,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.41297507286072,
+            "spike_step_mean_gate": 0.9932975172996521,
+            "clean_step_mean_gate": 0.9899263503258688,
+            "history": {
+                "train_loss": [
+                    1.0223082176208496,
+                    0.6259559838485718,
+                    0.6026097747898101
+                ],
+                "val_acc": [
+                    0.83704,
+                    0.85916,
+                    0.8772
+                ],
+                "clean_train_acc": [
+                    0.8704,
+                    0.91,
+                    0.9326
+                ],
+                "noisy_train_acc": [
+                    0.2146,
+                    0.2328,
+                    0.2186
+                ],
+                "epoch_time": [
+                    117.51204895973206,
+                    117.36055970191956,
+                    117.36631655693054
+                ]
+            },
+            "spc_steps": 586,
+            "spike_trigger_rate": 0.006825938566552901,
+            "drift_trigger_rate": 0.5699658703071673,
+            "mean_gate": 0.9900183958405114,
+            "min_gate": 0.3829372525215149,
+            "max_cusum": 13.202459335327148,
+            "seed": 42,
+            "config_key": "decay_0_98"
+        },
+        {
+            "test_acc": 0.87708,
+            "last_epoch_acc": 0.87708,
+            "test_precision": 0.8785031719264434,
+            "test_recall": 0.8752,
+            "test_f1": 0.8770795655500165,
+            "test_specificity": 0.87896,
+            "test_auc": 0.9358901279999999,
+            "test_mcc": 0.7541653310627344,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9316,
+            "noisy_memorization": 0.2262,
+            "last_noisy_memorization": 0.2262,
+            "sharpness": 30.72612191200257,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.5214634736379,
+            "spike_step_mean_gate": 0.9861919954419136,
+            "clean_step_mean_gate": 0.9874231253739205,
+            "history": {
+                "train_loss": [
+                    0.9554759455871582,
+                    0.6583291033554077,
+                    0.5762757940864563
+                ],
+                "val_acc": [
+                    0.862,
+                    0.8704,
+                    0.87708
+                ],
+                "clean_train_acc": [
+                    0.8874,
+                    0.9196,
+                    0.9316
+                ],
+                "noisy_train_acc": [
+                    0.1912,
+                    0.2218,
+                    0.2262
+                ],
+                "epoch_time": [
+                    117.70027685165405,
+                    117.41296410560608,
+                    117.45114946365356
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.010221465076660987,
+            "drift_trigger_rate": 0.5928449744463373,
+            "mean_gate": 0.987389568169641,
+            "min_gate": 0.3358609676361084,
+            "max_cusum": 14.360321044921875,
+            "seed": 123,
+            "config_key": "decay_0_98"
+        },
+        {
+            "test_acc": 0.87256,
+            "last_epoch_acc": 0.87256,
+            "test_precision": 0.8752014179825975,
+            "test_recall": 0.86904,
+            "test_f1": 0.872558420947859,
+            "test_specificity": 0.87608,
+            "test_auc": 0.9340763519999999,
+            "test_mcc": 0.7451384653560783,
+            "best_epoch": 3,
+            "clean_train_acc": 0.9314,
+            "noisy_memorization": 0.2368,
+            "last_noisy_memorization": 0.2368,
+            "sharpness": 48.075631966590876,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.47489253679912,
+            "spike_step_mean_gate": 0.9938156753778458,
+            "clean_step_mean_gate": 0.9881809810900317,
+            "history": {
+                "train_loss": [
+                    0.9063802324676513,
+                    0.5884594531440734,
+                    0.5797134436416626
+                ],
+                "val_acc": [
+                    0.8326,
+                    0.86244,
+                    0.87256
+                ],
+                "clean_train_acc": [
+                    0.8686,
+                    0.9162,
+                    0.9314
+                ],
+                "noisy_train_acc": [
+                    0.2342,
+                    0.2336,
+                    0.2368
+                ],
+                "epoch_time": [
+                    117.59455680847168,
+                    117.45608353614807,
+                    117.37403726577759
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.005110732538330494,
+            "drift_trigger_rate": 0.5485519591141397,
+            "mean_gate": 0.9882577741978725,
+            "min_gate": 0.2920185923576355,
+            "max_cusum": 13.231724739074707,
+            "seed": 777,
+            "config_key": "decay_0_98"
+        },
+        {
+            "test_acc": 0.8746,
+            "last_epoch_acc": 0.87312,
+            "test_precision": 0.8837800180313089,
+            "test_recall": 0.86264,
+            "test_f1": 0.8745820600171961,
+            "test_specificity": 0.88656,
+            "test_auc": 0.9343384544,
+            "test_mcc": 0.7494144255531512,
+            "best_epoch": 2,
+            "clean_train_acc": 0.927,
+            "noisy_memorization": 0.2276,
+            "last_noisy_memorization": 0.242,
+            "sharpness": 49.350660247802736,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.5722005367279,
+            "spike_step_mean_gate": 0.9898262279374259,
+            "clean_step_mean_gate": 0.989743658905462,
+            "history": {
+                "train_loss": [
+                    1.003941171722412,
+                    0.6232818637084961,
+                    0.5774046252632141
+                ],
+                "val_acc": [
+                    0.77076,
+                    0.8746,
+                    0.87312
+                ],
+                "clean_train_acc": [
+                    0.8054,
+                    0.927,
+                    0.934
+                ],
+                "noisy_train_acc": [
+                    0.2996,
+                    0.2276,
+                    0.242
+                ],
+                "epoch_time": [
+                    117.66445565223694,
+                    117.44526147842407,
+                    117.6068844795227
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.0068143100511073255,
+            "drift_trigger_rate": 0.5809199318568995,
+            "mean_gate": 0.9897456281839075,
+            "min_gate": 0.26146602630615234,
+            "max_cusum": 12.597551345825195,
+            "seed": 2024,
+            "config_key": "decay_0_98"
+        },
+        {
+            "test_acc": 0.87656,
+            "last_epoch_acc": 0.8736,
+            "test_precision": 0.8725071225071225,
+            "test_recall": 0.882,
+            "test_f1": 0.8765563468579064,
+            "test_specificity": 0.87112,
+            "test_auc": 0.93830696,
+            "test_mcc": 0.7531645790218643,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9288,
+            "noisy_memorization": 0.212,
+            "last_noisy_memorization": 0.2304,
+            "sharpness": 33.848208794593816,
+            "peak_vram_mb": 4170.5869140625,
+            "avg_epoch_time": 117.5786452293396,
+            "spike_step_mean_gate": 0.9896117866039276,
+            "clean_step_mean_gate": 0.9884134514492967,
+            "history": {
+                "train_loss": [
+                    0.919006354637146,
+                    0.6023387542533875,
+                    0.6070366515731812
+                ],
+                "val_acc": [
+                    0.80976,
+                    0.87656,
+                    0.8736
+                ],
+                "clean_train_acc": [
+                    0.8448,
+                    0.9288,
+                    0.9314
+                ],
+                "noisy_train_acc": [
+                    0.2586,
+                    0.212,
+                    0.2304
+                ],
+                "epoch_time": [
+                    117.59513235092163,
+                    117.59941005706787,
+                    117.5413932800293
+                ]
+            },
+            "spc_steps": 587,
+            "spike_trigger_rate": 0.005110732538330494,
+            "drift_trigger_rate": 0.616695059625213,
+            "mean_gate": 0.9884338660175187,
+            "min_gate": 0.2634792923927307,
+            "max_cusum": 20.58302116394043,
+            "seed": 2025,
+            "config_key": "decay_0_98"
+        }
+    ]
+}

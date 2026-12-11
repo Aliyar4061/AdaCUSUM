@@ -1,0 +1,4980 @@
+{
+    "adacusum": [
+        {
+            "val_loss": 1.1471343198776245,
+            "test_acc": 0.8177,
+            "top5_acc": 0.9659,
+            "test_precision": 0.8210159337697296,
+            "test_recall": 0.8176999999999999,
+            "test_f1": 0.813970375295827,
+            "test_auc": 0.9942011515151513,
+            "test_mcc": 0.8159868542374682,
+            "last_epoch_acc": 0.8177,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8644,
+            "noisy_memorization": 0.0632,
+            "last_noisy_memorization": 0.0632,
+            "sharpness": 352.78687417984014,
+            "peak_vram_mb": 6690.2373046875,
+            "avg_epoch_time": 148.75833598772684,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2153010294987605,
+                    1.7458385149637858,
+                    1.4022165934244792
+                ],
+                "val_loss": [
+                    1.811408024597168,
+                    1.2465628356933594,
+                    1.1471343198776245
+                ],
+                "val_acc": [
+                    0.7438,
+                    0.8071,
+                    0.8177
+                ],
+                "clean_train_acc": [
+                    0.7624,
+                    0.8444,
+                    0.8644
+                ],
+                "noisy_train_acc": [
+                    0.0688,
+                    0.0648,
+                    0.0632
+                ],
+                "epoch_time": [
+                    147.75867438316345,
+                    149.03037571907043,
+                    149.48595786094666
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9897951698710776,
+            "min_gate": 0.9836911559104919,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1386663005828856,
+            "test_acc": 0.8196,
+            "top5_acc": 0.9666,
+            "test_precision": 0.8239437452420055,
+            "test_recall": 0.8195999999999999,
+            "test_f1": 0.8179283833393209,
+            "test_auc": 0.9942183939393939,
+            "test_mcc": 0.8178869771097821,
+            "last_epoch_acc": 0.8196,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8696,
+            "noisy_memorization": 0.0612,
+            "last_noisy_memorization": 0.0612,
+            "sharpness": 356.82025569915777,
+            "peak_vram_mb": 6691.330078125,
+            "avg_epoch_time": 150.04839634895325,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.237100997337928,
+                    1.7439416787563227,
+                    1.3963846524556478
+                ],
+                "val_loss": [
+                    1.8285555267333984,
+                    1.2438030979156494,
+                    1.1386663005828856
+                ],
+                "val_acc": [
+                    0.7429,
+                    0.8032,
+                    0.8196
+                ],
+                "clean_train_acc": [
+                    0.7702,
+                    0.8454,
+                    0.8696
+                ],
+                "noisy_train_acc": [
+                    0.0604,
+                    0.0622,
+                    0.0612
+                ],
+                "epoch_time": [
+                    149.81846594810486,
+                    149.79039931297302,
+                    150.53632378578186
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898950996561947,
+            "min_gate": 0.9834879636764526,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.140867262840271,
+            "test_acc": 0.8264,
+            "top5_acc": 0.9663,
+            "test_precision": 0.8296288612839673,
+            "test_recall": 0.8264,
+            "test_f1": 0.8244697362517545,
+            "test_auc": 0.9938452929292929,
+            "test_mcc": 0.8247284250649406,
+            "last_epoch_acc": 0.8264,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8778,
+            "noisy_memorization": 0.0586,
+            "last_noisy_memorization": 0.0586,
+            "sharpness": 352.06355424880985,
+            "peak_vram_mb": 6694.74462890625,
+            "avg_epoch_time": 149.89672962824503,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2238369036943486,
+                    1.7534652245350373,
+                    1.4053526267027243
+                ],
+                "val_loss": [
+                    1.833288504600525,
+                    1.24135281791687,
+                    1.140867262840271
+                ],
+                "val_acc": [
+                    0.7456,
+                    0.8108,
+                    0.8264
+                ],
+                "clean_train_acc": [
+                    0.772,
+                    0.8612,
+                    0.8778
+                ],
+                "noisy_train_acc": [
+                    0.0692,
+                    0.0618,
+                    0.0586
+                ],
+                "epoch_time": [
+                    149.91214990615845,
+                    149.70215392112732,
+                    150.07588505744934
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898629409635169,
+            "min_gate": 0.983177125453949,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.121591000175476,
+            "test_acc": 0.8266,
+            "top5_acc": 0.9661,
+            "test_precision": 0.8313620754395477,
+            "test_recall": 0.8266,
+            "test_f1": 0.8242753894983581,
+            "test_auc": 0.9942279292929292,
+            "test_mcc": 0.8249595118710398,
+            "last_epoch_acc": 0.8266,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8756,
+            "noisy_memorization": 0.0662,
+            "last_noisy_memorization": 0.0662,
+            "sharpness": 356.9518303871154,
+            "peak_vram_mb": 6694.2822265625,
+            "avg_epoch_time": 150.4840432802836,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.230359664330116,
+                    1.727492300669352,
+                    1.3782427127544696
+                ],
+                "val_loss": [
+                    1.8322423778533936,
+                    1.2214441646575929,
+                    1.121591000175476
+                ],
+                "val_acc": [
+                    0.7363,
+                    0.8157,
+                    0.8266
+                ],
+                "clean_train_acc": [
+                    0.7626,
+                    0.8556,
+                    0.8756
+                ],
+                "noisy_train_acc": [
+                    0.0718,
+                    0.0634,
+                    0.0662
+                ],
+                "epoch_time": [
+                    150.41961145401,
+                    150.69414472579956,
+                    150.33837366104126
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9897479314070482,
+            "min_gate": 0.9835902452468872,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.121167543411255,
+            "test_acc": 0.8204,
+            "top5_acc": 0.9661,
+            "test_precision": 0.8225283769555083,
+            "test_recall": 0.8203999999999999,
+            "test_f1": 0.8172231142065752,
+            "test_auc": 0.9945349191919192,
+            "test_mcc": 0.8186899794174058,
+            "last_epoch_acc": 0.8204,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8742,
+            "noisy_memorization": 0.0644,
+            "last_noisy_memorization": 0.0644,
+            "sharpness": 354.676886100769,
+            "peak_vram_mb": 6691.9580078125,
+            "avg_epoch_time": 150.7431780497233,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.199455251449194,
+                    1.7213969108385918,
+                    1.3869695785718086
+                ],
+                "val_loss": [
+                    1.7962221353530883,
+                    1.2136948411941528,
+                    1.121167543411255
+                ],
+                "val_acc": [
+                    0.7436,
+                    0.8073,
+                    0.8204
+                ],
+                "clean_train_acc": [
+                    0.7588,
+                    0.8518,
+                    0.8742
+                ],
+                "noisy_train_acc": [
+                    0.0704,
+                    0.0622,
+                    0.0644
+                ],
+                "epoch_time": [
+                    150.50202584266663,
+                    150.54172325134277,
+                    151.18578505516052
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.989844658639696,
+            "min_gate": 0.9834818840026855,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.4895065313339233,
+            "test_acc": 0.7195,
+            "top5_acc": 0.9564,
+            "test_precision": 0.7302482832168878,
+            "test_recall": 0.7195,
+            "test_f1": 0.7087431864128486,
+            "test_auc": 0.9911922626262627,
+            "test_mcc": 0.7170216875358573,
+            "last_epoch_acc": 0.7195,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7838,
+            "noisy_memorization": 0.1824,
+            "last_noisy_memorization": 0.1824,
+            "sharpness": 318.72742807388306,
+            "peak_vram_mb": 6693.38720703125,
+            "avg_epoch_time": 150.87274980545044,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3347958002334988,
+                    1.9354477809025692,
+                    1.597094829265888
+                ],
+                "val_loss": [
+                    2.132368486022949,
+                    1.5834483848571776,
+                    1.4895065313339233
+                ],
+                "val_acc": [
+                    0.6041,
+                    0.7037,
+                    0.7195
+                ],
+                "clean_train_acc": [
+                    0.6396,
+                    0.7588,
+                    0.7838
+                ],
+                "noisy_train_acc": [
+                    0.199,
+                    0.179,
+                    0.1824
+                ],
+                "epoch_time": [
+                    150.78689527511597,
+                    150.99485087394714,
+                    150.8365032672882
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898215120674199,
+            "min_gate": 0.9833164811134338,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4782693801879883,
+            "test_acc": 0.7283,
+            "top5_acc": 0.9569,
+            "test_precision": 0.740684289288335,
+            "test_recall": 0.7283,
+            "test_f1": 0.7214879603220727,
+            "test_auc": 0.9916229696969698,
+            "test_mcc": 0.7259215636216417,
+            "last_epoch_acc": 0.7283,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7818,
+            "noisy_memorization": 0.177,
+            "last_noisy_memorization": 0.177,
+            "sharpness": 321.7272750854492,
+            "peak_vram_mb": 6692.38720703125,
+            "avg_epoch_time": 150.7159277598063,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.362891339033078,
+                    1.952943870348808,
+                    1.6029854212051784
+                ],
+                "val_loss": [
+                    2.1347050170898436,
+                    1.582758459854126,
+                    1.4782693801879883
+                ],
+                "val_acc": [
+                    0.6311,
+                    0.6999,
+                    0.7283
+                ],
+                "clean_train_acc": [
+                    0.6666,
+                    0.7546,
+                    0.7818
+                ],
+                "noisy_train_acc": [
+                    0.1818,
+                    0.1752,
+                    0.177
+                ],
+                "epoch_time": [
+                    150.72005558013916,
+                    150.72848773002625,
+                    150.69923996925354
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898486297354739,
+            "min_gate": 0.9834204912185669,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4918563758850099,
+            "test_acc": 0.7293,
+            "top5_acc": 0.9571,
+            "test_precision": 0.739188497414453,
+            "test_recall": 0.7293,
+            "test_f1": 0.7239545431797721,
+            "test_auc": 0.9910265252525252,
+            "test_mcc": 0.7268177224847197,
+            "last_epoch_acc": 0.7293,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7916,
+            "noisy_memorization": 0.18,
+            "last_noisy_memorization": 0.18,
+            "sharpness": 316.5636542510986,
+            "peak_vram_mb": 6694.8134765625,
+            "avg_epoch_time": 151.32055004437765,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3649768829345703,
+                    1.9635623638446515,
+                    1.6118384190094777
+                ],
+                "val_loss": [
+                    2.1738350814819336,
+                    1.60051418800354,
+                    1.4918563758850099
+                ],
+                "val_acc": [
+                    0.6129,
+                    0.6927,
+                    0.7293
+                ],
+                "clean_train_acc": [
+                    0.6554,
+                    0.753,
+                    0.7916
+                ],
+                "noisy_train_acc": [
+                    0.1976,
+                    0.1928,
+                    0.18
+                ],
+                "epoch_time": [
+                    151.30293202400208,
+                    151.5707814693451,
+                    151.08793663978577
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898331666604067,
+            "min_gate": 0.9831327795982361,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4618991401672363,
+            "test_acc": 0.7324,
+            "top5_acc": 0.9584,
+            "test_precision": 0.7445885563050788,
+            "test_recall": 0.7323999999999998,
+            "test_f1": 0.7243792857918886,
+            "test_auc": 0.991735808080808,
+            "test_mcc": 0.729990138040555,
+            "last_epoch_acc": 0.7324,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7924,
+            "noisy_memorization": 0.1806,
+            "last_noisy_memorization": 0.1806,
+            "sharpness": 320.9308413696289,
+            "peak_vram_mb": 6690.64501953125,
+            "avg_epoch_time": 151.3328287601471,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3518482501690205,
+                    1.9285851160685221,
+                    1.5854477955744817
+                ],
+                "val_loss": [
+                    2.1258038047790526,
+                    1.5613030387878417,
+                    1.4618991401672363
+                ],
+                "val_acc": [
+                    0.6189,
+                    0.711,
+                    0.7324
+                ],
+                "clean_train_acc": [
+                    0.6546,
+                    0.763,
+                    0.7924
+                ],
+                "noisy_train_acc": [
+                    0.1932,
+                    0.1776,
+                    0.1806
+                ],
+                "epoch_time": [
+                    151.356121301651,
+                    151.29545664787292,
+                    151.34690833091736
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9896607217625675,
+            "min_gate": 0.9837212562561035,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4654311782836915,
+            "test_acc": 0.7241,
+            "top5_acc": 0.9596,
+            "test_precision": 0.7330858524298784,
+            "test_recall": 0.7241000000000001,
+            "test_f1": 0.7154416535245431,
+            "test_auc": 0.9917516161616162,
+            "test_mcc": 0.7216166312855828,
+            "last_epoch_acc": 0.7241,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7854,
+            "noisy_memorization": 0.1736,
+            "last_noisy_memorization": 0.1736,
+            "sharpness": 323.3125854492188,
+            "peak_vram_mb": 6693.232421875,
+            "avg_epoch_time": 165.45929996172586,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.334523254785782,
+                    1.9273185485448592,
+                    1.5914634362245217
+                ],
+                "val_loss": [
+                    2.12172320022583,
+                    1.5623177406311035,
+                    1.4654311782836915
+                ],
+                "val_acc": [
+                    0.6159,
+                    0.699,
+                    0.7241
+                ],
+                "clean_train_acc": [
+                    0.6434,
+                    0.7482,
+                    0.7854
+                ],
+                "noisy_train_acc": [
+                    0.197,
+                    0.177,
+                    0.1736
+                ],
+                "epoch_time": [
+                    165.17616152763367,
+                    165.5548551082611,
+                    165.64688324928284
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 0.9898710733804947,
+            "min_gate": 0.9828848838806152,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "adacusum_r0": [
+        {
+            "val_loss": 1.1400647136688233,
+            "test_acc": 0.8189,
+            "top5_acc": 0.9649,
+            "test_precision": 0.823326697793344,
+            "test_recall": 0.8189,
+            "test_f1": 0.8153668320228366,
+            "test_auc": 0.994178515151515,
+            "test_mcc": 0.8172160606354901,
+            "last_epoch_acc": 0.8189,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.864,
+            "noisy_memorization": 0.0644,
+            "last_noisy_memorization": 0.0644,
+            "sharpness": 354.34918781280516,
+            "peak_vram_mb": 6692.5556640625,
+            "avg_epoch_time": 146.9719411532084,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2092935513227414,
+                    1.7353899833483575,
+                    1.3916407878582293
+                ],
+                "val_loss": [
+                    1.793591478729248,
+                    1.236942865371704,
+                    1.1400647136688233
+                ],
+                "val_acc": [
+                    0.7478,
+                    0.8067,
+                    0.8189
+                ],
+                "clean_train_acc": [
+                    0.7656,
+                    0.8444,
+                    0.864
+                ],
+                "noisy_train_acc": [
+                    0.0686,
+                    0.062,
+                    0.0644
+                ],
+                "epoch_time": [
+                    146.9822313785553,
+                    146.97252488136292,
+                    146.96106719970703
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1286647306442261,
+            "test_acc": 0.8227,
+            "top5_acc": 0.9674,
+            "test_precision": 0.826754382794328,
+            "test_recall": 0.8227,
+            "test_f1": 0.8209148081466797,
+            "test_auc": 0.9942019090909091,
+            "test_mcc": 0.8210171073763229,
+            "last_epoch_acc": 0.8227,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8726,
+            "noisy_memorization": 0.0606,
+            "last_noisy_memorization": 0.0606,
+            "sharpness": 357.22910562515256,
+            "peak_vram_mb": 6690.92724609375,
+            "avg_epoch_time": 146.98127126693726,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2334040910769732,
+                    1.7377297499240973,
+                    1.3878203514294747
+                ],
+                "val_loss": [
+                    1.8248570760726928,
+                    1.2330476341247558,
+                    1.1286647306442261
+                ],
+                "val_acc": [
+                    0.7387,
+                    0.8034,
+                    0.8227
+                ],
+                "clean_train_acc": [
+                    0.7714,
+                    0.8506,
+                    0.8726
+                ],
+                "noisy_train_acc": [
+                    0.065,
+                    0.059,
+                    0.0606
+                ],
+                "epoch_time": [
+                    146.88797092437744,
+                    147.23782753944397,
+                    146.81801533699036
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1239757839202882,
+            "test_acc": 0.8265,
+            "top5_acc": 0.9667,
+            "test_precision": 0.8296053038685111,
+            "test_recall": 0.8264999999999998,
+            "test_f1": 0.8249644370703387,
+            "test_auc": 0.9937653636363636,
+            "test_mcc": 0.8248172872377937,
+            "last_epoch_acc": 0.8265,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8766,
+            "noisy_memorization": 0.061,
+            "last_noisy_memorization": 0.061,
+            "sharpness": 354.3218439102173,
+            "peak_vram_mb": 6693.82666015625,
+            "avg_epoch_time": 147.10585689544678,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.220703115218725,
+                    1.741731418707432,
+                    1.390598231095534
+                ],
+                "val_loss": [
+                    1.8303925256729126,
+                    1.2251647706985473,
+                    1.1239757839202882
+                ],
+                "val_acc": [
+                    0.7453,
+                    0.8119,
+                    0.8265
+                ],
+                "clean_train_acc": [
+                    0.7678,
+                    0.8616,
+                    0.8766
+                ],
+                "noisy_train_acc": [
+                    0.0674,
+                    0.0624,
+                    0.061
+                ],
+                "epoch_time": [
+                    147.22130799293518,
+                    147.18077206611633,
+                    146.91549062728882
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1145860229492188,
+            "test_acc": 0.8301,
+            "top5_acc": 0.9656,
+            "test_precision": 0.8341205188205423,
+            "test_recall": 0.8301000000000001,
+            "test_f1": 0.8277211916369575,
+            "test_auc": 0.9941863636363637,
+            "test_mcc": 0.8284918673766534,
+            "last_epoch_acc": 0.8301,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8784,
+            "noisy_memorization": 0.065,
+            "last_noisy_memorization": 0.065,
+            "sharpness": 357.306580581665,
+            "peak_vram_mb": 6692.60693359375,
+            "avg_epoch_time": 147.38238517443338,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2278060424022184,
+                    1.7193255228874011,
+                    1.3708943195832082
+                ],
+                "val_loss": [
+                    1.8270519527435303,
+                    1.2133981719970703,
+                    1.1145860229492188
+                ],
+                "val_acc": [
+                    0.7349,
+                    0.8149,
+                    0.8301
+                ],
+                "clean_train_acc": [
+                    0.764,
+                    0.8564,
+                    0.8784
+                ],
+                "noisy_train_acc": [
+                    0.0736,
+                    0.0634,
+                    0.065
+                ],
+                "epoch_time": [
+                    147.4424605369568,
+                    147.35034680366516,
+                    147.35434818267822
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1128019214630127,
+            "test_acc": 0.8238,
+            "top5_acc": 0.9672,
+            "test_precision": 0.8261373488804723,
+            "test_recall": 0.8238,
+            "test_f1": 0.8209381651269255,
+            "test_auc": 0.9947140202020202,
+            "test_mcc": 0.8221179402142725,
+            "last_epoch_acc": 0.8238,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8756,
+            "noisy_memorization": 0.0634,
+            "last_noisy_memorization": 0.0634,
+            "sharpness": 357.04338680267335,
+            "peak_vram_mb": 6694.01123046875,
+            "avg_epoch_time": 147.68092997868857,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.1956817529140373,
+                    1.7149486859639487,
+                    1.3802137741675744
+                ],
+                "val_loss": [
+                    1.7837016960144043,
+                    1.2057205745697022,
+                    1.1128019214630127
+                ],
+                "val_acc": [
+                    0.7426,
+                    0.8076,
+                    0.8238
+                ],
+                "clean_train_acc": [
+                    0.764,
+                    0.8516,
+                    0.8756
+                ],
+                "noisy_train_acc": [
+                    0.069,
+                    0.0646,
+                    0.0634
+                ],
+                "epoch_time": [
+                    147.75156688690186,
+                    147.6846616268158,
+                    147.60656142234802
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.476569242286682,
+            "test_acc": 0.7212,
+            "top5_acc": 0.9563,
+            "test_precision": 0.7306738751677097,
+            "test_recall": 0.7212000000000001,
+            "test_f1": 0.7119575036651895,
+            "test_auc": 0.9913750404040403,
+            "test_mcc": 0.7187067336555429,
+            "last_epoch_acc": 0.7212,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.789,
+            "noisy_memorization": 0.1772,
+            "last_noisy_memorization": 0.1772,
+            "sharpness": 320.8416541099548,
+            "peak_vram_mb": 6694.02392578125,
+            "avg_epoch_time": 147.92994395891824,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3326635213998648,
+                    1.9230167877979767,
+                    1.585068037571051
+                ],
+                "val_loss": [
+                    2.1249199295043946,
+                    1.5747560253143311,
+                    1.476569242286682
+                ],
+                "val_acc": [
+                    0.6053,
+                    0.7006,
+                    0.7212
+                ],
+                "clean_train_acc": [
+                    0.6394,
+                    0.7552,
+                    0.789
+                ],
+                "noisy_train_acc": [
+                    0.2028,
+                    0.1786,
+                    0.1772
+                ],
+                "epoch_time": [
+                    147.95426273345947,
+                    147.96686625480652,
+                    147.86870288848877
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4652347625732423,
+            "test_acc": 0.7338,
+            "top5_acc": 0.9575,
+            "test_precision": 0.7452603963811311,
+            "test_recall": 0.7338000000000001,
+            "test_f1": 0.7280247682296072,
+            "test_auc": 0.9916122121212121,
+            "test_mcc": 0.7314380557214111,
+            "last_epoch_acc": 0.7338,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7896,
+            "noisy_memorization": 0.1694,
+            "last_noisy_memorization": 0.1694,
+            "sharpness": 322.32198768615723,
+            "peak_vram_mb": 6691.8994140625,
+            "avg_epoch_time": 148.01213908195496,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.359785930926983,
+                    1.941146112099672,
+                    1.5901585114307892
+                ],
+                "val_loss": [
+                    2.121499155044556,
+                    1.5694098476409912,
+                    1.4652347625732423
+                ],
+                "val_acc": [
+                    0.6302,
+                    0.7057,
+                    0.7338
+                ],
+                "clean_train_acc": [
+                    0.664,
+                    0.7606,
+                    0.7896
+                ],
+                "noisy_train_acc": [
+                    0.1848,
+                    0.1716,
+                    0.1694
+                ],
+                "epoch_time": [
+                    148.29784059524536,
+                    148.04893279075623,
+                    147.68964385986328
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4781657251358031,
+            "test_acc": 0.7308,
+            "top5_acc": 0.9584,
+            "test_precision": 0.7399743662419357,
+            "test_recall": 0.7307999999999999,
+            "test_f1": 0.7256980826275808,
+            "test_auc": 0.9911036212121211,
+            "test_mcc": 0.7283277162441795,
+            "last_epoch_acc": 0.7308,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7952,
+            "noisy_memorization": 0.178,
+            "last_noisy_memorization": 0.178,
+            "sharpness": 319.7026224327087,
+            "peak_vram_mb": 6695.66552734375,
+            "avg_epoch_time": 148.43269793192545,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3636546599559294,
+                    1.9540277334359977,
+                    1.598163218375964
+                ],
+                "val_loss": [
+                    2.1650570865631105,
+                    1.586857293319702,
+                    1.4781657251358031
+                ],
+                "val_acc": [
+                    0.6129,
+                    0.6935,
+                    0.7308
+                ],
+                "clean_train_acc": [
+                    0.654,
+                    0.753,
+                    0.7952
+                ],
+                "noisy_train_acc": [
+                    0.2008,
+                    0.194,
+                    0.178
+                ],
+                "epoch_time": [
+                    148.18384408950806,
+                    148.53202319145203,
+                    148.58222651481628
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.452344312095642,
+            "test_acc": 0.7304,
+            "top5_acc": 0.9589,
+            "test_precision": 0.7447619890177906,
+            "test_recall": 0.7303999999999999,
+            "test_f1": 0.7225207643289622,
+            "test_auc": 0.9917830555555556,
+            "test_mcc": 0.7279788533385132,
+            "last_epoch_acc": 0.7304,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7914,
+            "noisy_memorization": 0.179,
+            "last_noisy_memorization": 0.179,
+            "sharpness": 324.65843393325804,
+            "peak_vram_mb": 6692.3857421875,
+            "avg_epoch_time": 148.49509644508362,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.347432337051783,
+                    1.92027956644694,
+                    1.5751846802540315
+                ],
+                "val_loss": [
+                    2.1249831344604493,
+                    1.5560533710479736,
+                    1.452344312095642
+                ],
+                "val_acc": [
+                    0.6123,
+                    0.7079,
+                    0.7304
+                ],
+                "clean_train_acc": [
+                    0.6496,
+                    0.7644,
+                    0.7914
+                ],
+                "noisy_train_acc": [
+                    0.1994,
+                    0.176,
+                    0.179
+                ],
+                "epoch_time": [
+                    148.59842777252197,
+                    148.63883209228516,
+                    148.24802947044373
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.451487815093994,
+            "test_acc": 0.7311,
+            "top5_acc": 0.9609,
+            "test_precision": 0.7402437633997511,
+            "test_recall": 0.7311,
+            "test_f1": 0.7229979290918466,
+            "test_auc": 0.9918599696969695,
+            "test_mcc": 0.7286707408868367,
+            "last_epoch_acc": 0.7311,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7852,
+            "noisy_memorization": 0.1722,
+            "last_noisy_memorization": 0.1722,
+            "sharpness": 324.299341506958,
+            "peak_vram_mb": 6692.36279296875,
+            "avg_epoch_time": 162.86594303448996,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3331986843011316,
+                    1.920913466429099,
+                    1.580921877347506
+                ],
+                "val_loss": [
+                    2.1194915573120117,
+                    1.5466320831298828,
+                    1.451487815093994
+                ],
+                "val_acc": [
+                    0.615,
+                    0.7032,
+                    0.7311
+                ],
+                "clean_train_acc": [
+                    0.6406,
+                    0.7556,
+                    0.7852
+                ],
+                "noisy_train_acc": [
+                    0.1956,
+                    0.1778,
+                    0.1722
+                ],
+                "epoch_time": [
+                    162.8241832256317,
+                    162.82841277122498,
+                    162.94523310661316
+                ]
+            },
+            "spike_trigger_rate": 0.0,
+            "drift_trigger_rate": 0.0,
+            "mean_gate": 1.0,
+            "min_gate": 1.0,
+            "max_cusum": 0.0,
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "adamw": [
+        {
+            "val_loss": 1.1380493183135987,
+            "test_acc": 0.8168,
+            "top5_acc": 0.9653,
+            "test_precision": 0.8199753161431169,
+            "test_recall": 0.8168,
+            "test_f1": 0.8126035815604147,
+            "test_auc": 0.9942538686868687,
+            "test_mcc": 0.8150872233936857,
+            "last_epoch_acc": 0.8168,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8652,
+            "noisy_memorization": 0.0638,
+            "last_noisy_memorization": 0.0638,
+            "sharpness": 354.3087456893921,
+            "peak_vram_mb": 6695.09814453125,
+            "avg_epoch_time": 142.06570545832315,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.211417530744504,
+                    1.7367219729301258,
+                    1.391412984407865
+                ],
+                "val_loss": [
+                    1.8008772682189942,
+                    1.235757564163208,
+                    1.1380493183135987
+                ],
+                "val_acc": [
+                    0.7392,
+                    0.8063,
+                    0.8168
+                ],
+                "clean_train_acc": [
+                    0.765,
+                    0.8452,
+                    0.8652
+                ],
+                "noisy_train_acc": [
+                    0.068,
+                    0.0616,
+                    0.0638
+                ],
+                "epoch_time": [
+                    142.36071610450745,
+                    141.73819518089294,
+                    142.0982050895691
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1253495462417602,
+            "test_acc": 0.8214,
+            "top5_acc": 0.9665,
+            "test_precision": 0.8255960733177529,
+            "test_recall": 0.8214,
+            "test_f1": 0.8197095382594313,
+            "test_auc": 0.9943355151515152,
+            "test_mcc": 0.8197034968449743,
+            "last_epoch_acc": 0.8214,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8694,
+            "noisy_memorization": 0.0602,
+            "last_noisy_memorization": 0.0602,
+            "sharpness": 356.99157987594606,
+            "peak_vram_mb": 6695.97509765625,
+            "avg_epoch_time": 141.95541151364645,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.233477088732597,
+                    1.736560447399433,
+                    1.3860113804156964
+                ],
+                "val_loss": [
+                    1.8241470043182373,
+                    1.2270045665740967,
+                    1.1253495462417602
+                ],
+                "val_acc": [
+                    0.7425,
+                    0.8048,
+                    0.8214
+                ],
+                "clean_train_acc": [
+                    0.769,
+                    0.8488,
+                    0.8694
+                ],
+                "noisy_train_acc": [
+                    0.062,
+                    0.0604,
+                    0.0602
+                ],
+                "epoch_time": [
+                    141.96680879592896,
+                    142.03004789352417,
+                    141.8693778514862
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1276874481201171,
+            "test_acc": 0.8287,
+            "top5_acc": 0.9672,
+            "test_precision": 0.8317786499801764,
+            "test_recall": 0.8287,
+            "test_f1": 0.8269221768575241,
+            "test_auc": 0.993738090909091,
+            "test_mcc": 0.827044301401367,
+            "last_epoch_acc": 0.8287,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8784,
+            "noisy_memorization": 0.062,
+            "last_noisy_memorization": 0.062,
+            "sharpness": 354.179747390747,
+            "peak_vram_mb": 6692.46728515625,
+            "avg_epoch_time": 142.41186650594076,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.219333096039601,
+                    1.7420212109883626,
+                    1.3927820621392666
+                ],
+                "val_loss": [
+                    1.8145279899597169,
+                    1.2283741968154906,
+                    1.1276874481201171
+                ],
+                "val_acc": [
+                    0.7439,
+                    0.8117,
+                    0.8287
+                ],
+                "clean_train_acc": [
+                    0.7704,
+                    0.8642,
+                    0.8784
+                ],
+                "noisy_train_acc": [
+                    0.0692,
+                    0.0618,
+                    0.062
+                ],
+                "epoch_time": [
+                    142.06682229042053,
+                    142.4097945690155,
+                    142.75898265838623
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1119885871887207,
+            "test_acc": 0.8286,
+            "top5_acc": 0.9664,
+            "test_precision": 0.8329057102283284,
+            "test_recall": 0.8286000000000001,
+            "test_f1": 0.8261016384482619,
+            "test_auc": 0.9944005808080809,
+            "test_mcc": 0.8269821916988545,
+            "last_epoch_acc": 0.8286,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8752,
+            "noisy_memorization": 0.0646,
+            "last_noisy_memorization": 0.0646,
+            "sharpness": 355.99262969970704,
+            "peak_vram_mb": 6692.1494140625,
+            "avg_epoch_time": 142.2433606783549,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.2278917801685822,
+                    1.7201136491237543,
+                    1.3715921353071163
+                ],
+                "val_loss": [
+                    1.824809605026245,
+                    1.2131070533752442,
+                    1.1119885871887207
+                ],
+                "val_acc": [
+                    0.7375,
+                    0.8169,
+                    0.8286
+                ],
+                "clean_train_acc": [
+                    0.7602,
+                    0.8588,
+                    0.8752
+                ],
+                "noisy_train_acc": [
+                    0.0742,
+                    0.0646,
+                    0.0646
+                ],
+                "epoch_time": [
+                    142.21930241584778,
+                    142.3426456451416,
+                    142.16813397407532
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1089065704345704,
+            "test_acc": 0.8215,
+            "top5_acc": 0.9687,
+            "test_precision": 0.8235504779386824,
+            "test_recall": 0.8214999999999998,
+            "test_f1": 0.8187054742455399,
+            "test_auc": 0.9947130707070707,
+            "test_mcc": 0.8197920296801728,
+            "last_epoch_acc": 0.8215,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8728,
+            "noisy_memorization": 0.0646,
+            "last_noisy_memorization": 0.0646,
+            "sharpness": 358.7496020507813,
+            "peak_vram_mb": 6691.07763671875,
+            "avg_epoch_time": 142.6413301626841,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.1940928630339793,
+                    1.7148893038431803,
+                    1.3782321905478454
+                ],
+                "val_loss": [
+                    1.7888249103546143,
+                    1.2011169708251954,
+                    1.1089065704345704
+                ],
+                "val_acc": [
+                    0.7429,
+                    0.8106,
+                    0.8215
+                ],
+                "clean_train_acc": [
+                    0.7566,
+                    0.8512,
+                    0.8728
+                ],
+                "noisy_train_acc": [
+                    0.0696,
+                    0.0622,
+                    0.0646
+                ],
+                "epoch_time": [
+                    142.88578462600708,
+                    142.29976725578308,
+                    142.7384386062622
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.4777039455413818,
+            "test_acc": 0.7207,
+            "top5_acc": 0.9576,
+            "test_precision": 0.7288656510093616,
+            "test_recall": 0.7207000000000001,
+            "test_f1": 0.7107269293339457,
+            "test_auc": 0.9912695959595962,
+            "test_mcc": 0.7182030971535375,
+            "last_epoch_acc": 0.7207,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7854,
+            "noisy_memorization": 0.1764,
+            "last_noisy_memorization": 0.1764,
+            "sharpness": 321.6959622573853,
+            "peak_vram_mb": 6691.708984375,
+            "avg_epoch_time": 143.00401711463928,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.333008350470127,
+                    1.925647818736541,
+                    1.5871509943252955
+                ],
+                "val_loss": [
+                    2.1359495246887206,
+                    1.5760662502288818,
+                    1.4777039455413818
+                ],
+                "val_acc": [
+                    0.6046,
+                    0.7022,
+                    0.7207
+                ],
+                "clean_train_acc": [
+                    0.637,
+                    0.7582,
+                    0.7854
+                ],
+                "noisy_train_acc": [
+                    0.2012,
+                    0.1728,
+                    0.1764
+                ],
+                "epoch_time": [
+                    142.98926091194153,
+                    143.03587317466736,
+                    142.98691725730896
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.465977271270752,
+            "test_acc": 0.7322,
+            "top5_acc": 0.9575,
+            "test_precision": 0.7430664387333341,
+            "test_recall": 0.7321999999999999,
+            "test_f1": 0.7258943335990291,
+            "test_auc": 0.9916572626262626,
+            "test_mcc": 0.7298326009810081,
+            "last_epoch_acc": 0.7322,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.787,
+            "noisy_memorization": 0.1722,
+            "last_noisy_memorization": 0.1722,
+            "sharpness": 322.1293087005615,
+            "peak_vram_mb": 6695.201171875,
+            "avg_epoch_time": 142.96935923894247,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3589990566938353,
+                    1.943356553102151,
+                    1.5918479723808092
+                ],
+                "val_loss": [
+                    2.124729749298096,
+                    1.573703415298462,
+                    1.465977271270752
+                ],
+                "val_acc": [
+                    0.6281,
+                    0.7061,
+                    0.7322
+                ],
+                "clean_train_acc": [
+                    0.6654,
+                    0.7588,
+                    0.787
+                ],
+                "noisy_train_acc": [
+                    0.1848,
+                    0.1748,
+                    0.1722
+                ],
+                "epoch_time": [
+                    142.8108913898468,
+                    142.86559796333313,
+                    143.23158836364746
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.478335793876648,
+            "test_acc": 0.7327,
+            "top5_acc": 0.9582,
+            "test_precision": 0.7424497238271255,
+            "test_recall": 0.7326999999999998,
+            "test_f1": 0.7275662890902774,
+            "test_auc": 0.9909775353535352,
+            "test_mcc": 0.7302523863833679,
+            "last_epoch_acc": 0.7327,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7958,
+            "noisy_memorization": 0.1778,
+            "last_noisy_memorization": 0.1778,
+            "sharpness": 318.916083240509,
+            "peak_vram_mb": 6692.14892578125,
+            "avg_epoch_time": 143.37525614102682,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3638658376840445,
+                    1.9543376482450046,
+                    1.599536885970678
+                ],
+                "val_loss": [
+                    2.1673476737976074,
+                    1.5841567985534668,
+                    1.478335793876648
+                ],
+                "val_acc": [
+                    0.6109,
+                    0.6944,
+                    0.7327
+                ],
+                "clean_train_acc": [
+                    0.6594,
+                    0.7602,
+                    0.7958
+                ],
+                "noisy_train_acc": [
+                    0.1994,
+                    0.1894,
+                    0.1778
+                ],
+                "epoch_time": [
+                    143.1060426235199,
+                    143.44226479530334,
+                    143.5774610042572
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.453665674972534,
+            "test_acc": 0.7317,
+            "top5_acc": 0.9587,
+            "test_precision": 0.7451037578674347,
+            "test_recall": 0.7317000000000001,
+            "test_f1": 0.7234763106332793,
+            "test_auc": 0.9915493989898989,
+            "test_mcc": 0.7292932228168519,
+            "last_epoch_acc": 0.7317,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7972,
+            "noisy_memorization": 0.1814,
+            "last_noisy_memorization": 0.1814,
+            "sharpness": 322.3833124160767,
+            "peak_vram_mb": 6692.58984375,
+            "avg_epoch_time": 143.06257875760397,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3489092998015573,
+                    1.9197896321614583,
+                    1.5746486957256611
+                ],
+                "val_loss": [
+                    2.125734638595581,
+                    1.5542501049041748,
+                    1.453665674972534
+                ],
+                "val_acc": [
+                    0.6142,
+                    0.7081,
+                    0.7317
+                ],
+                "clean_train_acc": [
+                    0.6532,
+                    0.7658,
+                    0.7972
+                ],
+                "noisy_train_acc": [
+                    0.1978,
+                    0.1798,
+                    0.1814
+                ],
+                "epoch_time": [
+                    143.08951807022095,
+                    142.77646255493164,
+                    143.3217556476593
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4532520069122314,
+            "test_acc": 0.7264,
+            "top5_acc": 0.9601,
+            "test_precision": 0.7347476800816799,
+            "test_recall": 0.7264,
+            "test_f1": 0.7177126713090377,
+            "test_auc": 0.9917526767676768,
+            "test_mcc": 0.7239344593207313,
+            "last_epoch_acc": 0.7264,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7846,
+            "noisy_memorization": 0.1756,
+            "last_noisy_memorization": 0.1756,
+            "sharpness": 324.4853311538696,
+            "peak_vram_mb": 6693.8818359375,
+            "avg_epoch_time": 157.65193486213684,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.33225707029685,
+                    1.9197453425480768,
+                    1.5821280112633338
+                ],
+                "val_loss": [
+                    2.1145733375549316,
+                    1.549155023574829,
+                    1.4532520069122314
+                ],
+                "val_acc": [
+                    0.6137,
+                    0.703,
+                    0.7264
+                ],
+                "clean_train_acc": [
+                    0.6432,
+                    0.754,
+                    0.7846
+                ],
+                "noisy_train_acc": [
+                    0.199,
+                    0.1792,
+                    0.1756
+                ],
+                "epoch_time": [
+                    157.68626379966736,
+                    157.7765805721283,
+                    157.49296021461487
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "sam": [
+        {
+            "val_loss": 1.1341520429611207,
+            "test_acc": 0.8267,
+            "top5_acc": 0.9696,
+            "test_precision": 0.8309840901312839,
+            "test_recall": 0.8267,
+            "test_f1": 0.8224226856652241,
+            "test_auc": 0.9953634242424242,
+            "test_mcc": 0.825086395640794,
+            "last_epoch_acc": 0.8267,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.868,
+            "noisy_memorization": 0.0576,
+            "last_noisy_memorization": 0.0576,
+            "sharpness": 353.8120522499084,
+            "peak_vram_mb": 6777.36279296875,
+            "avg_epoch_time": 261.9685107866923,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3574555861644257,
+                    1.872697284894112,
+                    1.5195258727440468
+                ],
+                "val_loss": [
+                    1.8281381259918212,
+                    1.229827568244934,
+                    1.1341520429611207
+                ],
+                "val_acc": [
+                    0.7398,
+                    0.8117,
+                    0.8267
+                ],
+                "clean_train_acc": [
+                    0.7614,
+                    0.8496,
+                    0.868
+                ],
+                "noisy_train_acc": [
+                    0.07,
+                    0.056,
+                    0.0576
+                ],
+                "epoch_time": [
+                    262.02851819992065,
+                    262.31583166122437,
+                    261.5611824989319
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1311159675598144,
+            "test_acc": 0.8272,
+            "top5_acc": 0.9706,
+            "test_precision": 0.8317344501104743,
+            "test_recall": 0.8271999999999999,
+            "test_f1": 0.8252390392419484,
+            "test_auc": 0.9953182828282828,
+            "test_mcc": 0.8255734032240828,
+            "last_epoch_acc": 0.8272,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8704,
+            "noisy_memorization": 0.0548,
+            "last_noisy_memorization": 0.0548,
+            "sharpness": 356.3990234375,
+            "peak_vram_mb": 6778.72314453125,
+            "avg_epoch_time": 261.9393068154653,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.373375354669033,
+                    1.8806667058895796,
+                    1.5263045653318748
+                ],
+                "val_loss": [
+                    1.861645266342163,
+                    1.232039871788025,
+                    1.1311159675598144
+                ],
+                "val_acc": [
+                    0.7397,
+                    0.8092,
+                    0.8272
+                ],
+                "clean_train_acc": [
+                    0.7698,
+                    0.8514,
+                    0.8704
+                ],
+                "noisy_train_acc": [
+                    0.0622,
+                    0.0578,
+                    0.0548
+                ],
+                "epoch_time": [
+                    261.8335163593292,
+                    261.9870979785919,
+                    261.99730610847473
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1326528148651123,
+            "test_acc": 0.83,
+            "top5_acc": 0.9705,
+            "test_precision": 0.8336760839749142,
+            "test_recall": 0.8300000000000002,
+            "test_f1": 0.8283082236928307,
+            "test_auc": 0.9948230606060605,
+            "test_mcc": 0.8283671335715175,
+            "last_epoch_acc": 0.83,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8728,
+            "noisy_memorization": 0.0558,
+            "last_noisy_memorization": 0.0558,
+            "sharpness": 355.5665330123901,
+            "peak_vram_mb": 6782.2080078125,
+            "avg_epoch_time": 262.2153304417928,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.360461670313126,
+                    1.8847275416056315,
+                    1.5301217030256222
+                ],
+                "val_loss": [
+                    1.841580717086792,
+                    1.2371642391204833,
+                    1.1326528148651123
+                ],
+                "val_acc": [
+                    0.7497,
+                    0.814,
+                    0.83
+                ],
+                "clean_train_acc": [
+                    0.7724,
+                    0.8572,
+                    0.8728
+                ],
+                "noisy_train_acc": [
+                    0.066,
+                    0.0594,
+                    0.0558
+                ],
+                "epoch_time": [
+                    262.36857986450195,
+                    262.3978958129883,
+                    261.8795156478882
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.1256305202484131,
+            "test_acc": 0.8326,
+            "top5_acc": 0.9707,
+            "test_precision": 0.8373071022173488,
+            "test_recall": 0.8326,
+            "test_f1": 0.8308672321128314,
+            "test_auc": 0.9953943030303032,
+            "test_mcc": 0.831015182225321,
+            "last_epoch_acc": 0.8326,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8756,
+            "noisy_memorization": 0.0584,
+            "last_noisy_memorization": 0.0584,
+            "sharpness": 356.4790935134887,
+            "peak_vram_mb": 6778.7138671875,
+            "avg_epoch_time": 262.16394249598187,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3852696003058016,
+                    1.8652678000621306,
+                    1.511792001968775
+                ],
+                "val_loss": [
+                    1.862853289794922,
+                    1.228257255744934,
+                    1.1256305202484131
+                ],
+                "val_acc": [
+                    0.7383,
+                    0.8188,
+                    0.8326
+                ],
+                "clean_train_acc": [
+                    0.7602,
+                    0.8552,
+                    0.8756
+                ],
+                "noisy_train_acc": [
+                    0.0776,
+                    0.0608,
+                    0.0584
+                ],
+                "epoch_time": [
+                    262.15486454963684,
+                    262.3699252605438,
+                    261.9670376777649
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.119877347946167,
+            "test_acc": 0.8244,
+            "top5_acc": 0.9709,
+            "test_precision": 0.8269981147415807,
+            "test_recall": 0.8244000000000001,
+            "test_f1": 0.8212728053697211,
+            "test_auc": 0.9954782323232324,
+            "test_mcc": 0.8227408892208505,
+            "last_epoch_acc": 0.8244,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8696,
+            "noisy_memorization": 0.056,
+            "last_noisy_memorization": 0.056,
+            "sharpness": 357.02226352691645,
+            "peak_vram_mb": 6779.69921875,
+            "avg_epoch_time": 262.6851745446523,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.3378147369776014,
+                    1.849881130609757,
+                    1.5116900297311635
+                ],
+                "val_loss": [
+                    1.812488203239441,
+                    1.21212598361969,
+                    1.119877347946167
+                ],
+                "val_acc": [
+                    0.7451,
+                    0.8089,
+                    0.8244
+                ],
+                "clean_train_acc": [
+                    0.7632,
+                    0.855,
+                    0.8696
+                ],
+                "noisy_train_acc": [
+                    0.0686,
+                    0.0588,
+                    0.056
+                ],
+                "epoch_time": [
+                    262.63095927238464,
+                    262.9509484767914,
+                    262.4736158847809
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.472351287460327,
+            "test_acc": 0.7292,
+            "top5_acc": 0.9599,
+            "test_precision": 0.7360216978550342,
+            "test_recall": 0.7292000000000001,
+            "test_f1": 0.7188717097668088,
+            "test_auc": 0.992733212121212,
+            "test_mcc": 0.726783980341438,
+            "last_epoch_acc": 0.7292,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7826,
+            "noisy_memorization": 0.1672,
+            "last_noisy_memorization": 0.1672,
+            "sharpness": 319.60308361053467,
+            "peak_vram_mb": 6775.98486328125,
+            "avg_epoch_time": 263.04492990175885,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.462690920707507,
+                    2.0584569246341022,
+                    1.7083103522276266
+                ],
+                "val_loss": [
+                    2.15521135597229,
+                    1.5671177848815918,
+                    1.472351287460327
+                ],
+                "val_acc": [
+                    0.601,
+                    0.7169,
+                    0.7292
+                ],
+                "clean_train_acc": [
+                    0.6334,
+                    0.7652,
+                    0.7826
+                ],
+                "noisy_train_acc": [
+                    0.2006,
+                    0.166,
+                    0.1672
+                ],
+                "epoch_time": [
+                    263.0276093482971,
+                    263.09378814697266,
+                    263.0133922100067
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4712201549530028,
+            "test_acc": 0.7345,
+            "top5_acc": 0.9619,
+            "test_precision": 0.7478950627295171,
+            "test_recall": 0.7344999999999999,
+            "test_f1": 0.7279611589092901,
+            "test_auc": 0.992809303030303,
+            "test_mcc": 0.7321650143594423,
+            "last_epoch_acc": 0.7345,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7864,
+            "noisy_memorization": 0.168,
+            "last_noisy_memorization": 0.168,
+            "sharpness": 320.9724983596802,
+            "peak_vram_mb": 6774.4482421875,
+            "avg_epoch_time": 263.1406131585439,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.4902801709297377,
+                    2.079407031719501,
+                    1.7230575561523438
+                ],
+                "val_loss": [
+                    2.15524362487793,
+                    1.5716371528625488,
+                    1.4712201549530028
+                ],
+                "val_acc": [
+                    0.6167,
+                    0.7124,
+                    0.7345
+                ],
+                "clean_train_acc": [
+                    0.6552,
+                    0.7616,
+                    0.7864
+                ],
+                "noisy_train_acc": [
+                    0.1858,
+                    0.1686,
+                    0.168
+                ],
+                "epoch_time": [
+                    262.51726269721985,
+                    263.662157535553,
+                    263.2424192428589
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.488032887840271,
+            "test_acc": 0.732,
+            "top5_acc": 0.9611,
+            "test_precision": 0.7410792180312535,
+            "test_recall": 0.732,
+            "test_f1": 0.7253350721129348,
+            "test_auc": 0.9921477474747473,
+            "test_mcc": 0.7295897263314417,
+            "last_epoch_acc": 0.732,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7896,
+            "noisy_memorization": 0.1736,
+            "last_noisy_memorization": 0.1736,
+            "sharpness": 318.0435856819153,
+            "peak_vram_mb": 6777.671875,
+            "avg_epoch_time": 263.4718743960063,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.488348388671875,
+                    2.093831282395583,
+                    1.7352407651069837
+                ],
+                "val_loss": [
+                    2.1812172821044924,
+                    1.5909235082626343,
+                    1.488032887840271
+                ],
+                "val_acc": [
+                    0.6103,
+                    0.706,
+                    0.732
+                ],
+                "clean_train_acc": [
+                    0.6438,
+                    0.7556,
+                    0.7896
+                ],
+                "noisy_train_acc": [
+                    0.2004,
+                    0.185,
+                    0.1736
+                ],
+                "epoch_time": [
+                    263.3542561531067,
+                    263.6774306297302,
+                    263.3839364051819
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4615081958770753,
+            "test_acc": 0.7335,
+            "top5_acc": 0.9618,
+            "test_precision": 0.7480016482893798,
+            "test_recall": 0.7334999999999998,
+            "test_f1": 0.7253632580610768,
+            "test_auc": 0.9929526060606061,
+            "test_mcc": 0.7311258498937011,
+            "last_epoch_acc": 0.7335,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7924,
+            "noisy_memorization": 0.174,
+            "last_noisy_memorization": 0.174,
+            "sharpness": 322.381036567688,
+            "peak_vram_mb": 6780.423828125,
+            "avg_epoch_time": 263.6957761446635,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.496169202755659,
+                    2.058987328945062,
+                    1.7085578380486903
+                ],
+                "val_loss": [
+                    2.1687184661865233,
+                    1.5559023164749146,
+                    1.4615081958770753
+                ],
+                "val_acc": [
+                    0.6099,
+                    0.7077,
+                    0.7335
+                ],
+                "clean_train_acc": [
+                    0.6396,
+                    0.7574,
+                    0.7924
+                ],
+                "noisy_train_acc": [
+                    0.2004,
+                    0.1864,
+                    0.174
+                ],
+                "epoch_time": [
+                    263.47896218299866,
+                    264.00323939323425,
+                    263.60512685775757
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.4547977476119995,
+            "test_acc": 0.7328,
+            "top5_acc": 0.9623,
+            "test_precision": 0.7418215401996957,
+            "test_recall": 0.7327999999999999,
+            "test_f1": 0.7248725066179869,
+            "test_auc": 0.9929342020202021,
+            "test_mcc": 0.7303822245065477,
+            "last_epoch_acc": 0.7328,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7828,
+            "noisy_memorization": 0.1686,
+            "last_noisy_memorization": 0.1686,
+            "sharpness": 324.6172513008118,
+            "peak_vram_mb": 6782.5185546875,
+            "avg_epoch_time": 291.6653800010681,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.460346926175631,
+                    2.0465294373341094,
+                    1.7071438618195363
+                ],
+                "val_loss": [
+                    2.12539578704834,
+                    1.5435498167037964,
+                    1.4547977476119995
+                ],
+                "val_acc": [
+                    0.6193,
+                    0.7128,
+                    0.7328
+                ],
+                "clean_train_acc": [
+                    0.6552,
+                    0.7624,
+                    0.7828
+                ],
+                "noisy_train_acc": [
+                    0.193,
+                    0.1702,
+                    0.1686
+                ],
+                "epoch_time": [
+                    291.4650013446808,
+                    291.9147946834564,
+                    291.61634397506714
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "adabelief": [
+        {
+            "val_loss": 0.9477873031616211,
+            "test_acc": 0.8291,
+            "top5_acc": 0.968,
+            "test_precision": 0.8319064158729792,
+            "test_recall": 0.8291,
+            "test_f1": 0.8273261279170672,
+            "test_auc": 0.9951027474747473,
+            "test_mcc": 0.8274540377442642,
+            "last_epoch_acc": 0.8291,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8812,
+            "noisy_memorization": 0.0614,
+            "last_noisy_memorization": 0.0614,
+            "sharpness": 376.45805122375486,
+            "peak_vram_mb": 6692.5654296875,
+            "avg_epoch_time": 143.47813574473062,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.035174020131429,
+                    1.5116760816329564,
+                    1.192114666180733
+                ],
+                "val_loss": [
+                    1.531348671913147,
+                    1.0296185655593872,
+                    0.9477873031616211
+                ],
+                "val_acc": [
+                    0.755,
+                    0.815,
+                    0.8291
+                ],
+                "clean_train_acc": [
+                    0.7808,
+                    0.8608,
+                    0.8812
+                ],
+                "noisy_train_acc": [
+                    0.0704,
+                    0.0592,
+                    0.0614
+                ],
+                "epoch_time": [
+                    143.4664969444275,
+                    143.46470475196838,
+                    143.50320553779602
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 0.9484003044128418,
+            "test_acc": 0.8312,
+            "top5_acc": 0.9692,
+            "test_precision": 0.8349153695169206,
+            "test_recall": 0.8311999999999999,
+            "test_f1": 0.8305131616730528,
+            "test_auc": 0.9950456262626263,
+            "test_mcc": 0.8295636133896539,
+            "last_epoch_acc": 0.8312,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.883,
+            "noisy_memorization": 0.0594,
+            "last_noisy_memorization": 0.0594,
+            "sharpness": 378.0451474761963,
+            "peak_vram_mb": 6692.9755859375,
+            "avg_epoch_time": 143.5676429271698,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.0638278521024263,
+                    1.5211749370281513,
+                    1.1895838431822947
+                ],
+                "val_loss": [
+                    1.5633477933883666,
+                    1.036894395828247,
+                    0.9484003044128418
+                ],
+                "val_acc": [
+                    0.7492,
+                    0.8106,
+                    0.8312
+                ],
+                "clean_train_acc": [
+                    0.7832,
+                    0.8604,
+                    0.883
+                ],
+                "noisy_train_acc": [
+                    0.063,
+                    0.0624,
+                    0.0594
+                ],
+                "epoch_time": [
+                    143.62028408050537,
+                    143.6649854183197,
+                    143.41765928268433
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 0.9458648714065552,
+            "test_acc": 0.8345,
+            "top5_acc": 0.9676,
+            "test_precision": 0.8364692276060934,
+            "test_recall": 0.8345,
+            "test_f1": 0.8334144428792791,
+            "test_auc": 0.9948367373737375,
+            "test_mcc": 0.8328768771433016,
+            "last_epoch_acc": 0.8345,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8866,
+            "noisy_memorization": 0.059,
+            "last_noisy_memorization": 0.059,
+            "sharpness": 374.9725255393982,
+            "peak_vram_mb": 6692.4130859375,
+            "avg_epoch_time": 143.85539865493774,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.054613846998948,
+                    1.5242401025234125,
+                    1.1922888217828214
+                ],
+                "val_loss": [
+                    1.5650607889175414,
+                    1.0355070764541625,
+                    0.9458648714065552
+                ],
+                "val_acc": [
+                    0.7584,
+                    0.817,
+                    0.8345
+                ],
+                "clean_train_acc": [
+                    0.7912,
+                    0.8692,
+                    0.8866
+                ],
+                "noisy_train_acc": [
+                    0.0714,
+                    0.0644,
+                    0.059
+                ],
+                "epoch_time": [
+                    143.93703365325928,
+                    143.74672675132751,
+                    143.88243556022644
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 0.9297178745269775,
+            "test_acc": 0.8365,
+            "top5_acc": 0.9689,
+            "test_precision": 0.8407009775090237,
+            "test_recall": 0.8365,
+            "test_f1": 0.8350175464387816,
+            "test_auc": 0.9950389595959596,
+            "test_mcc": 0.8349393126317832,
+            "last_epoch_acc": 0.8365,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8852,
+            "noisy_memorization": 0.063,
+            "last_noisy_memorization": 0.063,
+            "sharpness": 378.04507701873786,
+            "peak_vram_mb": 6693.33349609375,
+            "avg_epoch_time": 144.16022761662802,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.0485504590548,
+                    1.4980708366785294,
+                    1.1709336745433319
+                ],
+                "val_loss": [
+                    1.576857417488098,
+                    1.0229705581665038,
+                    0.9297178745269775
+                ],
+                "val_acc": [
+                    0.7419,
+                    0.8163,
+                    0.8365
+                ],
+                "clean_train_acc": [
+                    0.7706,
+                    0.862,
+                    0.8852
+                ],
+                "noisy_train_acc": [
+                    0.0756,
+                    0.0664,
+                    0.063
+                ],
+                "epoch_time": [
+                    143.87566995620728,
+                    144.14562606811523,
+                    144.45938682556152
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 0.9349916604995727,
+            "test_acc": 0.8291,
+            "top5_acc": 0.9691,
+            "test_precision": 0.8308529768089867,
+            "test_recall": 0.8291,
+            "test_f1": 0.8274107885718028,
+            "test_auc": 0.995353101010101,
+            "test_mcc": 0.8274395674068877,
+            "last_epoch_acc": 0.8291,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8816,
+            "noisy_memorization": 0.0632,
+            "last_noisy_memorization": 0.0632,
+            "sharpness": 377.6695481681824,
+            "peak_vram_mb": 6690.7666015625,
+            "avg_epoch_time": 144.24393288294473,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.026114989549686,
+                    1.5057731163807404,
+                    1.1830621156937038
+                ],
+                "val_loss": [
+                    1.5194217329025268,
+                    1.0178903106689454,
+                    0.9349916604995727
+                ],
+                "val_acc": [
+                    0.76,
+                    0.8175,
+                    0.8291
+                ],
+                "clean_train_acc": [
+                    0.7802,
+                    0.862,
+                    0.8816
+                ],
+                "noisy_train_acc": [
+                    0.0658,
+                    0.0654,
+                    0.0632
+                ],
+                "epoch_time": [
+                    144.45409560203552,
+                    144.1114420890808,
+                    144.1662609577179
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.2895749446868896,
+            "test_acc": 0.728,
+            "top5_acc": 0.9589,
+            "test_precision": 0.7327319587601788,
+            "test_recall": 0.728,
+            "test_f1": 0.720131618788438,
+            "test_auc": 0.9924578181818181,
+            "test_mcc": 0.7255021482636389,
+            "last_epoch_acc": 0.728,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8028,
+            "noisy_memorization": 0.1764,
+            "last_noisy_memorization": 0.1764,
+            "sharpness": 344.6934694290161,
+            "peak_vram_mb": 6693.4453125,
+            "avg_epoch_time": 144.52134466171265,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.1717584463266224,
+                    1.7178587253277118,
+                    1.3906240072005833
+                ],
+                "val_loss": [
+                    1.884883426475525,
+                    1.3840908283233642,
+                    1.2895749446868896
+                ],
+                "val_acc": [
+                    0.6239,
+                    0.7101,
+                    0.728
+                ],
+                "clean_train_acc": [
+                    0.6634,
+                    0.7702,
+                    0.8028
+                ],
+                "noisy_train_acc": [
+                    0.198,
+                    0.1794,
+                    0.1764
+                ],
+                "epoch_time": [
+                    144.55964994430542,
+                    144.50406289100647,
+                    144.50032114982605
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.277281763458252,
+            "test_acc": 0.7416,
+            "top5_acc": 0.9598,
+            "test_precision": 0.7496635348094849,
+            "test_recall": 0.7415999999999998,
+            "test_f1": 0.737527854340401,
+            "test_auc": 0.9927098484848484,
+            "test_mcc": 0.7392189728952072,
+            "last_epoch_acc": 0.7416,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.798,
+            "noisy_memorization": 0.1742,
+            "last_noisy_memorization": 0.1742,
+            "sharpness": 341.4824384307861,
+            "peak_vram_mb": 6692.494140625,
+            "avg_epoch_time": 144.64242243766785,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.201617871798002,
+                    1.72517028710781,
+                    1.389001577328413
+                ],
+                "val_loss": [
+                    1.892151274871826,
+                    1.3751020526885986,
+                    1.277281763458252
+                ],
+                "val_acc": [
+                    0.6444,
+                    0.7172,
+                    0.7416
+                ],
+                "clean_train_acc": [
+                    0.681,
+                    0.7668,
+                    0.798
+                ],
+                "noisy_train_acc": [
+                    0.1784,
+                    0.1792,
+                    0.1742
+                ],
+                "epoch_time": [
+                    144.52771949768066,
+                    144.81212711334229,
+                    144.5874207019806
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.285415026473999,
+            "test_acc": 0.7374,
+            "top5_acc": 0.9596,
+            "test_precision": 0.7452705079236515,
+            "test_recall": 0.7374,
+            "test_f1": 0.7340088904120702,
+            "test_auc": 0.9923463282828283,
+            "test_mcc": 0.734923662264978,
+            "last_epoch_acc": 0.7374,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8024,
+            "noisy_memorization": 0.1786,
+            "last_noisy_memorization": 0.1786,
+            "sharpness": 341.8185102462769,
+            "peak_vram_mb": 6692.498046875,
+            "avg_epoch_time": 145.18643935521445,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.207740226158729,
+                    1.7409985713469676,
+                    1.3958714607434395
+                ],
+                "val_loss": [
+                    1.936268070602417,
+                    1.3832446010589599,
+                    1.285415026473999
+                ],
+                "val_acc": [
+                    0.6238,
+                    0.7034,
+                    0.7374
+                ],
+                "clean_train_acc": [
+                    0.6666,
+                    0.7664,
+                    0.8024
+                ],
+                "noisy_train_acc": [
+                    0.1972,
+                    0.196,
+                    0.1786
+                ],
+                "epoch_time": [
+                    145.1915991306305,
+                    145.25086641311646,
+                    145.11685252189636
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.2621036903381349,
+            "test_acc": 0.7433,
+            "top5_acc": 0.9614,
+            "test_precision": 0.7523574367847619,
+            "test_recall": 0.7433000000000001,
+            "test_f1": 0.7387744394900728,
+            "test_auc": 0.9927407777777778,
+            "test_mcc": 0.7409077791258578,
+            "last_epoch_acc": 0.7433,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8114,
+            "noisy_memorization": 0.1786,
+            "last_noisy_memorization": 0.1786,
+            "sharpness": 343.0536404418946,
+            "peak_vram_mb": 6691.638671875,
+            "avg_epoch_time": 145.0351108709971,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.184812741401868,
+                    1.701770987877479,
+                    1.3718367649958685
+                ],
+                "val_loss": [
+                    1.8853499942779541,
+                    1.3506811721801757,
+                    1.2621036903381349
+                ],
+                "val_acc": [
+                    0.6336,
+                    0.7202,
+                    0.7433
+                ],
+                "clean_train_acc": [
+                    0.6692,
+                    0.7772,
+                    0.8114
+                ],
+                "noisy_train_acc": [
+                    0.193,
+                    0.1784,
+                    0.1786
+                ],
+                "epoch_time": [
+                    145.18111324310303,
+                    144.86415934562683,
+                    145.06006002426147
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.2696070644378663,
+            "test_acc": 0.7418,
+            "top5_acc": 0.9609,
+            "test_precision": 0.7481166628637514,
+            "test_recall": 0.7418,
+            "test_f1": 0.7355897509297791,
+            "test_auc": 0.992631717171717,
+            "test_mcc": 0.7394149275009365,
+            "last_epoch_acc": 0.7418,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8046,
+            "noisy_memorization": 0.1728,
+            "last_noisy_memorization": 0.1728,
+            "sharpness": 346.67281253814696,
+            "peak_vram_mb": 6692.82421875,
+            "avg_epoch_time": 159.44051178296408,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.174435278085562,
+                    1.7062213506454076,
+                    1.3830117030021472
+                ],
+                "val_loss": [
+                    1.8737906211853028,
+                    1.3520300552368163,
+                    1.2696070644378663
+                ],
+                "val_acc": [
+                    0.6289,
+                    0.7151,
+                    0.7418
+                ],
+                "clean_train_acc": [
+                    0.658,
+                    0.764,
+                    0.8046
+                ],
+                "noisy_train_acc": [
+                    0.2012,
+                    0.186,
+                    0.1728
+                ],
+                "epoch_time": [
+                    158.79408383369446,
+                    159.77879977226257,
+                    159.74865174293518
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "lion": [
+        {
+            "val_loss": 1.517456704711914,
+            "test_acc": 0.7966,
+            "top5_acc": 0.9629,
+            "test_precision": 0.8024214530768191,
+            "test_recall": 0.7965999999999999,
+            "test_f1": 0.7882778800382515,
+            "test_auc": 0.9927574545454544,
+            "test_mcc": 0.7947671211211322,
+            "last_epoch_acc": 0.7966,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8416,
+            "noisy_memorization": 0.0636,
+            "last_noisy_memorization": 0.0636,
+            "sharpness": 315.3787030029297,
+            "peak_vram_mb": 6613.8125,
+            "avg_epoch_time": 142.6792548497518,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.635247313670623,
+                    2.2246437512911283,
+                    1.8080687791873247
+                ],
+                "val_loss": [
+                    2.42566940536499,
+                    1.6375200496673583,
+                    1.517456704711914
+                ],
+                "val_acc": [
+                    0.6819,
+                    0.7841,
+                    0.7966
+                ],
+                "clean_train_acc": [
+                    0.6964,
+                    0.8262,
+                    0.8416
+                ],
+                "noisy_train_acc": [
+                    0.073,
+                    0.0628,
+                    0.0636
+                ],
+                "epoch_time": [
+                    142.7357337474823,
+                    142.57138442993164,
+                    142.73064637184143
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.5035269039154053,
+            "test_acc": 0.8035,
+            "top5_acc": 0.963,
+            "test_precision": 0.811680430622974,
+            "test_recall": 0.8034999999999998,
+            "test_f1": 0.7992086296322465,
+            "test_auc": 0.9922553232323231,
+            "test_mcc": 0.8017436891373846,
+            "last_epoch_acc": 0.8035,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8462,
+            "noisy_memorization": 0.06,
+            "last_noisy_memorization": 0.06,
+            "sharpness": 317.8836628341675,
+            "peak_vram_mb": 6609.1005859375,
+            "avg_epoch_time": 142.68544642130533,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.6557852916228466,
+                    2.220044219188201,
+                    1.7973073470286833
+                ],
+                "val_loss": [
+                    2.4272687690734864,
+                    1.6240813755035401,
+                    1.5035269039154053
+                ],
+                "val_acc": [
+                    0.6759,
+                    0.7844,
+                    0.8035
+                ],
+                "clean_train_acc": [
+                    0.6948,
+                    0.8212,
+                    0.8462
+                ],
+                "noisy_train_acc": [
+                    0.077,
+                    0.0628,
+                    0.06
+                ],
+                "epoch_time": [
+                    142.78853106498718,
+                    142.75605392456055,
+                    142.5117542743683
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.5208280075073242,
+            "test_acc": 0.8106,
+            "top5_acc": 0.9603,
+            "test_precision": 0.8180164665294598,
+            "test_recall": 0.8106,
+            "test_f1": 0.8069904878963974,
+            "test_auc": 0.9917992929292929,
+            "test_mcc": 0.8088417971540995,
+            "last_epoch_acc": 0.8106,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8552,
+            "noisy_memorization": 0.0624,
+            "last_noisy_memorization": 0.0624,
+            "sharpness": 316.2656967163086,
+            "peak_vram_mb": 6609.515625,
+            "avg_epoch_time": 142.75892988840738,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.6495186536740034,
+                    2.2377524938338844,
+                    1.817135502741887
+                ],
+                "val_loss": [
+                    2.4464375904083253,
+                    1.6524702533721924,
+                    1.5208280075073242
+                ],
+                "val_acc": [
+                    0.6731,
+                    0.7855,
+                    0.8106
+                ],
+                "clean_train_acc": [
+                    0.695,
+                    0.8262,
+                    0.8552
+                ],
+                "noisy_train_acc": [
+                    0.07,
+                    0.0652,
+                    0.0624
+                ],
+                "epoch_time": [
+                    142.6073613166809,
+                    142.95442128181458,
+                    142.71500706672668
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.522420371246338,
+            "test_acc": 0.8069,
+            "top5_acc": 0.9617,
+            "test_precision": 0.8130786273983659,
+            "test_recall": 0.8069,
+            "test_f1": 0.8034367550546441,
+            "test_auc": 0.9922024141414143,
+            "test_mcc": 0.8051018362563881,
+            "last_epoch_acc": 0.8069,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8526,
+            "noisy_memorization": 0.0624,
+            "last_noisy_memorization": 0.0624,
+            "sharpness": 314.53987037658686,
+            "peak_vram_mb": 6610.16845703125,
+            "avg_epoch_time": 143.32287780443826,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.661083730061849,
+                    2.2294679103753507,
+                    1.804683973850348
+                ],
+                "val_loss": [
+                    2.4610270645141603,
+                    1.6486401802062989,
+                    1.522420371246338
+                ],
+                "val_acc": [
+                    0.6688,
+                    0.791,
+                    0.8069
+                ],
+                "clean_train_acc": [
+                    0.6864,
+                    0.8234,
+                    0.8526
+                ],
+                "noisy_train_acc": [
+                    0.0808,
+                    0.065,
+                    0.0624
+                ],
+                "epoch_time": [
+                    143.5913908481598,
+                    143.19837141036987,
+                    143.17887115478516
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.4953814611434937,
+            "test_acc": 0.8072,
+            "top5_acc": 0.9633,
+            "test_precision": 0.8126533004557789,
+            "test_recall": 0.8072,
+            "test_f1": 0.8003775628529971,
+            "test_auc": 0.9921889999999999,
+            "test_mcc": 0.8054682162126272,
+            "last_epoch_acc": 0.8072,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.8502,
+            "noisy_memorization": 0.0638,
+            "last_noisy_memorization": 0.0638,
+            "sharpness": 318.0541491127014,
+            "peak_vram_mb": 6609.2822265625,
+            "avg_epoch_time": 143.24996304512024,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.6243848653940054,
+                    2.201221710596329,
+                    1.7853814638577974
+                ],
+                "val_loss": [
+                    2.395254266357422,
+                    1.6202699354171752,
+                    1.4953814611434937
+                ],
+                "val_acc": [
+                    0.6821,
+                    0.7869,
+                    0.8072
+                ],
+                "clean_train_acc": [
+                    0.7006,
+                    0.8184,
+                    0.8502
+                ],
+                "noisy_train_acc": [
+                    0.0754,
+                    0.0618,
+                    0.0638
+                ],
+                "epoch_time": [
+                    143.31708097457886,
+                    143.09950804710388,
+                    143.33330011367798
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 1.883558727645874,
+            "test_acc": 0.6939,
+            "top5_acc": 0.9514,
+            "test_precision": 0.7103373309183163,
+            "test_recall": 0.6939,
+            "test_f1": 0.6759026374506094,
+            "test_auc": 0.9890159393939395,
+            "test_mcc": 0.6913645039696996,
+            "last_epoch_acc": 0.6939,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7492,
+            "noisy_memorization": 0.1828,
+            "last_noisy_memorization": 0.1828,
+            "sharpness": 280.01316967010496,
+            "peak_vram_mb": 6609.091796875,
+            "avg_epoch_time": 143.30199678738913,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.722586666009365,
+                    2.417390363644331,
+                    2.025759310600085
+                ],
+                "val_loss": [
+                    2.6869789768218992,
+                    1.9900864250183106,
+                    1.883558727645874
+                ],
+                "val_acc": [
+                    0.5416,
+                    0.6803,
+                    0.6939
+                ],
+                "clean_train_acc": [
+                    0.5722,
+                    0.726,
+                    0.7492
+                ],
+                "noisy_train_acc": [
+                    0.1998,
+                    0.1838,
+                    0.1828
+                ],
+                "epoch_time": [
+                    143.3925437927246,
+                    143.25792980194092,
+                    143.25551676750183
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.8835574321746826,
+            "test_acc": 0.6941,
+            "top5_acc": 0.953,
+            "test_precision": 0.7137088308534039,
+            "test_recall": 0.6940999999999998,
+            "test_f1": 0.6808432954786303,
+            "test_auc": 0.9887230808080808,
+            "test_mcc": 0.6916489487145667,
+            "last_epoch_acc": 0.6941,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7498,
+            "noisy_memorization": 0.1806,
+            "last_noisy_memorization": 0.1806,
+            "sharpness": 279.7427602005005,
+            "peak_vram_mb": 6607.73095703125,
+            "avg_epoch_time": 143.68092409769693,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.7524449079464643,
+                    2.439836678138146,
+                    2.035804396409255
+                ],
+                "val_loss": [
+                    2.70845870513916,
+                    1.9949129314422607,
+                    1.8835574321746826
+                ],
+                "val_acc": [
+                    0.535,
+                    0.6726,
+                    0.6941
+                ],
+                "clean_train_acc": [
+                    0.563,
+                    0.7234,
+                    0.7498
+                ],
+                "noisy_train_acc": [
+                    0.2078,
+                    0.1824,
+                    0.1806
+                ],
+                "epoch_time": [
+                    143.82244968414307,
+                    143.49166536331177,
+                    143.728657245636
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.9141054439544678,
+            "test_acc": 0.6959,
+            "top5_acc": 0.9491,
+            "test_precision": 0.7113260906554322,
+            "test_recall": 0.6958999999999999,
+            "test_f1": 0.6823503534942604,
+            "test_auc": 0.9884679393939395,
+            "test_mcc": 0.6933430395002229,
+            "last_epoch_acc": 0.6959,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.741,
+            "noisy_memorization": 0.1862,
+            "last_noisy_memorization": 0.1862,
+            "sharpness": 275.64917270660396,
+            "peak_vram_mb": 6608.9580078125,
+            "avg_epoch_time": 143.78519280751547,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.7494588607396837,
+                    2.4588835887419873,
+                    2.05776235140287
+                ],
+                "val_loss": [
+                    2.7385406562805175,
+                    2.0408852199554444,
+                    1.9141054439544678
+                ],
+                "val_acc": [
+                    0.53,
+                    0.6641,
+                    0.6959
+                ],
+                "clean_train_acc": [
+                    0.5654,
+                    0.708,
+                    0.741
+                ],
+                "noisy_train_acc": [
+                    0.1988,
+                    0.1956,
+                    0.1862
+                ],
+                "epoch_time": [
+                    144.02333331108093,
+                    143.53378915786743,
+                    143.79845595359802
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.8872972051620482,
+            "test_acc": 0.6994,
+            "top5_acc": 0.9527,
+            "test_precision": 0.7171219956436907,
+            "test_recall": 0.6994,
+            "test_f1": 0.6854611952238485,
+            "test_auc": 0.9892522828282827,
+            "test_mcc": 0.6967979260788997,
+            "last_epoch_acc": 0.6994,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.7534,
+            "noisy_memorization": 0.1892,
+            "last_noisy_memorization": 0.1892,
+            "sharpness": 277.97496164321893,
+            "peak_vram_mb": 6606.09912109375,
+            "avg_epoch_time": 158.00028856595358,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.749118139804938,
+                    2.4361713311611077,
+                    2.0319301116160857
+                ],
+                "val_loss": [
+                    2.718771043777466,
+                    1.9982204566955566,
+                    1.8872972051620482
+                ],
+                "val_acc": [
+                    0.5336,
+                    0.6771,
+                    0.6994
+                ],
+                "clean_train_acc": [
+                    0.5666,
+                    0.7312,
+                    0.7534
+                ],
+                "noisy_train_acc": [
+                    0.2108,
+                    0.185,
+                    0.1892
+                ],
+                "epoch_time": [
+                    158.4533224105835,
+                    157.83253502845764,
+                    157.71500825881958
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 1.8659347686767578,
+            "test_acc": 0.6894,
+            "top5_acc": 0.953,
+            "test_precision": 0.7077474826377681,
+            "test_recall": 0.6894,
+            "test_f1": 0.6722688688669339,
+            "test_auc": 0.9887824444444445,
+            "test_mcc": 0.6867649947665115,
+            "last_epoch_acc": 0.6894,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.74,
+            "noisy_memorization": 0.186,
+            "last_noisy_memorization": 0.186,
+            "sharpness": 281.58161773681644,
+            "peak_vram_mb": 6606.7998046875,
+            "avg_epoch_time": 157.8736278216044,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.721759776580028,
+                    2.4119516030336037,
+                    2.013752951988807
+                ],
+                "val_loss": [
+                    2.662539096069336,
+                    1.9797106060028076,
+                    1.8659347686767578
+                ],
+                "val_acc": [
+                    0.5457,
+                    0.6619,
+                    0.6894
+                ],
+                "clean_train_acc": [
+                    0.578,
+                    0.7084,
+                    0.74
+                ],
+                "noisy_train_acc": [
+                    0.2,
+                    0.1916,
+                    0.186
+                ],
+                "epoch_time": [
+                    157.90933346748352,
+                    157.93585205078125,
+                    157.77569794654846
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "yogi": [
+        {
+            "val_loss": 2.398030132293701,
+            "test_acc": 0.6287,
+            "top5_acc": 0.9204,
+            "test_precision": 0.6483508474336961,
+            "test_recall": 0.6287,
+            "test_f1": 0.6087453826008451,
+            "test_auc": 0.9863050303030302,
+            "test_mcc": 0.6256659260648779,
+            "last_epoch_acc": 0.6287,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.6498,
+            "noisy_memorization": 0.0856,
+            "last_noisy_memorization": 0.0856,
+            "sharpness": 228.64494583129883,
+            "peak_vram_mb": 6694.08056640625,
+            "avg_epoch_time": 144.81857601801553,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.9992725861378204,
+                    2.878180381579277,
+                    2.565992775941506
+                ],
+                "val_loss": [
+                    3.1554194000244142,
+                    2.495526979827881,
+                    2.398030132293701
+                ],
+                "val_acc": [
+                    0.4838,
+                    0.6119,
+                    0.6287
+                ],
+                "clean_train_acc": [
+                    0.4898,
+                    0.6346,
+                    0.6498
+                ],
+                "noisy_train_acc": [
+                    0.086,
+                    0.0844,
+                    0.0856
+                ],
+                "epoch_time": [
+                    144.71754360198975,
+                    144.90875458717346,
+                    144.82942986488342
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 2.3596655101776123,
+            "test_acc": 0.6418,
+            "top5_acc": 0.9242,
+            "test_precision": 0.670173045912569,
+            "test_recall": 0.6418,
+            "test_f1": 0.6238609497655234,
+            "test_auc": 0.9871999292929291,
+            "test_mcc": 0.6389602231673298,
+            "last_epoch_acc": 0.6418,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.6644,
+            "noisy_memorization": 0.0822,
+            "last_noisy_memorization": 0.0822,
+            "sharpness": 232.28969699859613,
+            "peak_vram_mb": 6691.6455078125,
+            "avg_epoch_time": 144.3037134806315,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.021045410938752,
+                    2.880111811711238,
+                    2.560806249960875
+                ],
+                "val_loss": [
+                    3.1377065376281736,
+                    2.4622792907714843,
+                    2.3596655101776123
+                ],
+                "val_acc": [
+                    0.5019,
+                    0.629,
+                    0.6418
+                ],
+                "clean_train_acc": [
+                    0.5026,
+                    0.6416,
+                    0.6644
+                ],
+                "noisy_train_acc": [
+                    0.09,
+                    0.0818,
+                    0.0822
+                ],
+                "epoch_time": [
+                    144.34665060043335,
+                    144.3375780582428,
+                    144.22691178321838
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 2.370072326660156,
+            "test_acc": 0.6421,
+            "top5_acc": 0.9178,
+            "test_precision": 0.67986277480659,
+            "test_recall": 0.6421000000000001,
+            "test_f1": 0.6187394379747014,
+            "test_auc": 0.9858344191919189,
+            "test_mcc": 0.63928320471709,
+            "last_epoch_acc": 0.6421,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.6602,
+            "noisy_memorization": 0.0712,
+            "last_noisy_memorization": 0.0712,
+            "sharpness": 231.80488716125492,
+            "peak_vram_mb": 6692.74658203125,
+            "avg_epoch_time": 144.98877016703287,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.0009395305926985,
+                    2.8825716850085135,
+                    2.5644060575045073
+                ],
+                "val_loss": [
+                    3.1356767154693603,
+                    2.470699085998535,
+                    2.370072326660156
+                ],
+                "val_acc": [
+                    0.4947,
+                    0.6278,
+                    0.6421
+                ],
+                "clean_train_acc": [
+                    0.5106,
+                    0.6428,
+                    0.6602
+                ],
+                "noisy_train_acc": [
+                    0.0804,
+                    0.0706,
+                    0.0712
+                ],
+                "epoch_time": [
+                    144.9789547920227,
+                    144.98920679092407,
+                    144.99814891815186
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 2.40613158493042,
+            "test_acc": 0.6274,
+            "top5_acc": 0.9253,
+            "test_precision": 0.6671581017510461,
+            "test_recall": 0.6274,
+            "test_f1": 0.6042042382312482,
+            "test_auc": 0.9870928535353535,
+            "test_mcc": 0.6245294990827089,
+            "last_epoch_acc": 0.6274,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.6534,
+            "noisy_memorization": 0.09,
+            "last_noisy_memorization": 0.09,
+            "sharpness": 229.50731208801267,
+            "peak_vram_mb": 6692.0908203125,
+            "avg_epoch_time": 145.35009813308716,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.018153929099059,
+                    2.896453671577649,
+                    2.5805716783572468
+                ],
+                "val_loss": [
+                    3.1739099685668943,
+                    2.5101886039733885,
+                    2.40613158493042
+                ],
+                "val_acc": [
+                    0.4889,
+                    0.6043,
+                    0.6274
+                ],
+                "clean_train_acc": [
+                    0.51,
+                    0.631,
+                    0.6534
+                ],
+                "noisy_train_acc": [
+                    0.0958,
+                    0.095,
+                    0.09
+                ],
+                "epoch_time": [
+                    145.16107845306396,
+                    145.13513040542603,
+                    145.75408554077148
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 2.3131250495910645,
+            "test_acc": 0.6492,
+            "top5_acc": 0.9247,
+            "test_precision": 0.667889437860374,
+            "test_recall": 0.6492000000000001,
+            "test_f1": 0.6250382938120701,
+            "test_auc": 0.9875839999999999,
+            "test_mcc": 0.6464991177490266,
+            "last_epoch_acc": 0.6492,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.6606,
+            "noisy_memorization": 0.0778,
+            "last_noisy_memorization": 0.0778,
+            "sharpness": 235.6840367889405,
+            "peak_vram_mb": 6694.89892578125,
+            "avg_epoch_time": 145.52577392260233,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    3.989981705103165,
+                    2.846444095709385,
+                    2.522378574273525
+                ],
+                "val_loss": [
+                    3.096831091308594,
+                    2.413874356460571,
+                    2.3131250495910645
+                ],
+                "val_acc": [
+                    0.5226,
+                    0.6371,
+                    0.6492
+                ],
+                "clean_train_acc": [
+                    0.5288,
+                    0.651,
+                    0.6606
+                ],
+                "noisy_train_acc": [
+                    0.085,
+                    0.0806,
+                    0.0778
+                ],
+                "epoch_time": [
+                    145.67161202430725,
+                    145.52554368972778,
+                    145.38016605377197
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 2.6169338539123537,
+            "test_acc": 0.48,
+            "top5_acc": 0.8864,
+            "test_precision": 0.4961166309633289,
+            "test_recall": 0.4799999999999999,
+            "test_f1": 0.44451796061586385,
+            "test_auc": 0.9804332171717174,
+            "test_mcc": 0.4757633239920364,
+            "last_epoch_acc": 0.48,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.5032,
+            "noisy_memorization": 0.2106,
+            "last_noisy_memorization": 0.2106,
+            "sharpness": 207.9373708343506,
+            "peak_vram_mb": 6697.61083984375,
+            "avg_epoch_time": 145.738312403361,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.0456300393129005,
+                    3.0008586003230167,
+                    2.709889407035632
+                ],
+                "val_loss": [
+                    3.2885196254730227,
+                    2.7059917442321777,
+                    2.6169338539123537
+                ],
+                "val_acc": [
+                    0.3735,
+                    0.4703,
+                    0.48
+                ],
+                "clean_train_acc": [
+                    0.3956,
+                    0.4898,
+                    0.5032
+                ],
+                "noisy_train_acc": [
+                    0.182,
+                    0.209,
+                    0.2106
+                ],
+                "epoch_time": [
+                    145.8905074596405,
+                    145.89090514183044,
+                    145.43352460861206
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 2.6077274642944337,
+            "test_acc": 0.4968,
+            "top5_acc": 0.8866,
+            "test_precision": 0.5624659895440314,
+            "test_recall": 0.4968,
+            "test_f1": 0.4669679137849283,
+            "test_auc": 0.9817334191919191,
+            "test_mcc": 0.4929383882955828,
+            "last_epoch_acc": 0.4968,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.5206,
+            "noisy_memorization": 0.2212,
+            "last_noisy_memorization": 0.2212,
+            "sharpness": 207.96053329467773,
+            "peak_vram_mb": 6691.8740234375,
+            "avg_epoch_time": 145.94431885083517,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.075300148205879,
+                    3.019475887983273,
+                    2.722581628652719
+                ],
+                "val_loss": [
+                    3.2981486373901365,
+                    2.6967337760925294,
+                    2.6077274642944337
+                ],
+                "val_acc": [
+                    0.3487,
+                    0.4755,
+                    0.4968
+                ],
+                "clean_train_acc": [
+                    0.3624,
+                    0.5024,
+                    0.5206
+                ],
+                "noisy_train_acc": [
+                    0.2058,
+                    0.2202,
+                    0.2212
+                ],
+                "epoch_time": [
+                    145.85080790519714,
+                    145.88260221481323,
+                    146.09954643249512
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 2.616639934539795,
+            "test_acc": 0.5063,
+            "top5_acc": 0.8816,
+            "test_precision": 0.541517295392774,
+            "test_recall": 0.5063,
+            "test_f1": 0.46913216459717305,
+            "test_auc": 0.9794890606060607,
+            "test_mcc": 0.5024097437404512,
+            "last_epoch_acc": 0.5063,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.5302,
+            "noisy_memorization": 0.185,
+            "last_noisy_memorization": 0.185,
+            "sharpness": 206.25137519836426,
+            "peak_vram_mb": 6694.16552734375,
+            "avg_epoch_time": 146.1812585989634,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.06475341014373,
+                    3.0297298137958233,
+                    2.729747733091697
+                ],
+                "val_loss": [
+                    3.3075337593078613,
+                    2.705939574432373,
+                    2.616639934539795
+                ],
+                "val_acc": [
+                    0.3638,
+                    0.4926,
+                    0.5063
+                ],
+                "clean_train_acc": [
+                    0.3776,
+                    0.5128,
+                    0.5302
+                ],
+                "noisy_train_acc": [
+                    0.1726,
+                    0.1848,
+                    0.185
+                ],
+                "epoch_time": [
+                    146.07166242599487,
+                    146.13738369941711,
+                    146.33472967147827
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 2.626643936920166,
+            "test_acc": 0.4886,
+            "top5_acc": 0.8914,
+            "test_precision": 0.5129405332771436,
+            "test_recall": 0.4886000000000001,
+            "test_f1": 0.4536756098791389,
+            "test_auc": 0.9816268888888886,
+            "test_mcc": 0.48465568235399226,
+            "last_epoch_acc": 0.4886,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.5152,
+            "noisy_memorization": 0.2022,
+            "last_noisy_memorization": 0.2022,
+            "sharpness": 206.61399665832522,
+            "peak_vram_mb": 6693.32666015625,
+            "avg_epoch_time": 160.7431774934133,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.062422845302484,
+                    3.0145861014341695,
+                    2.721421403151292
+                ],
+                "val_loss": [
+                    3.313819502258301,
+                    2.717388365936279,
+                    2.626643936920166
+                ],
+                "val_acc": [
+                    0.3562,
+                    0.4699,
+                    0.4886
+                ],
+                "clean_train_acc": [
+                    0.383,
+                    0.489,
+                    0.5152
+                ],
+                "noisy_train_acc": [
+                    0.208,
+                    0.204,
+                    0.2022
+                ],
+                "epoch_time": [
+                    160.47789573669434,
+                    160.88290524482727,
+                    160.86873149871826
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 2.5605181629180906,
+            "test_acc": 0.5122,
+            "top5_acc": 0.8935,
+            "test_precision": 0.5333044124043843,
+            "test_recall": 0.5122,
+            "test_f1": 0.47808908414269974,
+            "test_auc": 0.982325404040404,
+            "test_mcc": 0.5084867840441727,
+            "last_epoch_acc": 0.5122,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.5384,
+            "noisy_memorization": 0.1948,
+            "last_noisy_memorization": 0.1948,
+            "sharpness": 211.6142174911499,
+            "peak_vram_mb": 6693.333984375,
+            "avg_epoch_time": 160.74161251386008,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.049829316750551,
+                    2.996808389516977,
+                    2.6916833241780598
+                ],
+                "val_loss": [
+                    3.2673712829589845,
+                    2.6529817195892336,
+                    2.5605181629180906
+                ],
+                "val_acc": [
+                    0.3769,
+                    0.5036,
+                    0.5122
+                ],
+                "clean_train_acc": [
+                    0.3982,
+                    0.5266,
+                    0.5384
+                ],
+                "noisy_train_acc": [
+                    0.1932,
+                    0.1918,
+                    0.1948
+                ],
+                "epoch_time": [
+                    160.66206765174866,
+                    160.86200833320618,
+                    160.70076155662537
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "radam": [
+        {
+            "val_loss": 3.899568363952637,
+            "test_acc": 0.2739,
+            "top5_acc": 0.6018,
+            "test_precision": 0.3121475533849054,
+            "test_recall": 0.2739,
+            "test_f1": 0.24094911520358192,
+            "test_auc": 0.9243897474747473,
+            "test_mcc": 0.2683327599265162,
+            "last_epoch_acc": 0.2739,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2764,
+            "noisy_memorization": 0.0936,
+            "last_noisy_memorization": 0.0936,
+            "sharpness": 76.06887916564938,
+            "peak_vram_mb": 6694.90771484375,
+            "avg_epoch_time": 142.86616452534994,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.560989771133814,
+                    4.176846469976963,
+                    3.947387225811298
+                ],
+                "val_loss": [
+                    4.39435803527832,
+                    3.9862120445251463,
+                    3.899568363952637
+                ],
+                "val_acc": [
+                    0.062,
+                    0.2383,
+                    0.2739
+                ],
+                "clean_train_acc": [
+                    0.0592,
+                    0.2404,
+                    0.2764
+                ],
+                "noisy_train_acc": [
+                    0.0406,
+                    0.083,
+                    0.0936
+                ],
+                "epoch_time": [
+                    142.8583950996399,
+                    142.8781385421753,
+                    142.86195993423462
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 3.8582954242706298,
+            "test_acc": 0.2751,
+            "top5_acc": 0.6362,
+            "test_precision": 0.340527393130907,
+            "test_recall": 0.27509999999999996,
+            "test_f1": 0.2501637444140174,
+            "test_auc": 0.932641601010101,
+            "test_mcc": 0.27052440273203765,
+            "last_epoch_acc": 0.2751,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2722,
+            "noisy_memorization": 0.082,
+            "last_noisy_memorization": 0.082,
+            "sharpness": 82.5260941696167,
+            "peak_vram_mb": 6692.20947265625,
+            "avg_epoch_time": 143.03519813219705,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.581213652781951,
+                    4.145296654334435,
+                    3.929057898888221
+                ],
+                "val_loss": [
+                    4.3373612236022945,
+                    3.9316194396972657,
+                    3.8582954242706298
+                ],
+                "val_acc": [
+                    0.0743,
+                    0.2434,
+                    0.2751
+                ],
+                "clean_train_acc": [
+                    0.073,
+                    0.2404,
+                    0.2722
+                ],
+                "noisy_train_acc": [
+                    0.0512,
+                    0.0802,
+                    0.082
+                ],
+                "epoch_time": [
+                    143.05895805358887,
+                    143.03606605529785,
+                    143.01057028770447
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 3.8556163619995116,
+            "test_acc": 0.2682,
+            "top5_acc": 0.6075,
+            "test_precision": 0.36214687290380654,
+            "test_recall": 0.2682,
+            "test_f1": 0.23305614961133916,
+            "test_auc": 0.9310861919191918,
+            "test_mcc": 0.2633782068049556,
+            "last_epoch_acc": 0.2682,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.273,
+            "noisy_memorization": 0.076,
+            "last_noisy_memorization": 0.076,
+            "sharpness": 81.80916465759273,
+            "peak_vram_mb": 6693.54150390625,
+            "avg_epoch_time": 143.13912343978882,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.563183319874299,
+                    4.129105944511218,
+                    3.9212013440254405
+                ],
+                "val_loss": [
+                    4.31929532623291,
+                    3.9299613773345947,
+                    3.8556163619995116
+                ],
+                "val_acc": [
+                    0.0951,
+                    0.2372,
+                    0.2682
+                ],
+                "clean_train_acc": [
+                    0.0922,
+                    0.246,
+                    0.273
+                ],
+                "noisy_train_acc": [
+                    0.0374,
+                    0.0702,
+                    0.076
+                ],
+                "epoch_time": [
+                    142.95637035369873,
+                    143.04697227478027,
+                    143.41402769088745
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 3.87528486328125,
+            "test_acc": 0.2763,
+            "top5_acc": 0.6092,
+            "test_precision": 0.3304333006807464,
+            "test_recall": 0.27630000000000005,
+            "test_f1": 0.24152285351349817,
+            "test_auc": 0.9263475909090907,
+            "test_mcc": 0.27023674887675614,
+            "last_epoch_acc": 0.2763,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2908,
+            "noisy_memorization": 0.0926,
+            "last_noisy_memorization": 0.0926,
+            "sharpness": 78.30683792114259,
+            "peak_vram_mb": 6693.55224609375,
+            "avg_epoch_time": 143.6828993956248,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.5863167004707535,
+                    4.152545048640325,
+                    3.9311402149689503
+                ],
+                "val_loss": [
+                    4.373049729919433,
+                    3.9516938934326173,
+                    3.87528486328125
+                ],
+                "val_acc": [
+                    0.0682,
+                    0.245,
+                    0.2763
+                ],
+                "clean_train_acc": [
+                    0.0788,
+                    0.265,
+                    0.2908
+                ],
+                "noisy_train_acc": [
+                    0.0424,
+                    0.0872,
+                    0.0926
+                ],
+                "epoch_time": [
+                    143.57943320274353,
+                    143.61908960342407,
+                    143.8501753807068
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 3.8454414379119872,
+            "test_acc": 0.2769,
+            "top5_acc": 0.6378,
+            "test_precision": 0.3356403390754402,
+            "test_recall": 0.27690000000000003,
+            "test_f1": 0.23929516748517315,
+            "test_auc": 0.9337521919191919,
+            "test_mcc": 0.27161248039067204,
+            "last_epoch_acc": 0.2769,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2816,
+            "noisy_memorization": 0.0804,
+            "last_noisy_memorization": 0.0804,
+            "sharpness": 80.79334003448486,
+            "peak_vram_mb": 6692.7783203125,
+            "avg_epoch_time": 143.6013376712799,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.566984714605869,
+                    4.1301473373021835,
+                    3.904874204977965
+                ],
+                "val_loss": [
+                    4.339434703826904,
+                    3.9184670875549314,
+                    3.8454414379119872
+                ],
+                "val_acc": [
+                    0.0786,
+                    0.2511,
+                    0.2769
+                ],
+                "clean_train_acc": [
+                    0.0854,
+                    0.263,
+                    0.2816
+                ],
+                "noisy_train_acc": [
+                    0.0344,
+                    0.0776,
+                    0.0804
+                ],
+                "epoch_time": [
+                    143.81761717796326,
+                    143.45649361610413,
+                    143.52990221977234
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.018268835449219,
+            "test_acc": 0.1797,
+            "top5_acc": 0.5043,
+            "test_precision": 0.2014629018354876,
+            "test_recall": 0.1797,
+            "test_f1": 0.1485998771923406,
+            "test_auc": 0.8991212373737372,
+            "test_mcc": 0.17291246415771339,
+            "last_epoch_acc": 0.1797,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.1848,
+            "noisy_memorization": 0.1336,
+            "last_noisy_memorization": 0.1336,
+            "sharpness": 64.5431716918945,
+            "peak_vram_mb": 6692.62548828125,
+            "avg_epoch_time": 143.82435901959738,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.573052939390525,
+                    4.257181020883413,
+                    4.04916749611879
+                ],
+                "val_loss": [
+                    4.435788743591309,
+                    4.101083792877198,
+                    4.018268835449219
+                ],
+                "val_acc": [
+                    0.0494,
+                    0.1502,
+                    0.1797
+                ],
+                "clean_train_acc": [
+                    0.0478,
+                    0.154,
+                    0.1848
+                ],
+                "noisy_train_acc": [
+                    0.0474,
+                    0.1148,
+                    0.1336
+                ],
+                "epoch_time": [
+                    143.9409782886505,
+                    143.60601162910461,
+                    143.926087141037
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 3.93073550491333,
+            "test_acc": 0.1918,
+            "top5_acc": 0.5564,
+            "test_precision": 0.2224730463132022,
+            "test_recall": 0.19180000000000003,
+            "test_f1": 0.1556934204155585,
+            "test_auc": 0.9162320050505051,
+            "test_mcc": 0.18589546746904226,
+            "last_epoch_acc": 0.1918,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.1924,
+            "noisy_memorization": 0.1394,
+            "last_noisy_memorization": 0.1394,
+            "sharpness": 74.7335665130615,
+            "peak_vram_mb": 6694.634765625,
+            "avg_epoch_time": 144.0862502257029,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.587410090519832,
+                    4.17862537090595,
+                    3.9767247909154646
+                ],
+                "val_loss": [
+                    4.363563076782227,
+                    3.996345042037964,
+                    3.93073550491333
+                ],
+                "val_acc": [
+                    0.0632,
+                    0.1727,
+                    0.1918
+                ],
+                "clean_train_acc": [
+                    0.067,
+                    0.1736,
+                    0.1924
+                ],
+                "noisy_train_acc": [
+                    0.0582,
+                    0.1322,
+                    0.1394
+                ],
+                "epoch_time": [
+                    144.16415143013,
+                    143.9947235584259,
+                    144.09987568855286
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 3.9348074558258057,
+            "test_acc": 0.1928,
+            "top5_acc": 0.5252,
+            "test_precision": 0.236453750396016,
+            "test_recall": 0.19279999999999997,
+            "test_f1": 0.14782536220357684,
+            "test_auc": 0.9162826868686867,
+            "test_mcc": 0.1868836228742416,
+            "last_epoch_acc": 0.1928,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2024,
+            "noisy_memorization": 0.118,
+            "last_noisy_memorization": 0.118,
+            "sharpness": 72.85759181976319,
+            "peak_vram_mb": 6694.802734375,
+            "avg_epoch_time": 144.23830072085062,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.57548092573117,
+                    4.173214839054988,
+                    3.9799513596754807
+                ],
+                "val_loss": [
+                    4.358515107727051,
+                    4.000745129394531,
+                    3.9348074558258057
+                ],
+                "val_acc": [
+                    0.0721,
+                    0.1758,
+                    0.1928
+                ],
+                "clean_train_acc": [
+                    0.0774,
+                    0.1876,
+                    0.2024
+                ],
+                "noisy_train_acc": [
+                    0.0464,
+                    0.1076,
+                    0.118
+                ],
+                "epoch_time": [
+                    144.2569935321808,
+                    144.14378905296326,
+                    144.31411957740784
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 3.9517255477905273,
+            "test_acc": 0.1979,
+            "top5_acc": 0.5294,
+            "test_precision": 0.21177653826222795,
+            "test_recall": 0.1979,
+            "test_f1": 0.16471122163509197,
+            "test_auc": 0.9124794191919193,
+            "test_mcc": 0.1908911094822161,
+            "last_epoch_acc": 0.1979,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.2184,
+            "noisy_memorization": 0.1566,
+            "last_noisy_memorization": 0.1566,
+            "sharpness": 71.95935501098631,
+            "peak_vram_mb": 6691.5263671875,
+            "avg_epoch_time": 158.11418024698892,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.592948717948718,
+                    4.193018634502704,
+                    3.981029530060597
+                ],
+                "val_loss": [
+                    4.416171815490722,
+                    4.022144581604004,
+                    3.9517255477905273
+                ],
+                "val_acc": [
+                    0.0522,
+                    0.1803,
+                    0.1979
+                ],
+                "clean_train_acc": [
+                    0.0608,
+                    0.196,
+                    0.2184
+                ],
+                "noisy_train_acc": [
+                    0.0566,
+                    0.1462,
+                    0.1566
+                ],
+                "epoch_time": [
+                    158.34608459472656,
+                    157.74896788597107,
+                    158.24748826026917
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 3.9192456295013427,
+            "test_acc": 0.2029,
+            "top5_acc": 0.5584,
+            "test_precision": 0.22954605869743783,
+            "test_recall": 0.20290000000000002,
+            "test_f1": 0.1572646842713425,
+            "test_auc": 0.9195415252525254,
+            "test_mcc": 0.19665432383515938,
+            "last_epoch_acc": 0.2029,
+            "memorization_drop": 0.0,
+            "best_epoch": 3,
+            "clean_train_acc": 0.211,
+            "noisy_memorization": 0.1334,
+            "last_noisy_memorization": 0.1334,
+            "sharpness": 73.86248188018799,
+            "peak_vram_mb": 6695.23681640625,
+            "avg_epoch_time": 157.23505401611328,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.5737553131886015,
+                    4.171214842184996,
+                    3.961783423790565
+                ],
+                "val_loss": [
+                    4.368212912750244,
+                    3.9855037811279295,
+                    3.9192456295013427
+                ],
+                "val_acc": [
+                    0.0682,
+                    0.1848,
+                    0.2029
+                ],
+                "clean_train_acc": [
+                    0.0666,
+                    0.1934,
+                    0.211
+                ],
+                "noisy_train_acc": [
+                    0.0498,
+                    0.1268,
+                    0.1334
+                ],
+                "epoch_time": [
+                    157.9854986667633,
+                    157.3375174999237,
+                    156.38214588165283
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ],
+    "sgd": [
+        {
+            "val_loss": 4.455085758972168,
+            "test_acc": 0.0496,
+            "top5_acc": 0.1924,
+            "test_precision": 0.01980734792356828,
+            "test_recall": 0.04959999999999999,
+            "test_f1": 0.01987869088827695,
+            "test_auc": 0.7346671767676767,
+            "test_mcc": 0.041629744435170146,
+            "last_epoch_acc": 0.0361,
+            "memorization_drop": 0.013499999999999998,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0594,
+            "noisy_memorization": 0.0358,
+            "last_noisy_memorization": 0.024,
+            "sharpness": 15.52426345825193,
+            "peak_vram_mb": 6608.24169921875,
+            "avg_epoch_time": 139.57219990094504,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.332276603503105,
+                    4.503250591571515,
+                    4.505416048490084
+                ],
+                "val_loss": [
+                    4.455085758972168,
+                    4.501452507019043,
+                    4.497181629943848
+                ],
+                "val_acc": [
+                    0.0496,
+                    0.0352,
+                    0.0361
+                ],
+                "clean_train_acc": [
+                    0.0594,
+                    0.0432,
+                    0.0412
+                ],
+                "noisy_train_acc": [
+                    0.0358,
+                    0.0294,
+                    0.024
+                ],
+                "epoch_time": [
+                    140.85345721244812,
+                    139.06481790542603,
+                    138.79832458496094
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.457436243438721,
+            "test_acc": 0.0551,
+            "top5_acc": 0.1919,
+            "test_precision": 0.026200672430918656,
+            "test_recall": 0.05510000000000001,
+            "test_f1": 0.022936876479057774,
+            "test_auc": 0.7407950404040407,
+            "test_mcc": 0.04691062506860363,
+            "last_epoch_acc": 0.0359,
+            "memorization_drop": 0.019200000000000002,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0554,
+            "noisy_memorization": 0.0314,
+            "last_noisy_memorization": 0.0268,
+            "sharpness": 15.754335403442354,
+            "peak_vram_mb": 6609.9150390625,
+            "avg_epoch_time": 139.93948141733804,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.325054344764123,
+                    4.504926945612981,
+                    4.50564465645032
+                ],
+                "val_loss": [
+                    4.457436243438721,
+                    4.501969477844238,
+                    4.497477946472168
+                ],
+                "val_acc": [
+                    0.0551,
+                    0.0337,
+                    0.0359
+                ],
+                "clean_train_acc": [
+                    0.0554,
+                    0.037,
+                    0.0372
+                ],
+                "noisy_train_acc": [
+                    0.0314,
+                    0.0256,
+                    0.0268
+                ],
+                "epoch_time": [
+                    141.2626085281372,
+                    139.5176932811737,
+                    139.03814244270325
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.447737252807618,
+            "test_acc": 0.0455,
+            "top5_acc": 0.2097,
+            "test_precision": 0.022166013535003325,
+            "test_recall": 0.0455,
+            "test_f1": 0.01804226685186016,
+            "test_auc": 0.7480757424242422,
+            "test_mcc": 0.0373934435710068,
+            "last_epoch_acc": 0.0337,
+            "memorization_drop": 0.011799999999999998,
+            "best_epoch": 1,
+            "clean_train_acc": 0.045,
+            "noisy_memorization": 0.0282,
+            "last_noisy_memorization": 0.0196,
+            "sharpness": 16.625408935546826,
+            "peak_vram_mb": 6607.8203125,
+            "avg_epoch_time": 140.15000915527344,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.325680463741987,
+                    4.5045838967347755,
+                    4.50973620292468
+                ],
+                "val_loss": [
+                    4.447737252807618,
+                    4.5058998878479,
+                    4.50223469619751
+                ],
+                "val_acc": [
+                    0.0455,
+                    0.0356,
+                    0.0337
+                ],
+                "clean_train_acc": [
+                    0.045,
+                    0.034,
+                    0.0356
+                ],
+                "noisy_train_acc": [
+                    0.0282,
+                    0.0236,
+                    0.0196
+                ],
+                "epoch_time": [
+                    141.34739112854004,
+                    139.86847972869873,
+                    139.23415660858154
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.45738466796875,
+            "test_acc": 0.0353,
+            "top5_acc": 0.172,
+            "test_precision": 0.022763953885310183,
+            "test_recall": 0.035300000000000005,
+            "test_f1": 0.009554596824065998,
+            "test_auc": 0.7341900353535352,
+            "test_mcc": 0.027346694705991853,
+            "last_epoch_acc": 0.0326,
+            "memorization_drop": 0.002700000000000001,
+            "best_epoch": 1,
+            "clean_train_acc": 0.038,
+            "noisy_memorization": 0.0262,
+            "last_noisy_memorization": 0.0228,
+            "sharpness": 15.839464416503901,
+            "peak_vram_mb": 6607.88134765625,
+            "avg_epoch_time": 140.2455362478892,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.329721421461839,
+                    4.502582139235276,
+                    4.505448522323217
+                ],
+                "val_loss": [
+                    4.45738466796875,
+                    4.500730157470703,
+                    4.497062062072754
+                ],
+                "val_acc": [
+                    0.0353,
+                    0.0341,
+                    0.0326
+                ],
+                "clean_train_acc": [
+                    0.038,
+                    0.0378,
+                    0.0376
+                ],
+                "noisy_train_acc": [
+                    0.0262,
+                    0.023,
+                    0.0228
+                ],
+                "epoch_time": [
+                    141.81745529174805,
+                    139.69057703018188,
+                    139.22857642173767
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.461433427429199,
+            "test_acc": 0.0424,
+            "top5_acc": 0.1688,
+            "test_precision": 0.01664739943964182,
+            "test_recall": 0.0424,
+            "test_f1": 0.014216260827780203,
+            "test_auc": 0.7455909040404038,
+            "test_mcc": 0.03453954983380623,
+            "last_epoch_acc": 0.0363,
+            "memorization_drop": 0.006100000000000001,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0418,
+            "noisy_memorization": 0.0318,
+            "last_noisy_memorization": 0.0278,
+            "sharpness": 15.329593505859407,
+            "peak_vram_mb": 6605.80419921875,
+            "avg_epoch_time": 140.38897315661112,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.326844474596855,
+                    4.503389994303386,
+                    4.508360720903445
+                ],
+                "val_loss": [
+                    4.461433427429199,
+                    4.5043797653198245,
+                    4.501881164550781
+                ],
+                "val_acc": [
+                    0.0424,
+                    0.036,
+                    0.0363
+                ],
+                "clean_train_acc": [
+                    0.0418,
+                    0.041,
+                    0.0394
+                ],
+                "noisy_train_acc": [
+                    0.0318,
+                    0.0252,
+                    0.0278
+                ],
+                "epoch_time": [
+                    141.43716597557068,
+                    140.03563404083252,
+                    139.69411945343018
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.2
+        },
+        {
+            "val_loss": 4.466490344238281,
+            "test_acc": 0.0383,
+            "top5_acc": 0.1881,
+            "test_precision": 0.017067085323931905,
+            "test_recall": 0.0383,
+            "test_f1": 0.0157298578965796,
+            "test_auc": 0.7220391717171717,
+            "test_mcc": 0.029742435104768202,
+            "last_epoch_acc": 0.0369,
+            "memorization_drop": 0.0013999999999999985,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0428,
+            "noisy_memorization": 0.0392,
+            "last_noisy_memorization": 0.036,
+            "sharpness": 14.67574249267578,
+            "peak_vram_mb": 6608.14111328125,
+            "avg_epoch_time": 140.72330522537231,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.35512202336238,
+                    4.50853502322466,
+                    4.512301283616286
+                ],
+                "val_loss": [
+                    4.466490344238281,
+                    4.510487643432617,
+                    4.506009214782715
+                ],
+                "val_acc": [
+                    0.0383,
+                    0.0295,
+                    0.0369
+                ],
+                "clean_train_acc": [
+                    0.0428,
+                    0.0334,
+                    0.0372
+                ],
+                "noisy_train_acc": [
+                    0.0392,
+                    0.0342,
+                    0.036
+                ],
+                "epoch_time": [
+                    142.21101427078247,
+                    140.216650724411,
+                    139.74225068092346
+                ]
+            },
+            "seed": 42,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 4.465727676391602,
+            "test_acc": 0.0472,
+            "top5_acc": 0.1813,
+            "test_precision": 0.027871931457754004,
+            "test_recall": 0.0472,
+            "test_f1": 0.018045030998814948,
+            "test_auc": 0.7277038585858584,
+            "test_mcc": 0.03877956474434322,
+            "last_epoch_acc": 0.0296,
+            "memorization_drop": 0.017599999999999998,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0516,
+            "noisy_memorization": 0.0384,
+            "last_noisy_memorization": 0.0296,
+            "sharpness": 15.141012268066412,
+            "peak_vram_mb": 6611.6142578125,
+            "avg_epoch_time": 141.0966441631317,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.345662004519731,
+                    4.5108365572415865,
+                    4.51510236691206
+                ],
+                "val_loss": [
+                    4.465727676391602,
+                    4.512743258666992,
+                    4.509481678771973
+                ],
+                "val_acc": [
+                    0.0472,
+                    0.0299,
+                    0.0296
+                ],
+                "clean_train_acc": [
+                    0.0516,
+                    0.0328,
+                    0.034
+                ],
+                "noisy_train_acc": [
+                    0.0384,
+                    0.0302,
+                    0.0296
+                ],
+                "epoch_time": [
+                    142.6314721107483,
+                    140.55111575126648,
+                    140.10734462738037
+                ]
+            },
+            "seed": 123,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 4.457878666687011,
+            "test_acc": 0.0381,
+            "top5_acc": 0.1903,
+            "test_precision": 0.016038715513028032,
+            "test_recall": 0.038099999999999995,
+            "test_f1": 0.013797122042889845,
+            "test_auc": 0.7361130808080809,
+            "test_mcc": 0.029222975607395767,
+            "last_epoch_acc": 0.0293,
+            "memorization_drop": 0.008800000000000002,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0388,
+            "noisy_memorization": 0.0424,
+            "last_noisy_memorization": 0.0224,
+            "sharpness": 15.77752891540527,
+            "peak_vram_mb": 6608.0517578125,
+            "avg_epoch_time": 141.25829696655273,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.351312451484876,
+                    4.509575477013221,
+                    4.5165377103365385
+                ],
+                "val_loss": [
+                    4.457878666687011,
+                    4.513220843505859,
+                    4.5113126655578615
+                ],
+                "val_acc": [
+                    0.0381,
+                    0.0295,
+                    0.0293
+                ],
+                "clean_train_acc": [
+                    0.0388,
+                    0.0322,
+                    0.0342
+                ],
+                "noisy_train_acc": [
+                    0.0424,
+                    0.026,
+                    0.0224
+                ],
+                "epoch_time": [
+                    142.84614491462708,
+                    140.35452103614807,
+                    140.57422494888306
+                ]
+            },
+            "seed": 777,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 4.46096351852417,
+            "test_acc": 0.0351,
+            "top5_acc": 0.169,
+            "test_precision": 0.015498130014367797,
+            "test_recall": 0.0351,
+            "test_f1": 0.01184078112525516,
+            "test_auc": 0.724823101010101,
+            "test_mcc": 0.026508794559012127,
+            "last_epoch_acc": 0.0303,
+            "memorization_drop": 0.004799999999999999,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0318,
+            "noisy_memorization": 0.035,
+            "last_noisy_memorization": 0.0318,
+            "sharpness": 15.19418861389159,
+            "peak_vram_mb": 6608.0869140625,
+            "avg_epoch_time": 154.46317807833353,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.3478015606219955,
+                    4.50747305063101,
+                    4.512362592648238
+                ],
+                "val_loss": [
+                    4.46096351852417,
+                    4.508147480773926,
+                    4.506495215606689
+                ],
+                "val_acc": [
+                    0.0351,
+                    0.0297,
+                    0.0303
+                ],
+                "clean_train_acc": [
+                    0.0318,
+                    0.0346,
+                    0.0346
+                ],
+                "noisy_train_acc": [
+                    0.035,
+                    0.0298,
+                    0.0318
+                ],
+                "epoch_time": [
+                    156.18123054504395,
+                    153.86685824394226,
+                    153.3414454460144
+                ]
+            },
+            "seed": 2024,
+            "noise_level": 0.4
+        },
+        {
+            "val_loss": 4.470613557434082,
+            "test_acc": 0.0405,
+            "top5_acc": 0.1584,
+            "test_precision": 0.03842070665080138,
+            "test_recall": 0.0405,
+            "test_f1": 0.013008069393190956,
+            "test_auc": 0.7330579898989897,
+            "test_mcc": 0.03281499845328155,
+            "last_epoch_acc": 0.0315,
+            "memorization_drop": 0.009000000000000001,
+            "best_epoch": 1,
+            "clean_train_acc": 0.0384,
+            "noisy_memorization": 0.0304,
+            "last_noisy_memorization": 0.0218,
+            "sharpness": 14.666727447509764,
+            "peak_vram_mb": 6606.23193359375,
+            "avg_epoch_time": 153.10033067067465,
+            "container_env": "kaggle_py313_math_sdp_homog_v4",
+            "history": {
+                "train_loss": [
+                    4.354205909142127,
+                    4.506588119115585,
+                    4.511874467898638
+                ],
+                "val_loss": [
+                    4.470613557434082,
+                    4.510092791748047,
+                    4.507283519744873
+                ],
+                "val_acc": [
+                    0.0405,
+                    0.0297,
+                    0.0315
+                ],
+                "clean_train_acc": [
+                    0.0384,
+                    0.0338,
+                    0.0346
+                ],
+                "noisy_train_acc": [
+                    0.0304,
+                    0.0264,
+                    0.0218
+                ],
+                "epoch_time": [
+                    154.1401162147522,
+                    152.38824844360352,
+                    152.7726273536682
+                ]
+            },
+            "seed": 2025,
+            "noise_level": 0.4
+        }
+    ]
+}

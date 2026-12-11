@@ -1,0 +1,404 @@
+{
+    "adacusum_calibrated": [
+        {
+            "test_acc": 0.9323684210526316,
+            "test_precision": 0.9324022091070485,
+            "test_recall": 0.9323684210526316,
+            "test_f1": 0.9323536687788533,
+            "test_specificity": 0.9774561403491623,
+            "test_auc": 0.9876343028624192,
+            "test_mcc": 0.909845501532867,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9486,
+            "noisy_memorization": 0.0529,
+            "sharpness": 160.06162147145523,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.06236279010773,
+            "history": {
+                "train_loss": [
+                    0.5811097163041433,
+                    0.4383911665757497
+                ],
+                "val_acc": [
+                    0.9271052631578948,
+                    0.9323684210526316
+                ],
+                "clean_train_acc": [
+                    0.9356,
+                    0.9486
+                ],
+                "noisy_train_acc": [
+                    0.0473,
+                    0.0529
+                ]
+            },
+            "spike_trigger_rate": 0.03304904051172708,
+            "drift_trigger_rate": 0.1535181236673774,
+            "mean_gate": 0.9727595778924825,
+            "min_gate": 0.39036494493484497,
+            "max_cusum": 9.118025779724121,
+            "seed": 42,
+            "noise_level": 0.1
+        },
+        {
+            "test_acc": 0.9334210526315789,
+            "test_precision": 0.9335858869531168,
+            "test_recall": 0.9334210526315789,
+            "test_f1": 0.9334322546185383,
+            "test_specificity": 0.9778070175421442,
+            "test_auc": 0.9876737303785781,
+            "test_mcc": 0.9112761806011256,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9497,
+            "noisy_memorization": 0.0511,
+            "sharpness": 233.67940588060176,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 253.62925708293915,
+            "history": {
+                "train_loss": [
+                    0.5813945832252503,
+                    0.4396239035288493
+                ],
+                "val_acc": [
+                    0.9275,
+                    0.9334210526315789
+                ],
+                "clean_train_acc": [
+                    0.9393,
+                    0.9497
+                ],
+                "noisy_train_acc": [
+                    0.046,
+                    0.0511
+                ]
+            },
+            "spike_trigger_rate": 0.044823906083244394,
+            "drift_trigger_rate": 0.13980789754535752,
+            "mean_gate": 0.9676277196012922,
+            "min_gate": 0.33024460077285767,
+            "max_cusum": 14.028904914855957,
+            "seed": 123,
+            "noise_level": 0.1
+        },
+        {
+            "test_acc": 0.9336842105263158,
+            "test_precision": 0.9340165573960382,
+            "test_recall": 0.9336842105263158,
+            "test_f1": 0.9336536843830792,
+            "test_specificity": 0.9778947368403896,
+            "test_auc": 0.9876435595567867,
+            "test_mcc": 0.9117112308591176,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9495,
+            "noisy_memorization": 0.0497,
+            "sharpness": 207.07515465899516,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.22011756896973,
+            "history": {
+                "train_loss": [
+                    0.581180752658844,
+                    0.4406275523026784
+                ],
+                "val_acc": [
+                    0.9261842105263158,
+                    0.9336842105263158
+                ],
+                "clean_train_acc": [
+                    0.9396,
+                    0.9495
+                ],
+                "noisy_train_acc": [
+                    0.0461,
+                    0.0497
+                ]
+            },
+            "spike_trigger_rate": 0.04371002132196162,
+            "drift_trigger_rate": 0.12899786780383796,
+            "mean_gate": 0.9688141448919707,
+            "min_gate": 0.4749895930290222,
+            "max_cusum": 9.497577667236328,
+            "seed": 777,
+            "noise_level": 0.1
+        },
+        {
+            "test_acc": 0.9323684210526316,
+            "test_precision": 0.9325474321404209,
+            "test_recall": 0.9323684210526315,
+            "test_f1": 0.932393678030419,
+            "test_specificity": 0.9774561403491624,
+            "test_auc": 0.9875041782086798,
+            "test_mcc": 0.9098675563918363,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9495,
+            "noisy_memorization": 0.0531,
+            "sharpness": 200.5069118549949,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.45520389080048,
+            "history": {
+                "train_loss": [
+                    0.5861084360917409,
+                    0.439622362502416
+                ],
+                "val_acc": [
+                    0.9286842105263158,
+                    0.9323684210526316
+                ],
+                "clean_train_acc": [
+                    0.9405,
+                    0.9495
+                ],
+                "noisy_train_acc": [
+                    0.0467,
+                    0.0531
+                ]
+            },
+            "spike_trigger_rate": 0.053304904051172705,
+            "drift_trigger_rate": 0.13752665245202558,
+            "mean_gate": 0.9668544462876025,
+            "min_gate": 0.48091059923171997,
+            "max_cusum": 6.126753807067871,
+            "seed": 2024,
+            "noise_level": 0.1
+        },
+        {
+            "test_acc": 0.9336842105263158,
+            "test_precision": 0.9338984242277084,
+            "test_recall": 0.9336842105263159,
+            "test_f1": 0.9336549403665473,
+            "test_specificity": 0.9778947368403896,
+            "test_auc": 0.987654916897507,
+            "test_mcc": 0.9116704767761817,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9494,
+            "noisy_memorization": 0.0513,
+            "sharpness": 202.39086172141526,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.2148187160492,
+            "history": {
+                "train_loss": [
+                    0.5847567419846853,
+                    0.43974633318583173
+                ],
+                "val_acc": [
+                    0.9235526315789474,
+                    0.9336842105263158
+                ],
+                "clean_train_acc": [
+                    0.9363,
+                    0.9494
+                ],
+                "noisy_train_acc": [
+                    0.0485,
+                    0.0513
+                ]
+            },
+            "spike_trigger_rate": 0.04904051172707889,
+            "drift_trigger_rate": 0.11300639658848614,
+            "mean_gate": 0.9655004620297886,
+            "min_gate": 0.3531167507171631,
+            "max_cusum": 6.461790084838867,
+            "seed": 2025,
+            "noise_level": 0.1
+        },
+        {
+            "test_acc": 0.9232894736842105,
+            "test_precision": 0.9231995513823406,
+            "test_recall": 0.9232894736842105,
+            "test_f1": 0.9232089142791593,
+            "test_specificity": 0.974429824559694,
+            "test_auc": 0.9813623037857803,
+            "test_mcc": 0.8977420736623778,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9405,
+            "noisy_memorization": 0.0508,
+            "sharpness": 138.52210815329303,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.57521736621857,
+            "history": {
+                "train_loss": [
+                    0.8069616719245911,
+                    0.6936088216145834
+                ],
+                "val_acc": [
+                    0.9205263157894736,
+                    0.9232894736842105
+                ],
+                "clean_train_acc": [
+                    0.9299,
+                    0.9405
+                ],
+                "noisy_train_acc": [
+                    0.0516,
+                    0.0508
+                ]
+            },
+            "spike_trigger_rate": 0.04157782515991471,
+            "drift_trigger_rate": 0.15031982942430705,
+            "mean_gate": 0.9665139524031804,
+            "min_gate": 0.2636297345161438,
+            "max_cusum": 8.80548095703125,
+            "seed": 42,
+            "noise_level": 0.3
+        },
+        {
+            "test_acc": 0.924078947368421,
+            "test_precision": 0.9242411577087145,
+            "test_recall": 0.924078947368421,
+            "test_f1": 0.9240265857431808,
+            "test_specificity": 0.9746929824544304,
+            "test_auc": 0.9815298014773775,
+            "test_mcc": 0.8988611563900996,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9401,
+            "noisy_memorization": 0.0534,
+            "sharpness": 222.73159337671183,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.6636197566986,
+            "history": {
+                "train_loss": [
+                    0.8016091466585795,
+                    0.695192755095164
+                ],
+                "val_acc": [
+                    0.9169736842105263,
+                    0.924078947368421
+                ],
+                "clean_train_acc": [
+                    0.9301,
+                    0.9401
+                ],
+                "noisy_train_acc": [
+                    0.0517,
+                    0.0534
+                ]
+            },
+            "spike_trigger_rate": 0.04589114194236926,
+            "drift_trigger_rate": 0.13340448239060831,
+            "mean_gate": 0.9655940212078766,
+            "min_gate": 0.4421292543411255,
+            "max_cusum": 12.980420112609863,
+            "seed": 123,
+            "noise_level": 0.3
+        },
+        {
+            "test_acc": 0.9228947368421052,
+            "test_precision": 0.9233154739566277,
+            "test_recall": 0.9228947368421053,
+            "test_f1": 0.9227902258084387,
+            "test_specificity": 0.9742982456123258,
+            "test_auc": 0.9815882502308403,
+            "test_mcc": 0.89740196555299,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9425,
+            "noisy_memorization": 0.0525,
+            "sharpness": 190.916511805434,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.52172303199768,
+            "history": {
+                "train_loss": [
+                    0.8039050134976705,
+                    0.6939484893480937
+                ],
+                "val_acc": [
+                    0.915921052631579,
+                    0.9228947368421052
+                ],
+                "clean_train_acc": [
+                    0.9297,
+                    0.9425
+                ],
+                "noisy_train_acc": [
+                    0.0516,
+                    0.0525
+                ]
+            },
+            "spike_trigger_rate": 0.0511727078891258,
+            "drift_trigger_rate": 0.14925373134328357,
+            "mean_gate": 0.9684750171485486,
+            "min_gate": 0.44137251377105713,
+            "max_cusum": 10.356184959411621,
+            "seed": 777,
+            "noise_level": 0.3
+        },
+        {
+            "test_acc": 0.9247368421052632,
+            "test_precision": 0.9249088297710403,
+            "test_recall": 0.9247368421052632,
+            "test_f1": 0.9247046066885853,
+            "test_specificity": 0.9749122807000441,
+            "test_auc": 0.9818155124653739,
+            "test_mcc": 0.8997262425373374,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9423,
+            "noisy_memorization": 0.0515,
+            "sharpness": 163.17556438947975,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.66798388957977,
+            "history": {
+                "train_loss": [
+                    0.8030325607617697,
+                    0.6916644734700521
+                ],
+                "val_acc": [
+                    0.9217105263157894,
+                    0.9247368421052632
+                ],
+                "clean_train_acc": [
+                    0.9338,
+                    0.9423
+                ],
+                "noisy_train_acc": [
+                    0.0515,
+                    0.0515
+                ]
+            },
+            "spike_trigger_rate": 0.04695837780149413,
+            "drift_trigger_rate": 0.09925293489861259,
+            "mean_gate": 0.9682679036383695,
+            "min_gate": 0.6322476267814636,
+            "max_cusum": 7.60100793838501,
+            "seed": 2024,
+            "noise_level": 0.3
+        },
+        {
+            "test_acc": 0.9242105263157895,
+            "test_precision": 0.9242125920404298,
+            "test_recall": 0.9242105263157894,
+            "test_f1": 0.9241536095298062,
+            "test_specificity": 0.9747368421035532,
+            "test_auc": 0.9820273084025855,
+            "test_mcc": 0.8989852627351799,
+            "best_epoch": 2,
+            "clean_train_acc": 0.9428,
+            "noisy_memorization": 0.0506,
+            "sharpness": 108.04719717879043,
+            "peak_vram_mb": 5454.96875,
+            "avg_epoch_time": 254.68701148033142,
+            "history": {
+                "train_loss": [
+                    0.8041323257128398,
+                    0.6925478271802267
+                ],
+                "val_acc": [
+                    0.9111842105263158,
+                    0.9242105263157895
+                ],
+                "clean_train_acc": [
+                    0.925,
+                    0.9428
+                ],
+                "noisy_train_acc": [
+                    0.0603,
+                    0.0506
+                ]
+            },
+            "spike_trigger_rate": 0.05863539445628998,
+            "drift_trigger_rate": 0.14818763326226012,
+            "mean_gate": 0.9630255291202684,
+            "min_gate": 0.4698464870452881,
+            "max_cusum": 5.0658650398254395,
+            "seed": 2025,
+            "noise_level": 0.3
+        }
+    ]
+}

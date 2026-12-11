@@ -607,6 +607,33 @@ If you find **AdaCUSUM** or this multi-modal non-stationary benchmark suite usef
 ```
 
 ---
+## 💻 Environment & Hardware
+
+### 🖥️ System Requirements
+- **OS:** Linux (Ubuntu 20.04+), Windows 10/11
+- **Python:** 3.8 – 3.10  
+- **CUDA:** 11.7 or 11.8 (required for GPU training)  
+- **GPU:** NVIDIA RTX 3060 (12 GB VRAM) minimum; RTX 3090 / GPU T4 x2 / P100 recommended for full reproduction  
+- **RAM:** 32 GB or higher  
+
+### 🛠️ Software Dependencies
+All required packages are listed in `requirements.txt`. Core libraries include:
+- `torch>=2.0.0`, `torchvision>=0.15.0`
+- `transformers>=4.30.0` (for BERT/DistilBERT)
+- `timm>=0.9.0` (for DeiT models)
+- `scipy`, `scikit-learn`, `pandas`, `numpy` (for statistical testing & metrics)
+- `matplotlib`, `seaborn` (for visualization)
+
+---
+
+## 📥 Installation
+
+Clone the repository and install dependencies:
+
+```bash
+git clone [https://github.com/Aliyar4061/AdaCUSUM.git](https://github.com/Aliyar4061/AdaCUSUM.git)
+cd /AdaCUSUM
+pip install -r requirements.txt
 
 
 
